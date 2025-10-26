@@ -1,0 +1,129 @@
+/* main.scss - Example Sass file demonstrating nesting and mixins */
+@import 'variables';
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: $background-color;
+    color: $text-color;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: $card-bg;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+h1 {
+    color: $text-color;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section h2 {
+    color: $primary-color;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+section h3 {
+    color: $secondary-color;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 1.4em;
+}
+
+p {
+    margin-bottom: $spacing;
+}
+
+/* Variables Demonstration */
+.card {
+    padding: $spacing;
+    margin-bottom: $spacing;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    background-color: #f8f9fa;
+
+    h3 {
+        color: $text-color;
+        margin-top: 0;
+    }
+
+    button {
+        @include button-style($primary-color);
+
+        &:hover {
+            background-color: darken($primary-color, 10%);
+        }
+    }
+}
+
+.primary-theme {
+    border-left: 5px solid $primary-color;
+}
+
+.secondary-theme {
+    border-left: 5px solid $secondary-color;
+
+    button {
+        @include button-style($secondary-color);
+
+        &:hover {
+            background-color: darken($secondary-color, 10%);
+        }
+    }
+}
+
+/* Nesting Demonstration */
+.nested-example {
+    background-color: #e9ecef;
+    padding: 20px;
+    border-radius: 8px;
+
+    p {
+        font-style: italic;
+        color: #495057;
+    }
+
+    button {
+        background-color: #28a745;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+}
+
+/* Mixins Demonstration */
+.mixin-button {
+    @include button-style(#17a2b8);
+    padding: 12px 25px;
+    border: 1px solid darken(#17a2b8, 10%);
+    font-size: 1.1em;
+    text-align: center;
+    display: inline-block;
+
+    &:hover {
+        background-color: darken(#17a2b8, 10%);
+    }
+}

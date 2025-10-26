@@ -1,0 +1,70 @@
+### 4. Inventory Management System
+
+**Main Forms:**
+
+*   **Products Form:**
+    *   **Purpose:** Primary interface for adding, editing, and viewing product details.
+    *   **Fields:** `ProductID`, `ProductName`, `Description`, `Price`, `SupplierID`.
+    *   **Controls:** Combo box for `SupplierID`.
+*   **Suppliers Form:**
+    *   **Purpose:** Manage supplier information.
+    *   **Fields:** `SupplierID`, `SupplierName`, `Address`, `PhoneNumber`.
+*   **Warehouses Form:**
+    *   **Purpose:** Manage warehouse locations.
+    *   **Fields:** `WarehouseID`, `WarehouseName`, `Location`.
+*   **Orders Form:**
+    *   **Purpose:** Manage customer orders.
+    *   **Fields:** `OrderID`, `CustomerID`, `OrderDate`, `Status`.
+    *   **Controls:** Combo box for `CustomerID` (assuming a Customers table exists).
+*   **Users Form:**
+    *   **Purpose:** Manage system users.
+    *   **Fields:** `UserID`, `Username`, `Email`, `PasswordHash`, `CreatedAt`.
+*   **Roles Form:**
+    *   **Purpose:** Define user roles.
+    *   **Fields:** `RoleID`, `RoleName`.
+
+**Nested Forms (Subforms):**
+
+*   **Product Details Form (Main Form: Products):**
+    *   **Subform 1: Inventory Levels Subform:**
+        *   **Purpose:** Display stock levels of the product in various warehouses.
+        *   **Fields:** `WarehouseName` (from Warehouses), `Quantity`.
+        *   **Link:** `ProductID` (Main) to `ProductID` (Subform).
+    *   **Subform 2: Order Items Subform:**
+        *   **Purpose:** Show where this product has been included in orders.
+        *   **Fields:** `OrderID`, `Quantity`, `UnitPrice`.
+        *   **Link:** `ProductID` (Main) to `ProductID` (Subform).
+*   **Warehouse Details Form (Main Form: Warehouses):**
+    *   **Subform: Products in Warehouse Subform:**
+        *   **Purpose:** List all products and their quantities stored in this warehouse.
+        *   **Fields:** `ProductName` (from Products), `Quantity`.
+        *   **Link:** `WarehouseID` (Main) to `WarehouseID` (Subform).
+*   **Order Details Form (Main Form: Orders):**
+    *   **Subform: Order Items Subform:**
+        *   **Purpose:** Display all products included in the selected order.
+        *   **Fields:** `ProductName` (from Products), `Quantity`, `UnitPrice`.
+        *   **Link:** `OrderID` (Main) to `OrderID` (Subform).
+*   **User Details Form (Main Form: Users):**
+    *   **Subform: User Roles Subform:**
+        *   **Purpose:** Show all roles assigned to the user.
+        *   **Fields:** `RoleName` (from Roles).
+        *   **Link:** `UserID` (Main) to `UserID` (Subform).
+
+**Other Access Features:**
+
+*   **Navigation Form:**
+    *   A central "Dashboard" with buttons to open main forms (Products, Orders, Users, etc.) and key reports.
+*   **Reports:**
+    *   **Low Stock Report:** A report identifying products with quantities below a predefined reorder level.
+    *   **Product Catalog:** A report listing all products with descriptions, prices, and supplier information.
+    *   **Order Summary Report:** A report summarizing orders by status, customer, or date range.
+    *   **User Access Report:** A report detailing each user and their assigned roles.
+*   **Queries:**
+    *   **Products_BySupplier:** Filter products by a specific supplier.
+    *   **Inventory_ByWarehouse:** Show inventory levels for a selected warehouse.
+    *   **Orders_PendingShipment:** Find orders with "Pending" status.
+    *   **Users_InRole:** List users belonging to a specific role.
+*   **Macros/VBA:**
+    *   **Update Inventory:** A macro to automatically adjust inventory levels when an order is shipped or new stock is received.
+    *   **Calculate Order Total:** A VBA function to calculate the `TotalAmount` for an order based on `OrderItems`.
+    *   **Search Functionality:** Implement search boxes on main forms for quick record lookup.

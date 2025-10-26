@@ -1,0 +1,78 @@
+### 2. Medical Insurance Database
+
+**Main Forms:**
+
+*   **Patients Form:**
+    *   **Purpose:** Primary interface for adding, editing, and viewing patient details.
+    *   **Fields:** `PatientID`, `FirstName`, `LastName`, `DateOfBirth`, `Gender`, `Address`, `PhoneNumber`, `Email`.
+*   **Hospitals Form:**
+    *   **Purpose:** Manage hospital information.
+    *   **Fields:** `HospitalID`, `HospitalName`, `Address`, `PhoneNumber`.
+*   **Doctors Form:**
+    *   **Purpose:** Manage doctor information.
+    *   **Fields:** `DoctorID`, `FirstName`, `LastName`, `Specialty`, `PhoneNumber`, `Email`, `HospitalID`.
+    *   **Controls:** Combo box for `HospitalID` (linked to Hospitals table).
+*   **Insurance Providers Form:**
+    *   **Purpose:** Manage insurance company details.
+    *   **Fields:** `ProviderID`, `ProviderName`, `Address`, `PhoneNumber`.
+*   **Appointments Form:**
+    *   **Purpose:** Schedule and track patient appointments.
+    *   **Fields:** `AppointmentID`, `PatientID`, `DoctorID`, `AppointmentDate`, `ReasonForVisit`.
+    *   **Controls:** Combo boxes for `PatientID` and `DoctorID`.
+*   **Billing Form:**
+    *   **Purpose:** Manage billing records for services.
+    *   **Fields:** `BillingID`, `AppointmentID`, `TotalAmount`, `AmountPaidByInsurance`, `AmountPaidByPatient`.
+    *   **Controls:** Combo box for `AppointmentID`.
+*   **Claims Form:**
+    *   **Purpose:** Manage insurance claims.
+    *   **Fields:** `ClaimID`, `BillingID`, `ClaimDate`, `ClaimAmount`, `ClaimStatus`.
+    *   **Controls:** Combo box for `BillingID`.
+
+**Nested Forms (Subforms):**
+
+*   **Patient Details Form (Main Form: Patients):**
+    *   **Subform 1: Patient Policies Subform:**
+        *   **Purpose:** Display all insurance policies associated with the patient.
+        *   **Fields:** `PatientPolicyID`, `ProviderName` (from InsuranceProviders), `PolicyNumber`, `ExpiryDate`.
+        *   **Link:** `PatientID` (Main) to `PatientID` (Subform).
+    *   **Subform 2: Appointments Subform:**
+        *   **Purpose:** Show all appointments for the patient.
+        *   **Fields:** `AppointmentDate`, `DoctorName` (from Doctors), `ReasonForVisit`.
+        *   **Link:** `PatientID` (Main) to `PatientID` (Subform).
+    *   **Subform 3: Billing History Subform:**
+        *   **Purpose:** Display all billing records for the patient.
+        *   **Fields:** `AppointmentDate`, `TotalAmount`, `AmountPaidByInsurance`, `AmountPaidByPatient`.
+        *   **Link:** `PatientID` (Main) to `PatientID` (Subform, via Appointments).
+*   **Doctor Details Form (Main Form: Doctors):**
+    *   **Subform: Appointments Subform:**
+        *   **Purpose:** Show all appointments scheduled with this doctor.
+        *   **Fields:** `AppointmentDate`, `PatientName` (from Patients), `ReasonForVisit`.
+        *   **Link:** `DoctorID` (Main) to `DoctorID` (Subform).
+*   **Appointment Details Form (Main Form: Appointments):**
+    *   **Subform: Billing Subform:**
+        *   **Purpose:** Display the billing record for the selected appointment.
+        *   **Fields:** `TotalAmount`, `AmountPaidByInsurance`, `AmountPaidByPatient`.
+        *   **Link:** `AppointmentID` (Main) to `AppointmentID` (Subform).
+*   **Billing Details Form (Main Form: Billing):**
+    *   **Subform: Claims Subform:**
+        *   **Purpose:** Display all claims associated with this billing record.
+        *   **Fields:** `ClaimDate`, `ClaimAmount`, `ClaimStatus`.
+        *   **Link:** `BillingID` (Main) to `BillingID` (Subform).
+
+**Other Access Features:**
+
+*   **Navigation Form:**
+    *   A central "Dashboard" with buttons to open main forms (Patients, Doctors, Hospitals, etc.) and key reports.
+*   **Reports:**
+    *   **Patient Billing Summary:** A report showing a patient's total billing, insurance payments, and patient responsibility.
+    *   **Doctor's Appointment Schedule:** A report listing all appointments for a selected doctor on a given date.
+    *   **Claims Status Report:** A report summarizing claims by status (e.g., Pending, Approved, Rejected).
+    *   **Hospital Activity Report:** A report showing the number of appointments or billing records associated with each hospital.
+*   **Queries:**
+    *   **Patients_WithPendingClaims:** Find patients who have claims with a "Pending" status.
+    *   **Appointments_ByDoctorAndDate:** Filter appointments by doctor and date.
+    *   **TotalRevenue_ByProvider:** Calculate total amount paid by each insurance provider.
+*   **Macros/VBA:**
+    *   **Calculate Patient Responsibility:** A button on the Billing form to automatically calculate `AmountPaidByPatient` (`TotalAmount` - `AmountPaidByInsurance`).
+    *   **Update Claim Status:** A macro to quickly update the status of a claim.
+    *   **Open Related Records:** Buttons to open a patient's full record from an appointment form, or a doctor's details from an appointment form.

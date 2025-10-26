@@ -1,0 +1,151 @@
+SensorID,SensorType,InstallationDate,GeographyID
+1,Air Quality,2020-10-16,60
+2,Noise Level,2020-04-08,234
+3,Pressure,2022-01-03,374
+4,Noise Level,2021-03-07,432
+5,Noise Level,2020-05-04,285
+6,Noise Level,2022-06-11,444
+7,Air Quality,2020-02-22,239
+8,Air Quality,2023-10-21,144
+9,Noise Level,2021-02-01,322
+10,Humidity,2023-10-11,243
+11,Noise Level,2020-12-06,366
+12,Noise Level,2023-07-07,379
+13,Noise Level,2021-07-01,441
+14,Pressure,2020-10-12,272
+15,Temperature,2021-11-21,117
+16,Noise Level,2022-04-05,364
+17,Humidity,2022-01-18,79
+18,Noise Level,2023-05-23,134
+19,Pressure,2020-02-08,224
+20,Air Quality,2020-02-23,87
+21,Air Quality,2022-03-09,95
+22,Pressure,2021-08-03,329
+23,Humidity,2022-11-15,206
+24,Noise Level,2021-07-14,45
+25,Humidity,2022-07-08,268
+26,Pressure,2023-03-11,457
+27,Temperature,2023-04-28,410
+28,Pressure,2020-04-05,200
+29,Temperature,2021-10-22,460
+30,Temperature,2023-11-09,422
+31,Temperature,2020-04-24,242
+32,Air Quality,2023-07-18,353
+33,Noise Level,2020-11-29,478
+34,Pressure,2023-01-23,363
+35,Pressure,2020-01-31,440
+36,Temperature,2020-03-01,476
+37,Noise Level,2022-05-07,91
+38,Noise Level,2021-08-14,319
+39,Noise Level,2021-06-21,30
+40,Air Quality,2020-02-19,104
+41,Noise Level,2023-12-16,74
+42,Pressure,2022-01-06,103
+43,Noise Level,2020-04-11,185
+44,Air Quality,2023-06-22,297
+45,Pressure,2023-11-13,56
+46,Humidity,2023-05-01,141
+47,Humidity,2021-09-20,380
+48,Temperature,2020-01-29,259
+49,Humidity,2021-11-23,91
+50,Air Quality,2022-07-05,54
+51,Humidity,2021-12-09,243
+52,Noise Level,2022-06-25,249
+53,Temperature,2023-12-03,325
+54,Air Quality,2020-10-11,101
+55,Humidity,2020-03-28,40
+56,Air Quality,2020-12-18,452
+57,Air Quality,2023-04-16,245
+58,Noise Level,2021-07-31,448
+59,Noise Level,2020-01-09,399
+60,Pressure,2020-07-28,312
+61,Noise Level,2021-07-20,370
+62,Humidity,2021-10-20,44
+63,Noise Level,2021-08-23,140
+64,Pressure,2020-03-02,278
+65,Humidity,2020-04-17,108
+66,Noise Level,2023-08-12,18
+67,Air Quality,2020-05-07,258
+68,Noise Level,2023-10-17,116
+69,Humidity,2021-10-19,164
+70,Noise Level,2023-06-05,167
+71,Temperature,2021-01-11,63
+72,Humidity,2020-05-14,86
+73,Pressure,2020-08-29,21
+74,Noise Level,2020-03-19,414
+75,Temperature,2023-09-30,361
+76,Noise Level,2023-05-25,72
+77,Humidity,2023-12-25,248
+78,Air Quality,2022-04-12,215
+79,Temperature,2023-10-15,196
+80,Noise Level,2020-12-02,54
+81,Noise Level,2021-10-25,39
+82,Air Quality,2020-12-10,28
+83,Temperature,2023-01-06,15
+84,Pressure,2020-07-18,46
+85,Pressure,2023-07-10,44
+86,Noise Level,2020-05-15,430
+87,Pressure,2022-03-04,419
+88,Noise Level,2021-10-01,146
+89,Temperature,2023-01-09,42
+90,Humidity,2023-12-29,145
+91,Air Quality,2020-10-24,83
+92,Humidity,2020-02-04,320
+93,Temperature,2020-07-23,421
+94,Pressure,2022-09-18,409
+95,Humidity,2023-02-04,437
+96,Noise Level,2022-05-08,115
+97,Pressure,2021-07-18,441
+98,Pressure,2021-08-04,377
+99,Noise Level,2022-08-03,177
+100,Pressure,2021-06-23,301
+101,Temperature,2022-07-19,497
+102,Pressure,2021-08-06,71
+103,Temperature,2021-01-19,461
+104,Air Quality,2021-12-17,361
+105,Noise Level,2021-05-22,366
+106,Air Quality,2020-10-20,146
+107,Pressure,2020-02-26,498
+108,Temperature,2020-05-10,116
+109,Humidity,2021-08-20,369
+110,Temperature,2020-02-14,160
+111,Humidity,2023-11-28,159
+112,Temperature,2021-09-22,202
+113,Humidity,2023-09-17,220
+114,Air Quality,2020-11-20,330
+115,Air Quality,2020-02-18,177
+116,Noise Level,2022-06-19,433
+117,Temperature,2021-05-14,242
+118,Humidity,2023-10-04,285
+119,Air Quality,2021-12-24,15
+120,Air Quality,2020-01-25,457
+121,Noise Level,2021-04-23,246
+122,Air Quality,2021-02-16,235
+123,Pressure,2022-07-09,380
+124,Humidity,2020-08-25,233
+125,Humidity,2022-05-26,145
+126,Humidity,2020-12-01,327
+127,Air Quality,2023-07-11,241
+128,Air Quality,2023-09-14,383
+129,Humidity,2022-03-05,28
+130,Temperature,2023-10-01,296
+131,Noise Level,2021-10-28,405
+132,Air Quality,2023-07-28,429
+133,Noise Level,2022-12-26,368
+134,Noise Level,2022-04-17,51
+135,Temperature,2020-09-22,42
+136,Noise Level,2020-12-12,282
+137,Pressure,2021-07-30,349
+138,Air Quality,2021-03-20,419
+139,Air Quality,2023-08-26,163
+140,Noise Level,2022-04-22,457
+141,Temperature,2020-12-03,131
+142,Air Quality,2023-01-14,115
+143,Air Quality,2021-02-19,8
+144,Noise Level,2022-02-16,216
+145,Noise Level,2020-11-27,383
+146,Humidity,2021-02-19,446
+147,Noise Level,2022-01-14,393
+148,Temperature,2022-09-26,42
+149,Humidity,2021-02-20,129
+150,Humidity,2020-01-15,324

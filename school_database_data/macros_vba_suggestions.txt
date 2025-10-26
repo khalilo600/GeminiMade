@@ -1,0 +1,58 @@
+### School Database - Macros/VBA Suggestions
+
+1.  **Data Validation (Example: Courses Form - Credits Field)**
+    *   **Location:** `Courses` Form, `Credits` field properties.
+    *   **Method:** Set `Validation Rule` and `Validation Text`.
+    *   **Validation Rule:** `Between 1 And 4`
+    *   **Validation Text:** `Credits must be between 1 and 4.`
+    *   **VBA Alternative (On BeforeUpdate event of the form):**
+        ```vba
+        Private Sub Form_BeforeUpdate(Cancel As Integer)
+            If Me.Credits < 1 Or Me.Credits > 4 Then
+                MsgBox "Credits must be between 1 and 4.", vbCritical
+                Cancel = True ' Cancel the update
+                Me.Credits.SetFocus
+            End If
+        End Sub
+        ```
+
+2.  **Button to Open Related Report (Example: Students Form - Open Student Report Card)**
+    *   **Location:** `Students` Form.
+    *   **Method:** Add a Command Button.
+    *   **On Click Event (VBA):**
+        ```vba
+        Private Sub cmdOpenReport_Click()
+            ' Assuming "Student Report Card" is the name of your report
+            ' and it expects a StudentID parameter.
+            DoCmd.OpenReport "Student Report Card", acViewPreview, , "StudentID = " & Me.StudentID
+        End Sub
+        ```
+
+3.  **Search Functionality (Example: Students Form - Search by LastName)**
+    *   **Location:** `Students` Form.
+    *   **Method:** Add a Text Box named `txtSearch` and a Command Button named `cmdSearch`.
+    *   **On Click Event of `cmdSearch` (VBA):**
+        ```vba
+        Private Sub cmdSearch_Click()
+            Dim strSearch As String
+            strSearch = Me.txtSearch.Value
+
+            If Not IsNull(strSearch) And strSearch <> "" Then
+                Me.Filter = "LastName Like '*" & strSearch & "*'"
+                Me.FilterOn = True
+            Else
+                Me.FilterOn = False ' Clear filter if search box is empty
+            End If
+        End Sub
+        ```
+    *   **On Change Event of `txtSearch` (Optional, for dynamic search):**
+        ```vba
+        Private Sub txtSearch_Change()
+            If Not IsNull(Me.txtSearch.Value) And Me.txtSearch.Value <> "" Then
+                Me.Filter = "LastName Like '*" & Me.txtSearch.Value & "*'"
+                Me.FilterOn = True
+            Else
+                Me.FilterOn = False
+            End If
+        End Sub
+        ```

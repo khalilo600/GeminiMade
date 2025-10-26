@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>08 DOM Manipulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>08 DOM Manipulation</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>What is the DOM?</h2>
+            <p>The Document Object Model (DOM) is a programming interface for web documents. It represents the page structure as a tree of objects, where each object corresponds to a part of the document (e.g., elements, attributes, text). JavaScript can interact with this DOM tree to dynamically change the content, structure, and style of a web page.</p>
+            <p>When a web page is loaded, the browser creates a Document Object Model of the page. The HTML DOM model is constructed as a tree of Objects:</p>
+            <pre><code>Document
+├── html
+│   ├── head
+│   │   └── title
+│   └── body
+│       ├── h1
+│       └── p</code></pre>
+        </section>
+
+        <section>
+            <h2>Selecting Elements:</h2>
+            <p>To manipulate an element, you first need to select it.</p>
+            <div id="myId" class="myClass">This is an element with ID 'myId' and class 'myClass'.</div>
+            <p class="myClass">This is a paragraph with class 'myClass'.</p>
+            <div>Another div.</div>
+
+            <h3>Methods for Selection:</h3>
+            <ul>
+                <li><code>document.getElementById("id")</code>: Selects a single element by its ID.</li>
+                <li><code>document.getElementsByClassName("class")</code>: Selects all elements with a specific class name.</li>
+                <li><code>document.getElementsByTagName("tag")</code>: Selects all elements with a specific tag name.</li>
+                <li><code>document.querySelector("selector")</code>: Selects the first element that matches a specified CSS selector.</li>
+                <li><code>document.querySelectorAll("selector")</code>: Selects all elements that match a specified CSS selector.</li>
+            </ul>
+            <button id="selectElementsBtn">Demonstrate Selection</button>
+            <div id="selectionOutput" class="output-box"></div>
+        </section>
+
+        <section>
+            <h2>Modifying Elements:</h2>
+            <p id="modifyMe">This text will be modified.</p>
+            <img id="myImage" src="https://via.placeholder.com/150" alt="Placeholder Image" width="150">
+            <div id="styleMe" class="initial-style">This div's style and class will change.</div>
+
+            <h3>Properties for Modification:</h3>
+            <ul>
+                <li><code>innerHTML</code>: Gets or sets the HTML content.</li>
+                <li><code>textContent</code>: Gets or sets the text content.</li>
+                <li><code>setAttribute("attribute", "value")</code>: Sets the value of an attribute.</li>
+                <li><code>style</code> property: Directly manipulate inline styles.</li>
+                <li><code>classList</code> property: Add, remove, or toggle CSS classes.</li>
+            </ul>
+            <button id="modifyElementsBtn">Demonstrate Modification</button>
+        </section>
+
+        <section>
+            <h2>Creating and Removing Elements:</h2>
+            <div id="containerForNewElements" class="output-box">
+                <p>Existing paragraph in container.</p>
+            </div>
+            <button id="createRemoveBtn">Create & Remove Elements</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 DOM Manipulation</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

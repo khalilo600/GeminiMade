@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Multimedia In-Depth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>HTML Multimedia In-Depth Demonstration</h1>
+
+    <section>
+        <h2>Video with Multiple Sources and Tracks</h2>
+        <p>This video demonstrates using multiple `&lt;source&gt;` tags for different formats and a `&lt;track&gt;` tag for captions.</p>
+        <video controls width="640" height="360">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg">
+            <track kind="captions" src="captions.vtt" srclang="en" label="English" default>
+            Your browser does not support the video tag.
+        </video>
+        <p><em>Note: The `captions.vtt` file is a placeholder and would need to be created for actual captions.</em></p>
+    </section>
+
+    <section>
+        <h2>Audio with Multiple Sources</h2>
+        <p>This audio player uses multiple `&lt;source&gt;` tags for browser compatibility.</p>
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            <source src="https://www.soundhelix.com/examples/ogg/SoundHelix-Song-1.ogg" type="audio/ogg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <section>
+        <h2>Embedding YouTube Videos</h2>
+        <p>You can embed videos from YouTube using an `&lt;iframe&gt;`.</p>
+        <div class="video-responsive">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <p><em>Note: This is a placeholder YouTube video.</em></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

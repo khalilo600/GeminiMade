@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Grid Demonstration</h1>
+
+    <section>
+        <h2>Grid Container Properties</h2>
+        <h3>Basic Grid (`grid-template-columns`, `grid-gap`)</h3>
+        <div class="grid-container basic-grid">
+            <div class="grid-item">1</div>
+            <div class="grid-item">2</div>
+            <div class="grid-item">3</div>
+            <div class="grid-item">4</div>
+            <div class="grid-item">5</div>
+            <div class="grid-item">6</div>
+        </div>
+
+        <h3>`justify-items: center`</h3>
+        <div class="grid-container justify-items-center">
+            <div class="grid-item">1</div>
+            <div class="grid-item">2</div>
+            <div class="grid-item">3</div>
+        </div>
+
+        <h3>`align-items: end`</h3>
+        <div class="grid-container align-items-end">
+            <div class="grid-item">1</div>
+            <div class="grid-item tall">2</div>
+            <div class="grid-item">3</div>
+        </div>
+
+        <h3>`grid-template-areas`</h3>
+        <div class="grid-container grid-areas">
+            <header class="grid-item header">Header</header>
+            <nav class="grid-item nav">Nav</nav>
+            <main class="grid-item main">Main</main>
+            <aside class="grid-item aside">Aside</aside>
+            <footer class="grid-item footer">Footer</footer>
+        </div>
+    </section>
+
+    <section>
+        <h2>Grid Item Properties</h2>
+        <h3>`grid-column` and `grid-row`</h3>
+        <div class="grid-container span-items">
+            <div class="grid-item item-a">A</div>
+            <div class="grid-item item-b">B</div>
+            <div class="grid-item item-c">C</div>
+            <div class="grid-item item-d">D</div>
+            <div class="grid-item item-e">E</div>
+        </div>
+
+        <h3>`justify-self` and `align-self`</h3>
+        <div class="grid-container self-items">
+            <div class="grid-item justify-self-start">Start</div>
+            <div class="grid-item align-self-center">Center</div>
+            <div class="grid-item justify-self-end align-self-end">End</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-classes and Pseudo-elements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Pseudo-classes and Pseudo-elements Demonstration</h1>
+
+    <section>
+        <h2>Pseudo-classes</h2>
+        <p>Hover over the link and button below.</p>
+        <a href="#">Hover Me</a>
+        <button>Click Me</button>
+
+        <h3>List Item Pseudo-classes</h3>
+        <ul>
+            <li>List Item 1</li>
+            <li>List Item 2</li>
+            <li>List Item 3</li>
+            <li>List Item 4</li>
+            <li>List Item 5</li>
+        </ul>
+
+        <h3>Form Pseudo-classes</h3>
+        <form>
+            <input type="text" placeholder="Focus on me">
+            <input type="checkbox" id="checkbox-example">
+            <label for="checkbox-example">Check me</label>
+            <input type="text" value="Disabled Input" disabled>
+        </form>
+    </section>
+
+    <section>
+        <h2>Pseudo-elements</h2>
+        <p class="first-line-style">This paragraph will have its first line styled differently. This is useful for creating drop caps or emphasizing the beginning of a text block.</p>
+        <p class="first-letter-style">This paragraph will have its first letter styled differently. This is often used for decorative purposes, like in magazines or books.</p>
+
+        <div class="before-after-example">
+            ::before content
+            <p>Content of the div</p>
+            ::after content
+        </div>
+
+        <p>Select some of this text to see the `::selection` pseudo-element in action.</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

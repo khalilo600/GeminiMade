@@ -1,0 +1,101 @@
+HospitalID,HospitalName,HospitalType,GeographyID
+1,"Skinner, Donovan and Potts Clinic",Medical Center,74
+2,"Drake, Liu and Morris Clinic",Urgent Care,214
+3,Hanna and Sons Hospital,General Hospital,464
+4,Lewis-Schmidt Hospital,Specialty Clinic,429
+5,"Mann, Schmidt and Livingston Hospital",Specialty Clinic,125
+6,"Sanders, Hunter and Brennan Clinic",Urgent Care,157
+7,Thompson Ltd Clinic,Children's Hospital,471
+8,Mason-Campbell Medical Center,General Hospital,39
+9,"Alvarez, Barnett and Jones Medical Center",Urgent Care,315
+10,Maxwell and Sons Clinic,Specialty Clinic,401
+11,"Hill, Wolfe and Wolf Hospital",Medical Center,367
+12,"Ross, Gray and Steele Clinic",General Hospital,29
+13,Cohen LLC Clinic,Medical Center,289
+14,Johnston-Brown Medical Center,Children's Hospital,45
+15,Day PLC Hospital,Urgent Care,431
+16,Hampton-Reynolds Clinic,Urgent Care,403
+17,Holland and Sons Medical Center,General Hospital,380
+18,Callahan-Hughes Clinic,General Hospital,461
+19,"Thompson, Cox and Johnson Medical Center",General Hospital,113
+20,Moore-Smith Medical Center,Specialty Clinic,202
+21,Lewis LLC Hospital,Urgent Care,228
+22,Washington PLC Clinic,Specialty Clinic,492
+23,Fox PLC Medical Center,Specialty Clinic,89
+24,"Friedman, Salazar and Burns Medical Center",Specialty Clinic,223
+25,"Rogers, Martinez and Santana Hospital",Medical Center,441
+26,Allison Inc Clinic,Urgent Care,210
+27,Williams LLC Hospital,General Hospital,293
+28,"Molina, Ortega and Simmons Hospital",Urgent Care,195
+29,Brock and Sons Hospital,Children's Hospital,43
+30,Hicks-Ross Hospital,Urgent Care,486
+31,Ward PLC Clinic,General Hospital,151
+32,Harmon and Sons Clinic,Urgent Care,259
+33,Fletcher LLC Hospital,Children's Hospital,114
+34,Alvarez and Sons Clinic,Specialty Clinic,122
+35,Guzman-Wilson Clinic,Specialty Clinic,175
+36,"Rodriguez, Murphy and Brown Medical Center",Specialty Clinic,441
+37,"Smith, Ross and Bauer Medical Center",Specialty Clinic,428
+38,Cox Group Clinic,Specialty Clinic,152
+39,Collins LLC Hospital,Specialty Clinic,498
+40,"Davis, Hall and Porter Hospital",Medical Center,289
+41,"Jackson, Phillips and Robinson Medical Center",General Hospital,27
+42,Smith PLC Hospital,Children's Hospital,469
+43,Rose Inc Medical Center,General Hospital,67
+44,Lee Inc Medical Center,Children's Hospital,163
+45,Foster Inc Hospital,Children's Hospital,54
+46,Dickson-Myers Clinic,Medical Center,146
+47,Daugherty Ltd Medical Center,Urgent Care,235
+48,Jackson LLC Clinic,Specialty Clinic,222
+49,Wallace Group Clinic,Medical Center,145
+50,Jones Inc Clinic,Medical Center,264
+51,"Garrett, Lester and Johnson Hospital",Medical Center,222
+52,"Hernandez, Ortega and Reyes Medical Center",Urgent Care,375
+53,Fletcher and Sons Medical Center,Medical Center,420
+54,"Clark, Roberts and Benson Hospital",Medical Center,170
+55,Robertson-Edwards Clinic,Urgent Care,376
+56,Jennings-Warren Medical Center,Urgent Care,3
+57,Serrano Ltd Medical Center,Children's Hospital,391
+58,"Robertson, Scott and White Hospital",Medical Center,203
+59,"Herrera, Spencer and Cameron Medical Center",Medical Center,8
+60,Pierce-Ayala Medical Center,Specialty Clinic,440
+61,Summers and Sons Hospital,Medical Center,405
+62,"Mcbride, Carter and Moore Clinic",Medical Center,47
+63,"Riggs, Downs and Moore Hospital",Specialty Clinic,328
+64,"Fleming, Carter and Gross Hospital",Urgent Care,90
+65,Richards PLC Medical Center,Urgent Care,250
+66,"Kane, Lee and King Medical Center",General Hospital,382
+67,Smith PLC Medical Center,Children's Hospital,147
+68,Hill Group Clinic,General Hospital,347
+69,"Huang, Clark and Hudson Medical Center",Specialty Clinic,1
+70,"Collins, Ward and Rangel Clinic",Medical Center,227
+71,"Gallegos, Moore and Anderson Clinic",Children's Hospital,369
+72,"Thomas, Gordon and Stephens Clinic",General Hospital,354
+73,"Dunlap, Hatfield and Barrera Hospital",Urgent Care,150
+74,"Salinas, Palmer and Brown Medical Center",General Hospital,423
+75,Hess Inc Medical Center,Children's Hospital,466
+76,Wright-Garcia Medical Center,Specialty Clinic,53
+77,Davila-Murphy Clinic,General Hospital,101
+78,Ramirez-Evans Clinic,Children's Hospital,125
+79,Aguilar Group Clinic,Urgent Care,269
+80,"Palmer, Wallace and Palmer Medical Center",Children's Hospital,254
+81,Franklin Group Clinic,Urgent Care,85
+82,Evans Group Medical Center,General Hospital,484
+83,"West, Pollard and Frye Clinic",Urgent Care,247
+84,Chavez-Hanna Clinic,General Hospital,149
+85,Salazar LLC Medical Center,General Hospital,37
+86,Lucas-Lucas Hospital,Specialty Clinic,301
+87,Williams and Sons Hospital,Specialty Clinic,412
+88,Graham PLC Hospital,Specialty Clinic,313
+89,Cook LLC Clinic,Specialty Clinic,375
+90,Dixon-Hines Medical Center,General Hospital,323
+91,Reyes PLC Clinic,General Hospital,89
+92,Ellis Group Clinic,Medical Center,255
+93,Suarez-Flores Medical Center,General Hospital,402
+94,"Colon, Jennings and Johnson Medical Center",Children's Hospital,366
+95,Grimes-Brown Hospital,General Hospital,421
+96,Phillips-Miller Hospital,Urgent Care,389
+97,"Gonzalez, Kelley and English Hospital",Specialty Clinic,452
+98,King-Johnson Clinic,Medical Center,232
+99,Brown LLC Medical Center,Medical Center,460
+100,"Booth, Pace and Martin Medical Center",Urgent Care,306

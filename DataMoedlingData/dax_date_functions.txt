@@ -1,0 +1,78 @@
+-- DAX Date Functions Examples
+
+-- These functions are essential for time-based analysis and creating time intelligence calculations.
+-- Our 'Dates' table is a perfect dimension for these functions.
+
+-- 1. YEAR(<date>)
+-- Purpose: Returns the year of a given date as a four-digit integer.
+-- Example: Extract the year from the Date column in the Dates table.
+-- Calculated Column in 'Dates' table:
+-- Year Number = YEAR(Dates[Date])
+
+-- 2. MONTH(<date>)
+-- Purpose: Returns the month of a given date as a number from 1 (January) to 12 (December).
+-- Example: Extract the month number from the Date column.
+-- Calculated Column in 'Dates' table:
+-- Month Number = MONTH(Dates[Date])
+
+-- 3. DAY(<date>)
+-- Purpose: Returns the day of the month as a number from 1 to 31.
+-- Example: Extract the day number from the Date column.
+-- Calculated Column in 'Dates' table:
+-- Day Number = DAY(Dates[Date])
+
+-- 4. DATE(<year>, <month>, <day>)
+-- Purpose: Returns a date in datetime format, given a year, month, and day.
+-- Example: Create a specific date.
+-- Measure (or Calculated Column if needed for a specific date reference):
+-- Specific Date = DATE(2023, 10, 26)
+
+-- 5. TODAY()
+-- Purpose: Returns the current date. The value is updated when the workbook is opened or refreshed.
+-- Example: Calculate sales up to today.
+-- Measure:
+-- Sales Up To Today = CALCULATE(SUM(Sales[TotalSale]), Dates[Date] <= TODAY())
+
+-- 6. NOW()
+-- Purpose: Returns the current date and time. The value is updated when the workbook is opened or refreshed.
+-- Example: (Less common for direct sales analysis, more for logging or real-time dashboards)
+-- Measure:
+-- Current DateTime = NOW()
+
+-- Time Intelligence Functions (require a marked Date table, which our 'Dates' table should be)
+
+-- 7. TOTALYTD(<expression>, <dates>, [<filter>])
+-- Purpose: Calculates the year-to-date value of the expression in the current context.
+-- Example: Calculate Year-To-Date Sales.
+-- Measure:
+-- YTD Sales = TOTALYTD(SUM(Sales[TotalSale]), Dates[Date])
+
+-- 8. TOTALQTD(<expression>, <dates>, [<filter>])
+-- Purpose: Calculates the quarter-to-date value of the expression.
+-- Example: Calculate Quarter-To-Date Sales.
+-- Measure:
+-- QTD Sales = TOTALQTD(SUM(Sales[TotalSale]), Dates[Date])
+
+-- 9. TOTALMTD(<expression>, <dates>, [<filter>])
+-- Purpose: Calculates the month-to-date value of the expression.
+-- Example: Calculate Month-To-Date Sales.
+-- Measure:
+-- MTD Sales = TOTALMTD(SUM(Sales[TotalSale]), Dates[Date])
+
+-- 10. SAMEPERIODLASTYEAR(<dates>)
+-- Purpose: Returns a set of dates in the same period as the previous year.
+-- Example: Calculate Sales for the Same Period Last Year.
+-- Measure:
+-- Sales LY = CALCULATE(SUM(Sales[TotalSale]), SAMEPERIODLASTYEAR(Dates[Date]))
+
+-- 11. DATEADD(<dates>, <number_of_intervals>, <interval>)
+-- Purpose: Returns a table that contains a column of dates, shifted either forward or backward in time by the specified number of intervals.
+-- Example: Calculate Sales for the Previous Month.
+-- Measure:
+-- Sales Previous Month = CALCULATE(SUM(Sales[TotalSale]), DATEADD(Dates[Date], -1, MONTH))
+
+-- 12. DATESYTD(<dates>, [<year_end_date>])
+-- Purpose: Returns a table that contains a column of all dates in the year-to-date, for the current context.
+-- Example: (Often used within CALCULATE)
+-- Measure:
+-- YTD Sales (using DATESYTD) = CALCULATE(SUM(Sales[TotalSale]), DATESYTD(Dates[Date]))

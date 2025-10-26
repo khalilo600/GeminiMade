@@ -1,0 +1,51 @@
+EmployeeID,FirstName,LastName,Email,Role
+1,Leslie,Wright,gregorybrooks@example.org,QA Engineer
+2,Steven,Norton,deanna25@example.org,Developer
+3,Jerome,Powell,jacobsoto@example.net,Project Manager
+4,Michael,Walsh,bradley26@example.net,Developer
+5,Jean,Haney,elizabethharper@example.org,QA Engineer
+6,Christopher,Walker,vkim@example.net,Designer
+7,Roger,Porter,travisblair@example.org,Developer
+8,Brandon,Roberson,jill06@example.org,Developer
+9,Darin,Gordon,blanchardelizabeth@example.net,Project Manager
+10,Haley,Boyd,lawrencethomas@example.com,QA Engineer
+11,Jose,Dean,heidi88@example.org,Designer
+12,Monica,Bryant,thomasflores@example.net,Business Analyst
+13,Pamela,Andrade,thomasleblanc@example.com,Developer
+14,Robert,Dyer,gregorywilkerson@example.net,Project Manager
+15,Kathy,Cochran,barbaracordova@example.com,Developer
+16,Sean,Sanchez,tylerross@example.com,Business Analyst
+17,Crystal,White,john40@example.net,Business Analyst
+18,Sean,Martin,xtaylor@example.com,Designer
+19,Kurt,Lambert,ayaladaniel@example.net,Project Manager
+20,Austin,Pham,kimberly41@example.net,Developer
+21,Angela,Acosta,qadams@example.net,Designer
+22,Sherry,Williams,linda02@example.com,Business Analyst
+23,Natasha,Lutz,nicole21@example.com,Designer
+24,Frank,Powell,arobinson@example.com,Project Manager
+25,Megan,Brewer,leah71@example.net,Developer
+26,Timothy,Neal,dickersonkathleen@example.net,Designer
+27,Kimberly,Davis,meganingram@example.org,Project Manager
+28,Kevin,Wilson,nicolethomas@example.net,Project Manager
+29,Amanda,Dunn,stephaniebrown@example.com,QA Engineer
+30,Nathan,Martin,burnsmark@example.net,Developer
+31,Gregory,Cain,mollyowens@example.org,Project Manager
+32,Matthew,Colon,karen87@example.net,Designer
+33,Amy,Horton,svega@example.org,QA Engineer
+34,Christopher,Decker,emilyking@example.com,QA Engineer
+35,Alicia,Johnson,bmartin@example.com,QA Engineer
+36,Marcus,Lee,watkinsraymond@example.org,Project Manager
+37,Matthew,Riddle,gordonnathan@example.net,Designer
+38,Benjamin,Cooper,samantharush@example.net,QA Engineer
+39,Matthew,Jones,russellsandoval@example.com,Developer
+40,Douglas,Lee,allisonmunoz@example.com,Business Analyst
+41,Mark,Trujillo,hughesjennifer@example.org,QA Engineer
+42,Anthony,Lara,stephanie19@example.org,QA Engineer
+43,John,Aguilar,andrea15@example.com,Project Manager
+44,Richard,Simmons,alexcontreras@example.org,Designer
+45,Christine,Stone,schultzdavid@example.org,Project Manager
+46,Carla,Sanchez,jacobyates@example.com,Project Manager
+47,Marissa,Horne,mneal@example.net,Developer
+48,Edward,Lopez,ijohnson@example.com,Developer
+49,Nancy,Hernandez,rperez@example.net,Project Manager
+50,Jesus,Phillips,zmiller@example.net,Project Manager

@@ -1,0 +1,21 @@
+DoctorID,FirstName,LastName,Specialty,PhoneNumber,Email,HospitalID
+1,Marc,Baker,Psychiatry,+1-975-449-5466,fpeterson@example.net,2
+2,Megan,Gill,Oncology,(439)212-4932x50352,qware@example.org,7
+3,Aaron,Anderson,Oncology,(889)370-7829,jacqueline81@example.net,2
+4,James,Cannon,Neurology,+1-355-861-0535x12026,jeremy15@example.org,6
+5,Jose,Williams,Psychiatry,+1-595-428-8144x150,zacharyduncan@example.com,6
+6,Henry,Crane,Pediatrics,+1-996-302-0489x25125,clinton32@example.org,1
+7,Wendy,Simmons,Oncology,642-637-3414x2569,kingdesiree@example.net,1
+8,Amanda,Burgess,Psychiatry,253.729.3830x08184,bonnie45@example.org,1
+9,Deborah,Walker,Neurology,872.216.3398x3188,brandonhogan@example.net,4
+10,Susan,Ruiz,General Practice,+1-624-268-7067x96698,frazierjoshua@example.com,5
+11,Kelly,Lee,Neurology,001-565-924-6662x27721,jamieortiz@example.net,2
+12,Cheryl,Rice,Pediatrics,937.659.3518x099,sean31@example.net,8
+13,Angela,Gould,Oncology,857-600-2181,warebrianna@example.net,1
+14,Dalton,Marshall,General Practice,775-389-7615x6986,james08@example.net,8
+15,Michael,Taylor,Dermatology,+1-862-430-5516,ewingadam@example.net,1
+16,Christopher,Moore,Cardiology,5325735719,matthewmorales@example.org,7
+17,Nathaniel,Smith,Oncology,323.607.3946x376,daisy71@example.com,7
+18,Jocelyn,Raymond,Dermatology,+1-956-510-2600x861,kiaramorales@example.com,10
+19,Carlos,Farmer,Cardiology,979.997.7306x289,elizabethnguyen@example.com,6
+20,Tony,Gibson,Oncology,001-342-336-1902,william54@example.com,9

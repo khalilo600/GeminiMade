@@ -1,0 +1,55 @@
+-- DAX Finance Functions Examples
+
+-- These examples demonstrate common financial calculations using the generated sales and product data.
+-- They often combine basic math functions with iteration (SUMX) and context modification (CALCULATE).
+
+-- 1. Total Revenue
+-- Purpose: Sum of all sales amounts.
+-- Measure:
+-- Total Revenue = SUM(Sales[TotalSale])
+
+-- 2. Total Cost of Goods Sold (COGS)
+-- Purpose: Sum of the cost of all items sold.
+-- Measure:
+-- Total COGS = SUM(Sales[TotalCost])
+
+-- 3. Gross Profit
+-- Purpose: Revenue minus COGS.
+-- Measure:
+-- Gross Profit = [Total Revenue] - [Total COGS]
+
+-- 4. Gross Profit Margin %
+-- Purpose: Gross Profit as a percentage of Total Revenue.
+-- Measure:
+-- Gross Profit Margin % = DIVIDE([Gross Profit], [Total Revenue])
+
+-- 5. Average Order Value (AOV)
+-- Purpose: Average revenue generated per sales transaction.
+-- Measure:
+-- Average Order Value = DIVIDE([Total Revenue], COUNTROWS(Sales))
+
+-- 6. Sales per Customer
+-- Purpose: Total revenue divided by the number of unique customers.
+-- Measure:
+-- Sales per Customer = DIVIDE([Total Revenue], DISTINCTCOUNT(Sales[CustomerID]))
+
+-- 7. Average Product Price
+-- Purpose: Average price of products sold.
+-- Measure:
+-- Average Product Price = AVERAGEX(Sales, RELATED(Products[Price]))
+-- Note: AVERAGEX is used here to iterate over each sale and get the related product price.
+
+-- 8. Discount Amount
+-- Purpose: Total amount of discount given.
+-- Measure:
+-- Total Discount Amount = SUMX(Sales, Sales[Quantity] * RELATED(Products[Price]) * Sales[Discount])
+
+-- 9. Sales Quantity
+-- Purpose: Total number of items sold.
+-- Measure:
+-- Total Quantity Sold = SUM(Sales[Quantity])
+
+-- 10. Cost per Unit
+-- Purpose: Average cost of a single unit across all products.
+-- Measure:
+-- Average Cost per Unit = DIVIDE(SUM(Products[Cost]), COUNTROWS(Products))

@@ -1,0 +1,76 @@
+### Medical Insurance Database - Macros/VBA Suggestions
+
+1.  **Calculate Patient Responsibility (Example: Billing Form)**
+    *   **Location:** `Billing` Form.
+    *   **Method:** Add a Command Button named `cmdCalculatePatientAmount`.
+    *   **On Click Event of `cmdCalculatePatientAmount` (VBA):**
+        ```vba
+        Private Sub cmdCalculatePatientAmount_Click()
+            If Not IsNull(Me.TotalAmount) And Not IsNull(Me.AmountPaidByInsurance) Then
+                Me.AmountPaidByPatient = Me.TotalAmount - Me.AmountPaidByInsurance
+            Else
+                MsgBox "Please enter Total Amount and Amount Paid By Insurance.", vbInformation
+            End If
+        End Sub
+        ```
+    *   **Alternative (On AfterUpdate event of TotalAmount or AmountPaidByInsurance):**
+        ```vba
+        Private Sub TotalAmount_AfterUpdate()
+            If Not IsNull(Me.TotalAmount) And Not IsNull(Me.AmountPaidByInsurance) Then
+                Me.AmountPaidByPatient = Me.TotalAmount - Me.AmountPaidByInsurance
+            End If
+        End Sub
+
+        Private Sub AmountPaidByInsurance_AfterUpdate()
+            If Not IsNull(Me.TotalAmount) And Not IsNull(Me.AmountPaidByInsurance) Then
+                Me.AmountPaidByPatient = Me.TotalAmount - Me.AmountPaidByInsurance
+            End If
+        End Sub
+        ```
+
+2.  **Update Claim Status (Example: Claims Form)**
+    *   **Location:** `Claims` Form.
+    *   **Method:** Add a Command Button named `cmdUpdateStatus`.
+    *   **On Click Event of `cmdUpdateStatus` (VBA):**
+        ```vba
+        Private Sub cmdUpdateStatus_Click()
+            ' Example: Cycle through statuses or open a dialog to select new status
+            Select Case Me.ClaimStatus.Value
+                Case "Pending"
+                    Me.ClaimStatus = "Approved"
+                Case "Approved"
+                    Me.ClaimStatus = "Paid" ' Assuming "Paid" is a final status
+                Case Else
+                    Me.ClaimStatus = "Pending" ' Reset or set to default
+            End Select
+            Me.Dirty = False ' Save changes
+        End Sub
+        ```
+    *   **Alternative (Using a Combo Box for Status):** Set the `ClaimStatus` field as a Combo Box with a Value List or Row Source from a lookup table for statuses. This allows direct selection.
+
+3.  **Open Related Records (Example: Appointments Form - Open Patient Record)**
+    *   **Location:** `Appointments` Form.
+    *   **Method:** Add a Command Button named `cmdOpenPatientRecord`.
+    *   **On Click Event of `cmdOpenPatientRecord` (VBA):**
+        ```vba
+        Private Sub cmdOpenPatientRecord_Click()
+            If Not IsNull(Me.PatientID) Then
+                DoCmd.OpenForm "Patients", acNormal, , "PatientID = " & Me.PatientID
+            Else
+                MsgBox "No Patient selected for this appointment.", vbInformation
+            End If
+        End Sub
+        ```
+    *   **Open Doctor Details (Example: Appointments Form - Open Doctor Record):**
+        *   **Location:** `Appointments` Form.
+        *   **Method:** Add a Command Button named `cmdOpenDoctorRecord`.
+        *   **On Click Event of `cmdOpenDoctorRecord` (VBA):**
+            ```vba
+            Private Sub cmdOpenDoctorRecord_Click()
+                If Not IsNull(Me.DoctorID) Then
+                    DoCmd.OpenForm "Doctors", acNormal, , "DoctorID = " & Me.DoctorID
+                Else
+                    MsgBox "No Doctor selected for this appointment.", vbInformation
+                End If
+            End Sub
+            ```

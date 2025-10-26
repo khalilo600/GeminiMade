@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13 Modules</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>13 Modules</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to Modules</h2>
+            <p>JavaScript modules allow you to break down your code into separate, reusable files. Each module can export functions, objects, or primitive values, and other modules can import them. This modular approach improves code organization, maintainability, and reusability, and helps prevent global scope pollution.</p>
+        </section>
+
+        <section>
+            <h2>Why Use Modules?</h2>
+            <ul>
+                <li><strong>Maintainability:</strong> Easier to manage and debug smaller, focused code units.</li>
+                <li><strong>Reusability:</strong> Components can be easily reused across different parts of an application or even in different projects.</li>
+                <li><strong>Encapsulation:</strong> Variables and functions defined within a module are private by default and not exposed to the global scope, preventing naming conflicts.</li>
+                <li><strong>Dependency Management:</strong> Clearly define what a module needs (<code>import</code>) and what it provides (<code>export</code>).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>ES6 Modules (<code>import</code> and <code>export</code>):</h2>
+            <p>ES6 (ECMAScript 2015) introduced native support for modules using the <code>import</code> and <code>export</code> keywords. These are the standard for modern JavaScript development.</p>
+
+            <h3>Exporting:</h3>
+            <h4>Named Exports:</h4>
+            <pre><code>// math.js
+export const add = (a, b) => a + b;
+export const subtract = (a, b) => a - b;
+
+export function multiply(a, b) {
+  return a * b;
+}</code></pre>
+
+            <h4>Default Exports:</h4>
+            <pre><code>// utils.js
+const capitalize = (str) => {
+  if (!str) return '';
+  return str.charAt(0).toUpperCase() + str.slice(1);
+};
+
+export default capitalize;</code></pre>
+
+            <h3>Importing:</h3>
+            <h4>Named Imports:</h4>
+            <pre><code>// main.js
+import { add, subtract } from './math.js';
+import { multiply } from './math.js'; // Can be imported separately or with others
+
+console.log(add(10, 5));      // 15
+console.log(subtract(10, 5)); // 5
+console.log(multiply(4, 2));  // 8</code></pre>
+
+            <h4>Default Imports:</h4>
+            <pre><code>// main.js
+import myCapitalizeFunction from './utils.js';
+
+console.log(myCapitalizeFunction("hello")); // "Hello"</code></pre>
+
+            <h4>Importing all as an object:</h4>
+            <pre><code>// main.js
+import * as MathFunctions from './math.js';
+
+console.log(MathFunctions.add(2, 3)); // 5</code></pre>
+        </section>
+
+        <section>
+            <h2>Using Modules in HTML:</h2>
+            <p>To use ES6 modules in a browser, you need to add <code>type="module"</code> to your <code>&lt;script&gt;</code> tag.</p>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Modules Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;script type="module" src="script.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </section>
+
+        <section>
+            <h2>CommonJS (Node.js Modules):</h2>
+            <p>Before ES6 modules, Node.js used a different module system called CommonJS, which uses <code>require()</code> for importing and <code>module.exports</code> for exporting.</p>
+            <pre><code>// math-cjs.js
+const add = (a, b) => a + b;
+const subtract = (a, b) => a - b;
+
+module.exports = {
+  add,
+  subtract
+};
+
+// main-cjs.js
+const { add, subtract } = require('./math-cjs.js');
+
+console.log(add(20, 10));</code></pre>
+        </section>
+
+        <section>
+            <h2>Interactive Example (Check Console for Module Output):</h2>
+            <button id="demonstrateButton">Demonstrate ES6 Modules</button>
+            <div id="output" class="output-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Modules</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

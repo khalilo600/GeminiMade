@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12 Error Handling</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>12 Error Handling</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to Error Handling</h2>
+            <p>Error handling is a crucial aspect of robust JavaScript development. It involves anticipating, detecting, and responding to errors that may occur during program execution, preventing your application from crashing and providing a better user experience.</p>
+        </section>
+
+        <section>
+            <h2>Types of Errors:</h2>
+            <ul>
+                <li><strong>Syntax Errors:</strong> Errors in the code's grammar, caught by the JavaScript engine before execution (e.g., missing a parenthesis).</li>
+                <li><strong>Runtime Errors (Exceptions):</strong> Errors that occur during the execution of the code (e.g., trying to access a property of <code>null</code>, network errors, division by zero).</li>
+                <li><strong>Logical Errors:</strong> Errors in the program's logic that lead to incorrect results but don't necessarily cause the program to crash.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><code>try...catch...finally</code> Statement:</h2>
+            <p>The <code>try...catch...finally</code> statement allows you to test a block of code for errors, handle them gracefully, and execute code regardless of whether an error occurred.</p>
+            <pre><code>function divide(a, b) {
+  try {
+    if (b === 0) {
+      throw new Error("Division by zero is not allowed.");
+    }
+    return a / b;
+  } catch (error) {
+    console.error("An error occurred: " + error.message);
+    return null; // Or re-throw the error, or return a default value
+  } finally {
+    console.log("Division attempt finished.");
+  }
+}
+
+console.log(divide(10, 2));
+console.log(divide(10, 0));</code></pre>
+            <button id="tryCatchDemoBtn">Demonstrate Try...Catch</button>
+            <div id="tryCatchOutput" class="output-box"></div>
+        </section>
+
+        <section>
+            <h2>The <code>Error</code> Object:</h2>
+            <p>When an error occurs, JavaScript creates an <code>Error</code> object with properties like <code>name</code> (type of error) and <code>message</code> (description).</p>
+        </section>
+
+        <section>
+            <h2><code>throw</code> Statement:</h2>
+            <p>The <code>throw</code> statement allows you to create custom errors. When an error is thrown, the normal flow of execution is interrupted, and control is passed to the nearest <code>catch</code> block.</p>
+            <pre><code>function validateAge(age) {
+  if (age < 0 || age > 120) {
+    throw new RangeError("Age must be between 0 and 120.");
+  }
+  console.log("Age is valid.");
+}
+
+try {
+  validateAge(150);
+} catch (error) {
+  if (error instanceof RangeError) {
+    console.error("Validation Error: " + error.message);
+  } else {
+    console.error("Unknown Error: " + error.message);
+  }
+}</code></pre>
+            <label for="ageInput">Enter Age (0-120):</label>
+            <input type="number" id="ageInput" value="150">
+            <button id="throwDemoBtn">Validate Age</button>
+            <div id="throwOutput" class="output-box"></div>
+        </section>
+
+        <section>
+            <h2>Best Practices for Error Handling:</h2>
+            <ul>
+                <li><strong>Don't suppress errors:</strong> Always log or display errors appropriately.</li>
+                <li><strong>Be specific:</strong> Catch specific types of errors when possible.</li>
+                <li><strong>Provide user-friendly messages:</strong> Translate technical errors into understandable messages for the end-user.</li>
+                <li><strong>Use <code>finally</code> for cleanup:</strong> Ensure resources are released or connections are closed.</li>
+                <li><strong>Asynchronous Error Handling:</strong> Remember to handle errors in Promises (<code>.catch()</code>) and <code>async/await</code> (<code>try...catch</code>).</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Error Handling</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

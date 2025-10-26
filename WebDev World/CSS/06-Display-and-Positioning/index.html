@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Display and Positioning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Display and Positioning Demonstration</h1>
+
+    <section>
+        <h2>Display Property</h2>
+        <div class="display-block">Block Element</div>
+        <span class="display-inline">Inline Element 1</span>
+        <span class="display-inline">Inline Element 2</span>
+        <div class="display-inline-block">Inline-Block Element 1</div>
+        <div class="display-inline-block">Inline-Block Element 2</div>
+        <div class="display-none">This element has display: none;</div>
+    </section>
+
+    <section>
+        <h2>Position Property</h2>
+
+        <div class="position-static">
+            <h3>Static Position (Default)</h3>
+            <p>This element is positioned statically. It's in the normal flow of the document.</p>
+        </div>
+
+        <div class="position-relative">
+            <h3>Relative Position</h3>
+            <p>This element is positioned relatively. It's offset from its normal position, but still occupies its original space.</p>
+            <div class="relative-child">Relative Child</div>
+        </div>
+
+        <div class="position-absolute-parent">
+            <h3>Absolute Position (Parent)</h3>
+            <p>This is a relatively positioned parent.</p>
+            <div class="position-absolute">
+                Absolute Child
+            </div>
+        </div>
+
+        <div class="position-fixed">
+            <h3>Fixed Position</h3>
+            <p>This element is fixed to the viewport. It stays in the same place even if the page is scrolled.</p>
+        </div>
+
+        <div class="position-sticky-parent">
+            <h3>Sticky Position (Parent)</h3>
+            <div class="position-sticky">
+                Sticky Element
+            </div>
+            <p>Scroll down to see the sticky element in action. It behaves like relative until a certain scroll position, then becomes fixed.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Best Practices</title>
+    <meta name="description" content="Demonstrating HTML best practices for web development.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://via.placeholder.com/32x32?text=Fav">
+</head>
+<body>
+    <header>
+        <h1>Applying HTML Best Practices</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#semantic">Semantic HTML</a></li>
+                <li><a href="#validation">Validation</a></li>
+                <li><a href="#performance">Performance</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="semantic">
+            <h2>Semantic HTML Usage</h2>
+            <article>
+                <h3>Well-Structured Content</h3>
+                <p>Using semantic tags like <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;header&gt;</code>, <code>&lt;footer&gt;</code>, <code>&lt;nav&gt;</code>, and <code>&lt;aside&gt;</code> improves readability for both developers and machines (search engines, screen readers).</p>
+            </article>
+            <aside>
+                <h3>Related Information</h3>
+                <p>This content is related to the main article but can stand alone.</p>
+            </aside>
+        </section>
+
+        <section id="validation">
+            <h2>HTML Validation</h2>
+            <p>Always validate your HTML to ensure it conforms to web standards. This helps with cross-browser compatibility and debugging.</p>
+            <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Valid HTML&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;p&gt;This is valid HTML.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+        </section>
+
+        <section id="performance">
+            <h2>Performance Considerations</h2>
+            <p>Placing CSS in the <code>&lt;head&gt;</code> and JavaScript at the end of the <code>&lt;body&gt;</code> (or using <code>defer</code>/<code>async</code>) are common practices for optimizing page load.</p>
+            <img src="https://via.placeholder.com/400x200" alt="Descriptive alt text for an image" loading="lazy">
+            <p>Using <code>loading="lazy"</code> for images below the fold can improve initial page load performance.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 HTML Best Practices Demo</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

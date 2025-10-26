@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Variables Demonstration</h1>
+
+    <section>
+        <h2>Using CSS Variables</h2>
+        <p>CSS variables (custom properties) allow you to define reusable values throughout your stylesheets.</p>
+
+        <div class="card primary-card">
+            <h3>Primary Card</h3>
+            <p>This card uses the primary color variable.</p>
+            <button>Action</button>
+        </div>
+
+        <div class="card secondary-card">
+            <h3>Secondary Card</h3>
+            <p>This card uses the secondary color variable.</p>
+            <button>Action</button>
+        </div>
+    </section>
+
+    <section>
+        <h2>Changing Variables with JavaScript</h2>
+        <p>You can dynamically change CSS variables using JavaScript, which is great for themes or user preferences.</p>
+        <div class="controls">
+            <label for="baseColor">Change Base Color:</label>
+            <input type="color" id="baseColor" value="#3498db">
+            <label for="spacing">Change Spacing (px):</label>
+            <input type="range" id="spacing" min="5" max="50" value="15">
+            <span id="spacingValue">15px</span>
+        </div>
+
+        <div class="dynamic-box">
+            Dynamic Box
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section h2 {
+    color: #3498db;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+section h3 {
+    color: #2ecc71;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 1.4em;
+}
+
+p {
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+/* Text Color Examples */
+.color-name {
+    color: red;
+}
+
+.color-hex {
+    color: #008000; /* Green */
+}
+
+.color-rgb {
+    color: rgb(0, 0, 255); /* Blue */
+}
+
+.color-rgba {
+    color: rgba(255, 0, 0, 0.7); /* Red with 70% opacity */
+}
+
+.color-hsl {
+    color: hsl(240, 100%, 50%); /* Blue */
+}
+
+.color-hsla {
+    color: hsla(120, 100%, 25%, 0.8); /* Dark green with 80% opacity */
+}
+
+/* Background Examples */
+.bg-color {
+    background-color: #f1c40f; /* Yellow */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.bg-image {
+    background-image: url('https://via.placeholder.com/100/FF0000/FFFFFF?text=BG');
+    background-repeat: repeat;
+    padding: 20px;
+    height: 150px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.bg-no-repeat {
+    background-image: url('https://via.placeholder.com/100/00FF00/FFFFFF?text=BG');
+    background-repeat: no-repeat;
+    background-position: center center;
+    padding: 20px;
+    height: 150px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.bg-position {
+    background-image: url('https://via.placeholder.com/50/0000FF/FFFFFF?text=BG');
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    padding: 20px;
+    height: 150px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.bg-size {
+    background-image: url('https://via.placeholder.com/800x600/FF00FF/FFFFFF?text=Large+BG');
+    background-repeat: no-repeat;
+    background-size: cover; /* Covers the entire area */
+    background-position: center center;
+    padding: 20px;
+    height: 200px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    color: white;
+}
+
+.bg-shorthand {
+    background: #3498db url('https://via.placeholder.com/50/FFFFFF/000000?text=S') no-repeat center center / 50px 50px;
+    padding: 20px;
+    height: 150px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    color: white;
+}

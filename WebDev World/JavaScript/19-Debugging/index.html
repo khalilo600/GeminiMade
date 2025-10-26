@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>19 Debugging</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>19 Debugging</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to Debugging</h2>
+            <p>Debugging is the process of finding and resolving defects or problems within a computer program. In JavaScript, effective debugging is crucial for identifying why your code isn't behaving as expected and fixing those issues.</p>
+        </section>
+
+        <section>
+            <h2>Common Debugging Techniques:</h2>
+
+            <h3>1. <code>console.log()</code> and other console methods:</h3>
+            <p>The simplest and most common debugging tool. Use it to print values of variables, messages, or objects to the browser's developer console.</p>
+            <pre><code>let count = 0;
+console.log("Before loop, count:", count);
+for (let i = 0; i < 3; i++) {
+  count++;
+  console.log("Inside loop, i:", i, "count:", count);
+}
+console.log("After loop, final count:", count);</code></pre>
+            <button id="consoleLogBtn">Run Console.log Demo (Check Console)</button>
+
+            <h3>2. Browser Developer Tools (DevTools):</h3>
+            <p>Modern web browsers come with powerful built-in developer tools. Key features include Elements, Console, Sources (Debugger), Network, and Application tabs.</p>
+
+            <h3>3. Breakpoints:</h3>
+            <p>An intentional stopping place in a program. Execution pauses, allowing you to inspect the program's state. Set them in DevTools Sources tab or use the <code>debugger;</code> keyword.</p>
+            <pre><code>function calculateSum(a, b) {
+  let result = a + b;
+  debugger; // Execution will pause here if DevTools is open
+  return result;
+}</code></pre>
+            <button id="breakpointBtn">Run Breakpoint Demo (Open DevTools Sources Tab First)</button>
+
+            <h3>4. Stepping Through Code:</h3>
+            <p>Once paused at a breakpoint, you can control execution flow: Step Over, Step Into, Step Out, Resume Script Execution.</p>
+
+            <h3>5. Inspecting Variables and Call Stack:</h3>
+            <p>While paused, hover over variables or use the "Scope" panel to see values. The "Call Stack" panel shows function calls.</p>
+        </section>
+
+        <section>
+            <h2>Common Debugging Scenarios:</h2>
+            <ul>
+                <li><strong>Syntax Errors:</strong> Typos, unmatched parentheses/braces.</li>
+                <li><strong>Reference Errors:</strong> Variable or function not defined.</li>
+                <li><strong>Type Errors:</strong> Operation on inappropriate type (e.g., calling method on <code>undefined</code>).</li>
+                <li><strong>Logic Errors:</strong> Code runs but produces incorrect results.</li>
+            </ul>
+            <button id="errorScenarioBtn">Run Error Scenario</button>
+            <div id="errorOutput" class="output-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Debugging</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

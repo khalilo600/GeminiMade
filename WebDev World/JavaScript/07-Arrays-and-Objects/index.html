@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>07 Arrays and Objects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>07 Arrays and Objects</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to Arrays and Objects</h2>
+            <p>Arrays and Objects are fundamental data structures in JavaScript used to store collections of data. They allow you to organize complex information in a structured way.</p>
+        </section>
+
+        <section>
+            <h2>Arrays:</h2>
+            <p>An array is a special variable that can hold more than one value. Arrays are zero-indexed, meaning the first element is at index 0.</p>
+
+            <h3>Creating Arrays:</h3>
+            <pre><code>// Using array literal (most common)
+const fruits = ["Apple", "Banana", "Cherry"];
+
+// Using the Array constructor (less common)
+const cars = new Array("Ford", "BMW", "Audi");</code></pre>
+
+            <h3>Accessing Array Elements:</h3>
+            <pre><code>console.log(fruits[0]); // Output: "Apple"
+console.log(cars[1]);   // Output: "BMW"</code></pre>
+
+            <h3>Modifying Arrays:</h3>
+            <pre><code>fruits[1] = "Orange"; // fruits is now ["Apple", "Orange", "Cherry"]
+fruits.push("Grape"); // Add element to the end
+fruits.pop();         // Remove last element
+fruits.unshift("Mango"); // Add element to the beginning
+fruits.shift();        // Remove first element</code></pre>
+
+            <h3>Array Properties and Methods:</h3>
+            <ul>
+                <li><code>length</code>: Returns the number of elements in an array.</li>
+                <li><code>push()</code>, <code>pop()</code>, <code>shift()</code>, <code>unshift()</code>: Add/remove elements from ends.</li>
+                <li><code>splice()</code>, <code>slice()</code>: More advanced modification and extraction.</li>
+                <li><code>forEach()</code>, <code>map()</code>, <code>filter()</code>, <code>reduce()</code>: Higher-order functions for iteration and transformation.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Objects:</h2>
+            <p>An object is a standalone entity, with properties and types. In JavaScript, almost everything is an object. Objects are used to store collections of key-value pairs.</p>
+
+            <h3>Creating Objects:</h3>
+            <pre><code>const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 30,
+  isStudent: false,
+  hobbies: ["reading", "hiking"],
+  address: {
+    street: "123 Main St",
+    city: "Anytown"
+  },
+  greet: function() {
+    return "Hello, my name is " + this.firstName;
+  }
+};</code></pre>
+
+            <h3>Accessing Object Properties:</h3>
+            <p><strong>Dot notation (preferred):</strong></p>
+            <pre><code>console.log(person.firstName); // Output: "John"</code></pre>
+            <p><strong>Bracket notation (for dynamic names or special characters):</strong></p>
+            <pre><code>console.log(person["lastName"]); // Output: "Doe"
+let propName = "age";
+console.log(person[propName]);  // Output: 30</code></pre>
+
+            <h3>Modifying Objects:</h3>
+            <pre><code>person.age = 31; // Update property
+person.job = "Developer"; // Add new property
+delete person.isStudent; // Delete property</code></pre>
+
+            <h3>Object Methods:</h3>
+            <ul>
+                <li><code>Object.keys()</code>: Returns an array of property names.</li>
+                <li><code>Object.values()</code>: Returns an array of property values.</li>
+                <li><code>Object.entries()</code>: Returns an array of <code>[key, value]</code> pairs.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Interactive Example:</h2>
+            <button id="demonstrateButton">Demonstrate Arrays & Objects</button>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Arrays and Objects</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

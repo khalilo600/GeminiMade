@@ -1,0 +1,121 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.quiz-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #4a90e2;
+    margin-bottom: 25px;
+}
+
+#quiz {
+    margin-top: 20px;
+}
+
+#question {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.btn-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #e0e0e0;
+    color: #333;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #d0d0d0;
+    transform: translateY(-2px);
+}
+
+.btn.correct {
+    background-color: #8bc34a;
+    color: white;
+}
+
+.btn.incorrect {
+    background-color: #f44336;
+    color: white;
+}
+
+#next-btn {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+#next-btn:hover {
+    background-color: #357ABD;
+}
+
+#result {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+#result h2 {
+    color: #4a90e2;
+    margin-bottom: 15px;
+}
+
+#result p {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+}
+
+#restart-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#restart-btn:hover {
+    background-color: #218838;
+}
+
+.hide {
+    display: none;
+}

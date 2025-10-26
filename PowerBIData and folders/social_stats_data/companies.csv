@@ -1,0 +1,301 @@
+CompanyID,CompanyName,Industry,GeographyID
+1,Moody-Wolfe,Finance,474
+2,Ryan-Pennington,Government,139
+3,Scott-Brown,Government,494
+4,Hartman PLC,Healthcare,271
+5,"Reyes, Pittman and Mercer",Retail,233
+6,"Smith, Smith and Blackwell",Technology,220
+7,Gilbert and Sons,Manufacturing,414
+8,Whitaker-Martinez,Healthcare,73
+9,"Gonzalez, Ortega and Davis",Government,451
+10,Myers-Williams,Manufacturing,318
+11,Richards-Walton,Hospitality,292
+12,"Poole, Fox and House",Hospitality,132
+13,"Cooper, Gonzales and Powell",Retail,443
+14,Brown LLC,Healthcare,317
+15,"Valencia, Foster and Martin",Manufacturing,406
+16,Scott Group,Education,207
+17,"Cobb, Garcia and Cohen",Technology,274
+18,Soto Group,Government,215
+19,"Lang, Banks and Ramirez",Retail,471
+20,Phelps Ltd,Retail,265
+21,"Yoder, Griffith and Morgan",Manufacturing,77
+22,"Nelson, Garza and Sanchez",Manufacturing,355
+23,Walters Group,Retail,408
+24,Gonzales-Padilla,Finance,255
+25,Cline PLC,Healthcare,314
+26,"Jones, Fisher and Acosta",Technology,496
+27,Lopez-Mccoy,Finance,173
+28,Poole-Smith,Education,462
+29,Walker Group,Government,312
+30,Todd-Allen,Retail,112
+31,Rodriguez-Shaw,Manufacturing,25
+32,Spencer-Nunez,Manufacturing,62
+33,Alvarez-Clayton,Finance,133
+34,"Hill, Moore and Cervantes",Education,361
+35,Christian LLC,Finance,181
+36,Allen Group,Government,406
+37,"Martinez, Larson and Adams",Finance,335
+38,Washington-Dixon,Hospitality,422
+39,Erickson and Sons,Government,14
+40,Silva LLC,Finance,491
+41,Sims-Bates,Retail,471
+42,Vazquez-Burns,Manufacturing,206
+43,"Smith, Marshall and Green",Retail,375
+44,Williams-Leblanc,Healthcare,349
+45,Silva-Johnson,Technology,356
+46,Miller and Sons,Education,255
+47,"Lee, Smith and Burnett",Finance,464
+48,Richardson-Coleman,Healthcare,306
+49,Singleton Ltd,Government,226
+50,Brown Inc,Healthcare,159
+51,Pena-Rhodes,Government,366
+52,Duncan-Leon,Technology,385
+53,"Nelson, Diaz and Hernandez",Healthcare,77
+54,"Watkins, Smith and Jones",Education,494
+55,Arias Group,Education,455
+56,"Phillips, Norris and Lewis",Technology,418
+57,"Brown, Miller and Carter",Finance,205
+58,"Medina, Gardner and Williams",Finance,23
+59,Roberts LLC,Healthcare,308
+60,"Fisher, Hanna and Howell",Education,33
+61,Lopez LLC,Government,28
+62,"Bennett, Evans and Flores",Hospitality,172
+63,"Armstrong, Gordon and Burke",Hospitality,221
+64,"Cooper, Harrison and Cline",Retail,362
+65,"Garcia, Shea and Norton",Technology,208
+66,Webb Ltd,Education,317
+67,"Hatfield, Wood and Cooper",Retail,480
+68,Sexton-Kelley,Hospitality,80
+69,"Campbell, Floyd and Shaffer",Education,219
+70,Mosley-Williams,Government,84
+71,"Diaz, Johnson and Koch",Finance,148
+72,Gardner-Marshall,Healthcare,342
+73,Reed-Hull,Government,57
+74,Barnes-Maldonado,Manufacturing,81
+75,Brown-Fisher,Healthcare,278
+76,Garcia-Hess,Government,159
+77,Zimmerman-Reynolds,Healthcare,74
+78,Rojas-Jennings,Finance,136
+79,Solis-Jacobs,Technology,107
+80,Neal Inc,Manufacturing,378
+81,Ramos-Byrd,Government,44
+82,Lewis LLC,Technology,330
+83,"Keller, Barker and Hunter",Hospitality,232
+84,Rodriguez-Johnson,Healthcare,354
+85,"Davidson, Cruz and Bentley",Healthcare,138
+86,"Brooks, Martin and Garcia",Finance,37
+87,"Long, Stephens and Montgomery",Finance,133
+88,Livingston-Gilmore,Government,168
+89,"Shelton, Castro and Wheeler",Finance,464
+90,Odonnell-Hall,Healthcare,276
+91,Green-Carr,Technology,458
+92,"Holmes, Weiss and Taylor",Hospitality,222
+93,Stokes and Sons,Manufacturing,427
+94,"Armstrong, Miller and Miller",Manufacturing,482
+95,Myers Inc,Technology,495
+96,"Bailey, Mcdonald and Massey",Retail,251
+97,Holt-Hernandez,Healthcare,494
+98,Harrington and Sons,Education,409
+99,Garcia-Hicks,Retail,438
+100,"Ford, Garcia and Chambers",Hospitality,181
+101,Parker-Maynard,Finance,144
+102,Armstrong-Martinez,Government,210
+103,Hanson PLC,Technology,371
+104,Fuller LLC,Government,70
+105,Wright Inc,Education,51
+106,Flores-Wilson,Government,38
+107,"Howard, Mcclure and Parker",Government,46
+108,Porter PLC,Manufacturing,458
+109,Madden and Sons,Technology,50
+110,Gutierrez-Carter,Technology,124
+111,Clark-Reed,Education,60
+112,Miller-Barton,Education,96
+113,Castaneda PLC,Government,215
+114,"Jackson, Harvey and Weber",Government,341
+115,"Russell, Velazquez and King",Technology,311
+116,"Rowland, Hopkins and Pacheco",Technology,338
+117,Buckley-Miller,Finance,9
+118,"Davis, Martin and Wilkerson",Healthcare,133
+119,"Harper, White and Fleming",Hospitality,120
+120,Bruce-Jones,Manufacturing,241
+121,"Jennings, Douglas and Sheppard",Education,56
+122,Thomas-Davis,Hospitality,363
+123,Ray Ltd,Retail,287
+124,Roach Inc,Healthcare,61
+125,"Sloan, Choi and Conway",Retail,146
+126,Mccall-Christian,Retail,397
+127,Mcdaniel-Wilcox,Healthcare,21
+128,"Jenkins, Callahan and Miller",Retail,188
+129,Porter-Lloyd,Government,481
+130,"Wong, Adams and Buck",Healthcare,491
+131,"Donovan, Carey and Smith",Healthcare,60
+132,"Adams, Wyatt and Vincent",Hospitality,82
+133,Benton and Sons,Government,117
+134,Mcintyre PLC,Healthcare,403
+135,Mason-Alexander,Hospitality,131
+136,Moreno and Sons,Healthcare,222
+137,Henry PLC,Hospitality,283
+138,Bell-Lyons,Manufacturing,393
+139,Benitez-Washington,Education,71
+140,"Stark, Bean and Burch",Finance,415
+141,Kim-Holland,Retail,425
+142,Young-Ellison,Government,196
+143,Simon-Holland,Manufacturing,377
+144,"Sheppard, Meyers and Jefferson",Hospitality,394
+145,"Collins, Fitzgerald and Peterson",Hospitality,239
+146,Hamilton-Williams,Education,111
+147,Wilson Ltd,Government,317
+148,"Rodriguez, Simon and Anderson",Government,247
+149,Sharp-Pham,Manufacturing,197
+150,"Brown, Moore and Casey",Manufacturing,482
+151,Cox Inc,Finance,158
+152,Cole-Nelson,Manufacturing,60
+153,"Scott, Glenn and Harris",Education,312
+154,Johnson LLC,Education,13
+155,"Lucas, Young and Warner",Technology,325
+156,"Cox, Jackson and Thomas",Education,66
+157,Salinas Ltd,Government,38
+158,"Adams, Harrington and Harrison",Technology,156
+159,Nash Ltd,Healthcare,389
+160,"Ryan, Brooks and Booth",Manufacturing,299
+161,Gonzalez-Wilkerson,Hospitality,252
+162,Baldwin Group,Education,224
+163,"Reyes, Cisneros and Woodward",Manufacturing,469
+164,Murphy-Mcguire,Healthcare,458
+165,"Cox, Phelps and Miller",Healthcare,36
+166,Wong-Lewis,Retail,233
+167,Richardson-Sharp,Healthcare,1
+168,Myers-Johnson,Government,465
+169,Gardner LLC,Government,205
+170,"Davis, Schroeder and Johnson",Education,128
+171,Allen Ltd,Retail,157
+172,"Hurst, Ponce and Torres",Manufacturing,220
+173,Farmer-Leblanc,Technology,174
+174,Sanchez-Vazquez,Technology,177
+175,Gardner Inc,Education,142
+176,"Ball, Martinez and Yoder",Finance,410
+177,Gilbert-Holt,Government,38
+178,Hatfield-Warner,Government,373
+179,"Stephenson, Bond and Hubbard",Government,320
+180,"Griffin, Griffin and Bautista",Retail,218
+181,Rogers-Graham,Retail,167
+182,Evans-Buchanan,Government,296
+183,Guzman PLC,Manufacturing,298
+184,"Taylor, Erickson and Schmidt",Manufacturing,297
+185,Nguyen PLC,Hospitality,97
+186,Bullock-Howell,Manufacturing,269
+187,"Guzman, Shea and Adams",Hospitality,121
+188,"Chapman, Scott and Peters",Finance,78
+189,"Moran, Boyd and Brown",Healthcare,128
+190,Vaughan-Williams,Technology,392
+191,"Austin, Terry and Villarreal",Healthcare,461
+192,Rivera-Walker,Finance,200
+193,"Herrera, Bradley and Carter",Finance,473
+194,"Chang, Johnson and Rivas",Technology,332
+195,Reid Inc,Technology,496
+196,Gay-Franco,Education,82
+197,"Farmer, Lee and Pierce",Hospitality,208
+198,Gutierrez-Wallace,Finance,277
+199,Beck Inc,Hospitality,178
+200,Hill-Salinas,Government,178
+201,"Lewis, Anderson and Murphy",Manufacturing,63
+202,Escobar and Sons,Government,379
+203,Watts-Jones,Hospitality,346
+204,Higgins Group,Hospitality,369
+205,Marsh-Flores,Retail,358
+206,"Smith, Lopez and Davis",Government,119
+207,Andrews-Pratt,Technology,329
+208,Ruiz and Sons,Education,422
+209,Williams Inc,Government,48
+210,"Reed, Doyle and Huber",Hospitality,21
+211,"Gardner, Obrien and Cross",Education,72
+212,Hansen and Sons,Hospitality,297
+213,"Medina, Gray and Herrera",Technology,188
+214,Young-Steele,Retail,28
+215,"Mcdaniel, Cooper and Day",Manufacturing,462
+216,Jones Inc,Finance,366
+217,"Sanders, Contreras and Wright",Hospitality,414
+218,Cline LLC,Healthcare,251
+219,"Bishop, Warner and Tucker",Hospitality,6
+220,James-Carter,Technology,354
+221,"Bowers, Daniels and Collins",Retail,85
+222,Dodson Group,Healthcare,117
+223,Hodges Group,Retail,425
+224,"Jackson, Boyer and Washington",Hospitality,68
+225,Lopez PLC,Hospitality,232
+226,"Bell, Bryant and Frank",Government,176
+227,Jones-Moore,Education,348
+228,Bell and Sons,Hospitality,181
+229,"Olson, Myers and Anderson",Government,350
+230,"Lewis, Warren and Wright",Retail,339
+231,Murphy Group,Government,216
+232,Bailey LLC,Education,150
+233,May LLC,Government,244
+234,Sandoval-Long,Manufacturing,489
+235,Watkins Group,Finance,151
+236,Wallace-Hall,Technology,130
+237,Wright PLC,Healthcare,247
+238,Owens Inc,Education,174
+239,Newton PLC,Technology,94
+240,"Hayes, Flores and Jones",Government,239
+241,Park-Davis,Retail,195
+242,Brandt PLC,Retail,67
+243,Crosby-Williamson,Hospitality,197
+244,"Griffin, Banks and Roberts",Finance,444
+245,Owens-Tapia,Government,75
+246,"Garcia, Thomas and Martinez",Hospitality,120
+247,Fuentes-Glass,Finance,387
+248,Williams-Jones,Education,304
+249,Ho-Khan,Hospitality,188
+250,"Davis, Blackwell and Bell",Finance,88
+251,Goodwin and Sons,Healthcare,414
+252,"Ford, Horton and Osborne",Government,449
+253,Espinoza and Sons,Hospitality,63
+254,Anderson-Baker,Finance,361
+255,Bradford LLC,Education,67
+256,Jones and Sons,Manufacturing,34
+257,Fitzgerald-Jackson,Manufacturing,350
+258,Hayes Inc,Manufacturing,353
+259,Roy-Martinez,Government,289
+260,Howell Group,Government,42
+261,"Fields, Little and Hunt",Hospitality,372
+262,"Cervantes, Carter and Jones",Retail,200
+263,Bryant Group,Manufacturing,39
+264,Jackson-Rodriguez,Technology,411
+265,Johnson-Fitzgerald,Manufacturing,55
+266,"Fisher, Roberts and Bowen",Technology,164
+267,Taylor Inc,Retail,235
+268,"Lee, Harris and Brown",Retail,351
+269,Thompson-Joyce,Retail,96
+270,"Fields, Colon and Young",Healthcare,237
+271,Romero LLC,Finance,264
+272,"Taylor, Hogan and Galvan",Technology,247
+273,"Macdonald, Martin and Miller",Retail,10
+274,Bailey-Watkins,Education,144
+275,Stewart-Greene,Hospitality,101
+276,Parks PLC,Government,221
+277,"Newman, Smith and Peters",Government,1
+278,Foley-Williams,Education,312
+279,"Reed, Chambers and Young",Government,246
+280,Clark-Carroll,Education,66
+281,"Gross, Jackson and Johnson",Retail,110
+282,Wilcox Group,Healthcare,206
+283,Barnes LLC,Manufacturing,4
+284,Rivera-Jackson,Technology,262
+285,Vazquez-Hansen,Finance,269
+286,"Roberson, Gonzalez and Hernandez",Education,453
+287,Hernandez PLC,Finance,18
+288,Stevens Inc,Manufacturing,255
+289,"Wood, Walsh and Mason",Hospitality,42
+290,Burch Inc,Government,232
+291,Miller Group,Retail,18
+292,"Noble, Evans and Torres",Retail,449
+293,"Holland, Sanders and Williams",Retail,276
+294,Abbott Group,Finance,63
+295,Munoz-White,Healthcare,5
+296,Rose-Green,Hospitality,405
+297,Williams-Mcmillan,Manufacturing,305
+298,"Hendrix, Lucas and Nichols",Technology,198
+299,Bernard-Taylor,Finance,87
+300,Burns-Coleman,Hospitality,242

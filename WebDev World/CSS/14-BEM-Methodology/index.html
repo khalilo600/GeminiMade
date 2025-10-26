@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEM Methodology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>BEM Methodology Demonstration</h1>
+
+    <section>
+        <h2>Example: `card` Block</h2>
+        <div class="card">
+            <img class="card__image" src="https://via.placeholder.com/150" alt="Card Image">
+            <div class="card__content">
+                <h3 class="card__title">Card Title</h3>
+                <p class="card__text">This is some descriptive text for the card content.</p>
+                <button class="card__button">Read More</button>
+            </div>
+        </div>
+
+        <h2>Example: `button` Block with Modifiers</h2>
+        <button class="button">Default Button</button>
+        <button class="button button--primary">Primary Button</button>
+        <button class="button button--secondary">Secondary Button</button>
+        <button class="button button--large">Large Button</button>
+
+        <h2>Example: `menu` Block with Elements and Modifiers</h2>
+        <nav class="menu">
+            <ul class="menu__list">
+                <li class="menu__item"><a href="#" class="menu__link menu__link--active">Home</a></li>
+                <li class="menu__item"><a href="#" class="menu__link">About</a></li>
+                <li class="menu__item"><a href="#" class="menu__link">Services</a></li>
+                <li class="menu__item"><a href="#" class="menu__link">Contact</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

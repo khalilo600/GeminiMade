@@ -1,0 +1,71 @@
+### 3. Shipping Agency Database
+
+**Main Forms:**
+
+*   **Customers Form:**
+    *   **Purpose:** Primary interface for adding, editing, and viewing customer details.
+    *   **Fields:** `CustomerID`, `FirstName`, `LastName`, `Address`, `PhoneNumber`, `Email`.
+*   **Recipients Form:**
+    *   **Purpose:** Manage recipient information.
+    *   **Fields:** `RecipientID`, `FirstName`, `LastName`, `Address`, `PhoneNumber`.
+*   **Carriers Form:**
+    *   **Purpose:** Manage shipping carrier details.
+    *   **Fields:** `CarrierID`, `CarrierName`, `Address`, `PhoneNumber`.
+*   **Vessels Form:**
+    *   **Purpose:** Manage vessel information.
+    *   **Fields:** `VesselID`, `VesselName`, `VesselType`, `CarrierID`.
+    *   **Controls:** Combo box for `CarrierID`.
+*   **Routes Form:**
+    *   **Purpose:** Manage shipping routes.
+    *   **Fields:** `RouteID`, `Origin`, `Destination`, `Distance`.
+*   **Employees Form:**
+    *   **Purpose:** Manage employee information.
+    *   **Fields:** `EmployeeID`, `FirstName`, `LastName`, `JobTitle`, `PhoneNumber`, `Email`.
+*   **Shipments Form:**
+    *   **Purpose:** Track individual shipments.
+    *   **Fields:** `ShipmentID`, `CustomerID`, `RecipientID`, `VesselID`, `RouteID`, `EmployeeID`, `ShipmentDate`, `ExpectedDeliveryDate`, `ActualDeliveryDate`, `Status`, `Weight`.
+    *   **Controls:** Combo boxes for `CustomerID`, `RecipientID`, `VesselID`, `RouteID`, `EmployeeID`.
+*   **Invoices Form:**
+    *   **Purpose:** Manage invoices for shipments.
+    *   **Fields:** `InvoiceID`, `ShipmentID`, `InvoiceDate`, `TotalAmount`, `PaymentStatus`.
+    *   **Controls:** Combo box for `ShipmentID`.
+
+**Nested Forms (Subforms):**
+
+*   **Customer Details Form (Main Form: Customers):**
+    *   **Subform: Shipments Subform:**
+        *   **Purpose:** Display all shipments initiated by this customer.
+        *   **Fields:** `ShipmentID`, `RecipientName` (from Recipients), `ShipmentDate`, `Status`, `TotalAmount` (from Invoices).
+        *   **Link:** `CustomerID` (Main) to `CustomerID` (Subform).
+*   **Shipment Details Form (Main Form: Shipments):**
+    *   **Subform 1: Invoice Subform:**
+        *   **Purpose:** Display the invoice details for the current shipment.
+        *   **Fields:** `InvoiceID`, `InvoiceDate`, `TotalAmount`, `PaymentStatus`.
+        *   **Link:** `ShipmentID` (Main) to `ShipmentID` (Subform).
+    *   **Subform 2: Tracking Updates Subform (Requires a new `TrackingUpdates` table):**
+        *   **Purpose:** Show detailed tracking events for the shipment.
+        *   **Fields:** `UpdateDate`, `Location`, `Description`.
+        *   **Link:** `ShipmentID` (Main) to `ShipmentID` (Subform).
+*   **Carrier Details Form (Main Form: Carriers):**
+    *   **Subform: Vessels Subform:**
+        *   **Purpose:** List all vessels operated by this carrier.
+        *   **Fields:** `VesselName`, `VesselType`.
+        *   **Link:** `CarrierID` (Main) to `CarrierID` (Subform).
+
+**Other Access Features:**
+
+*   **Navigation Form:**
+    *   A central "Dashboard" with buttons to open main forms (Customers, Shipments, etc.) and key reports.
+*   **Reports:**
+    *   **Shipment Tracking Report:** A report showing the full journey and status of a specific shipment.
+    *   **Customer Shipment History:** A report detailing all shipments for a selected customer.
+    *   **Carrier Performance Report:** A report summarizing on-time delivery rates and volume for each carrier.
+    *   **Outstanding Invoices Report:** A report listing all invoices with a "Pending" or "Unpaid" status.
+*   **Queries:**
+    *   **Shipments_ByStatus:** Filter shipments by their current status.
+    *   **Invoices_Overdue:** Find invoices where `PaymentStatus` is "Unpaid" and `InvoiceDate` is past due.
+    *   **Vessels_ByCarrier:** List all vessels belonging to a specific carrier.
+*   **Macros/VBA:**
+    *   **Automate Status Updates:** A macro to update shipment status based on tracking events.
+    *   **Generate Invoice:** A button on the Shipments form to automatically generate an invoice for the current shipment.
+    *   **Search Functionality:** Implement search boxes on main forms for quick record lookup.

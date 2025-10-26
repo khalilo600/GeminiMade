@@ -1,0 +1,16 @@
+TeacherID,FirstName,LastName,Email,PhoneNumber,DepartmentID
+1,Charles,White,lewisjudy@example.com,4642758141,3
+2,Tamara,Hunt,dnelson@example.org,+1-524-322-1969x086,1
+3,Brandon,Gomez,gregorysullivan@example.org,533-968-8645x94336,2
+4,Joseph,Warren,lbishop@example.net,4128213704,3
+5,Richard,Young,melissajacobs@example.org,246-490-5624x86389,4
+6,Daniel,Olson,rayruth@example.com,9223467005,1
+7,Maurice,Daniels,josephmalone@example.net,446-499-4541x10961,3
+8,Cindy,Allen,jacobsonjohnny@example.org,(393)493-6295,4
+9,Steven,Singleton,lindsay94@example.net,312.244.7063,4
+10,Christopher,Haynes,ericsweeney@example.org,(549)967-6145x3285,1
+11,David,Mason,ahampton@example.net,338.734.3223,4
+12,Sabrina,Martinez,vsalazar@example.org,001-431-954-4321x1007,4
+13,Charlotte,Oliver,tjacobs@example.org,270.594.0411x29573,3
+14,Sarah,Norton,erik44@example.net,001-564-353-0312,3
+15,Brandy,Torres,paynekrista@example.com,210.856.5078,4

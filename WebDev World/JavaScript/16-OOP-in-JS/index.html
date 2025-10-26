@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>16 OOP in JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>16 OOP in JavaScript</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to OOP in JavaScript</h2>
+            <p>Object-Oriented Programming (OOP) is a programming paradigm based on the concept of "objects", which can contain data (attributes or properties) and code (methods). JavaScript, while primarily a prototype-based language, provides syntax (ES6 classes) that makes it easier to implement OOP principles like encapsulation, inheritance, and polymorphism.</p>
+        </section>
+
+        <section>
+            <h2>Key OOP Concepts:</h2>
+            <ul>
+                <li><strong>Encapsulation:</strong> Bundling data and methods within a single unit (object), restricting direct access to some components.</li>
+                <li><strong>Inheritance:</strong> A mechanism where a new class derives properties and methods from an existing class, promoting code reuse.</li>
+                <li><strong>Polymorphism:</strong> The ability of an object to take on many forms, often referring to methods behaving differently based on the object's type.</li>
+                <li><strong>Abstraction:</strong> Hiding complex implementation details and showing only necessary features.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Classes (ES6+):</h2>
+            <p>ES6 <code>class</code> syntax provides a cleaner and more familiar way to create objects and handle inheritance.</p>
+
+            <h3>Defining a Class:</h3>
+            <pre><code>class Animal {
+  constructor(name, species) {
+    this.name = name;
+    this.species = species;
+  }
+
+  makeSound() {
+    console.log("Generic animal sound");
+  }
+
+  // Getter
+  get info() {
+    return `${this.name} is a ${this.species}.`;
+  }
+
+  // Setter
+  set newName(name) {
+    this.name = name;
+  }
+
+  // Static method (belongs to the class itself, not instances)
+  static identify() {
+    console.log("This is an Animal class.");
+  }
+}
+
+const dog = new Animal("Buddy", "Dog");
+console.log(dog.info);
+dog.makeSound();
+Animal.identify();</code></pre>
+
+            <h3>Inheritance with <code>extends</code> and <code>super</code>:</h3>
+            <pre><code>class Dog extends Animal {
+  constructor(name, breed) {
+    super(name, "Dog"); // Call parent constructor
+    this.breed = breed;
+  }
+
+  makeSound() {
+    console.log("Woof! Woof!"); // Polymorphism: overrides parent method
+  }
+
+  fetch() {
+    console.log(`${this.name} is fetching the ball.`);
+  }
+}
+
+const myDog = new Dog("Max", "Golden Retriever");
+console.log(myDog.info);
+myDog.makeSound();
+myDog.fetch();
+
+const cat = new Animal("Whiskers", "Cat");
+cat.makeSound();</code></pre>
+        </section>
+
+        <section>
+            <h2>Prototypes (Under the Hood):</h2>
+            <p>Before ES6 classes, OOP in JavaScript was primarily achieved through prototypes. Every JavaScript object has a prototype, from which it inherits properties and methods.</p>
+            <pre><code>function Person(name) {
+  this.name = name;
+}
+
+Person.prototype.greet = function() {
+  return `Hello, my name is ${this.name}.`;
+};
+
+const p1 = new Person("Eve");
+console.log(p1.greet());</code></pre>
+        </section>
+
+        <section>
+            <h2>Interactive Example:</h2>
+            <button id="demonstrateButton">Demonstrate OOP Concepts</button>
+            <div id="output" class="output-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 OOP in JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

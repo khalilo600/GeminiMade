@@ -1,0 +1,201 @@
+SchoolID,SchoolName,SchoolType,GeographyID
+1,"Stephens, Gibson and Smith Institute",University,54
+2,Phillips-Clay School,University,412
+3,Avery Ltd Institute,Secondary,335
+4,"Boyd, Romero and Jones School",Primary,321
+5,Miller Group University,University,472
+6,Day-King Institute,Vocational,361
+7,"Gonzales, Harris and Thompson School",University,95
+8,Wilson Group Institute,University,458
+9,Lee LLC Institute,University,64
+10,Hensley-Ayala Academy,Primary,252
+11,Medina LLC University,Secondary,439
+12,Grant-Taylor School,Primary,371
+13,Murphy and Sons University,Primary,448
+14,"Watts, Ruiz and Patton School",Primary,392
+15,Moore PLC Institute,Primary,428
+16,Maddox-Pittman University,Primary,457
+17,Wright LLC Academy,Secondary,36
+18,"Gross, Johnson and Jenkins School",Vocational,209
+19,Moore Group University,Vocational,60
+20,Case PLC Academy,Secondary,273
+21,Ellison-Barrett Institute,University,176
+22,Merritt Inc School,Secondary,13
+23,"Carlson, Carrillo and Thomas University",University,61
+24,"Zimmerman, Byrd and Freeman Academy",Secondary,363
+25,"Lee, Jones and Barnes School",Primary,445
+26,Savage and Sons Academy,University,321
+27,Smith Group School,Vocational,144
+28,Gates-Brown Institute,Primary,239
+29,Gardner-Williams University,Secondary,66
+30,"Davies, Johnson and Johnson Academy",Secondary,130
+31,Parsons-Williams Institute,Primary,480
+32,"Cortez, Green and Wilson Academy",Vocational,90
+33,Gomez-Smith University,Primary,35
+34,Williams LLC Academy,Primary,152
+35,West PLC School,Vocational,235
+36,"Huffman, Sawyer and Gonzales Institute",Secondary,16
+37,Johnson LLC Institute,University,287
+38,"Noble, Jenkins and Gonzales University",Vocational,121
+39,Chandler and Sons School,Vocational,151
+40,Douglas Inc Academy,University,371
+41,Wang Inc Academy,Primary,141
+42,Bush Group School,University,34
+43,"Richmond, Brewer and Gray School",Primary,240
+44,Roberts Ltd Academy,Vocational,50
+45,Campbell LLC Academy,Primary,344
+46,"Parsons, Shaffer and Ross Institute",University,98
+47,Mills and Sons University,Vocational,237
+48,Williams-Perry Institute,Primary,435
+49,"Doyle, Miller and Manning Academy",Secondary,245
+50,Hutchinson Inc School,Primary,148
+51,Adams Ltd Academy,Primary,9
+52,Ashley LLC Institute,Vocational,453
+53,Brown-James Institute,Secondary,366
+54,"Lopez, Lopez and Price School",Vocational,150
+55,Scott Inc University,Vocational,31
+56,"Best, Miller and Flores Institute",Vocational,40
+57,Hernandez Inc School,Vocational,252
+58,"Tran, Davis and Porter University",Vocational,71
+59,Johnson-Richmond Academy,Secondary,227
+60,"Patton, Williams and Cox Academy",University,95
+61,Hawkins-Johnson Academy,Vocational,368
+62,Stone-Woods University,Vocational,362
+63,Sanchez Group School,Vocational,32
+64,Ho-Bonilla Academy,University,438
+65,"Miller, Martinez and Ritter Institute",University,374
+66,"Watson, Rogers and Mccoy Academy",Primary,23
+67,Campbell Ltd Academy,University,258
+68,Walton-Hanna Institute,Primary,195
+69,"Spencer, Lowery and Miller Institute",Secondary,276
+70,"Cruz, Nguyen and Horton Academy",Secondary,462
+71,Cisneros LLC Institute,Vocational,83
+72,Vega Inc Institute,Secondary,275
+73,Hamilton Group Institute,Vocational,32
+74,"Fleming, Gomez and Steele Institute",University,269
+75,White-Cruz Academy,Primary,313
+76,"Gordon, White and Hill School",Vocational,180
+77,May LLC School,University,101
+78,"Ball, Hammond and Hansen University",Vocational,139
+79,Hines-Smith School,University,7
+80,Lane-Holt Institute,Vocational,167
+81,Mullen-Howard Academy,Primary,83
+82,"Jenkins, Martinez and Sanchez School",University,412
+83,"Mckee, Christian and Hamilton Institute",Primary,365
+84,Estes LLC Institute,Primary,127
+85,Brady PLC Academy,Vocational,34
+86,"Hernandez, Farley and Cisneros Academy",Vocational,411
+87,Jenkins-Nguyen Institute,University,498
+88,Edwards LLC Academy,Secondary,287
+89,Hernandez-Dean School,Vocational,31
+90,Gould-Gutierrez University,Primary,117
+91,Cox-Bell University,Secondary,242
+92,"Fox, Arnold and Gibson Institute",Primary,110
+93,Ortiz Inc Institute,Secondary,326
+94,"Lopez, Hunter and Taylor Academy",Vocational,456
+95,White Ltd Academy,Primary,189
+96,Anderson Ltd School,University,79
+97,Johnston Ltd Academy,Vocational,151
+98,Preston-Hughes Academy,Secondary,453
+99,Martinez Inc School,Secondary,3
+100,"Reynolds, Goodwin and Keith School",Secondary,436
+101,Beard Inc University,Primary,321
+102,"Smith, Gordon and Smith Institute",Secondary,195
+103,Edwards Ltd School,Secondary,214
+104,Cole-Meyer School,Vocational,220
+105,Roberts Ltd Institute,Primary,442
+106,Lozano-Hamilton Institute,University,126
+107,Skinner PLC Academy,Primary,387
+108,"Robbins, Bailey and Golden School",University,190
+109,Sparks-Young Institute,Primary,468
+110,"Carr, Richardson and Burnett University",University,214
+111,Juarez PLC University,University,486
+112,Weaver PLC School,University,123
+113,Navarro Inc University,Primary,244
+114,Carrillo-White Academy,University,464
+115,Moon Ltd Academy,Vocational,379
+116,Potter-Robbins University,Vocational,493
+117,Martinez-Brown University,Vocational,287
+118,Kirby Inc School,Vocational,205
+119,Nelson Inc University,University,54
+120,Rodriguez-Smith School,Primary,437
+121,Walton-Vang School,Vocational,308
+122,"Robinson, Bryant and Johnson University",Secondary,30
+123,"Thomas, Alexander and Blake Institute",Primary,347
+124,Lara-Wilson University,University,12
+125,Bright-Patel University,University,472
+126,"Berry, Young and Morris Academy",University,365
+127,Martin PLC Academy,Primary,316
+128,Johnson-Silva Academy,University,247
+129,Wood-Myers Academy,Primary,227
+130,Anderson PLC School,University,278
+131,"Shepherd, Anderson and Roberts University",Vocational,74
+132,Vasquez PLC Academy,Primary,396
+133,Obrien Group School,Secondary,430
+134,"Bishop, Schwartz and Rivera Institute",Secondary,128
+135,Kim Group University,University,378
+136,"Mcgrath, Thompson and Brewer School",Secondary,307
+137,Mills-Edwards School,Vocational,15
+138,Myers-Nunez University,Secondary,92
+139,"Le, Carter and Campos Academy",Vocational,165
+140,Huff-Weber Academy,Vocational,186
+141,Peterson-Walker Academy,Secondary,485
+142,Fernandez and Sons School,Primary,471
+143,Peters Inc University,University,50
+144,Oliver LLC University,Secondary,434
+145,"Simmons, Freeman and Davis Institute",Vocational,486
+146,"Miller, Estrada and Webb University",Secondary,243
+147,Hammond Ltd School,Vocational,119
+148,Davis PLC Institute,University,162
+149,Faulkner-Webb University,University,182
+150,"Olsen, Rich and Hernandez University",University,309
+151,"Chen, Stone and Oliver Academy",Vocational,323
+152,King Group Institute,University,460
+153,"Dyer, Aguilar and Hill Academy",University,182
+154,"Flynn, May and Miller Academy",University,286
+155,"Anderson, Brown and Pineda School",University,321
+156,Logan Inc University,Secondary,400
+157,Morgan-Brewer Institute,Primary,405
+158,Perkins-Yang School,University,30
+159,Davis-Lopez Academy,Primary,470
+160,Sharp LLC School,Vocational,196
+161,"Mcgee, Ball and Perry School",University,93
+162,"Villegas, May and Fritz Institute",Secondary,291
+163,Little-Nichols Institute,Primary,118
+164,Phillips Ltd Institute,Vocational,220
+165,Robinson-Powell School,Primary,450
+166,"Young, Cervantes and Pope Academy",Primary,365
+167,"Fisher, Ruiz and Williams School",Vocational,71
+168,Osborne Ltd Academy,University,240
+169,Mooney LLC School,Primary,21
+170,"Williams, Wilson and Barnes Academy",Primary,324
+171,Ramsey-Frost School,Primary,413
+172,Collins PLC Institute,Primary,65
+173,Vasquez Ltd University,Primary,188
+174,Fuentes Inc Academy,Primary,430
+175,Morgan LLC School,Vocational,414
+176,Fuller PLC School,Primary,278
+177,"Green, Ellison and Woods Academy",Secondary,156
+178,Adams LLC School,Secondary,78
+179,Case-Anderson University,Secondary,303
+180,"Jennings, Stone and Smith Institute",Secondary,150
+181,"Boyd, Johnson and Sweeney University",University,343
+182,Baxter PLC Institute,Secondary,398
+183,Wood Ltd School,University,17
+184,Lopez Ltd Academy,University,441
+185,Long-Gonzalez Institute,Primary,48
+186,"Owens, Long and Simon University",Primary,66
+187,Johnson-Payne School,Vocational,320
+188,Rush-Schmitt Institute,University,492
+189,Cantrell Ltd University,Vocational,472
+190,Wilson PLC School,Primary,246
+191,"Castillo, Lang and Fernandez Institute",Vocational,184
+192,Smith Inc Academy,Vocational,449
+193,"Floyd, Williams and Walters Institute",Secondary,145
+194,Elliott-Mendoza Institute,Vocational,175
+195,"Leach, Hernandez and Golden Institute",Secondary,171
+196,"Kelly, Edwards and Martin Institute",Secondary,140
+197,Simpson LLC Academy,Primary,473
+198,Smith-Williams Academy,University,464
+199,"Coffey, Perez and Turner Academy",University,204
+200,"Warren, Thomas and Smith Institute",Primary,403

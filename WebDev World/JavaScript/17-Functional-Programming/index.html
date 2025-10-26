@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>17 Functional Programming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>17 Functional Programming</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to Functional Programming</h2>
+            <p>Functional Programming (FP) is a programming paradigm where programs are constructed by applying and composing functions. It is a declarative programming paradigm, meaning that programming is done with expressions or declarations instead of statements. In JavaScript, FP concepts are widely used, especially with array methods like <code>map</code>, <code>filter</code>, and <code>reduce</code>.</p>
+        </section>
+
+        <section>
+            <h2>Core Concepts of Functional Programming:</h2>
+
+            <h3>1. Pure Functions:</h3>
+            <p>A function is pure if it always returns the same result given the same arguments and produces no side effects.</p>
+            <pre><code>// Pure function
+function add(a, b) {
+  return a + b;
+}
+
+// Impure function (modifies external state)
+let total = 0;
+function addToTotal(num) {
+  total += num;
+  return total;
+}</code></pre>
+
+            <h3>2. Immutability:</h3>
+            <p>Data should not be changed after it's created. Instead of modifying existing data, create new data with the desired changes.</p>
+            <pre><code>const originalArray = [1, 2, 3];
+// Pure: Creates a new array
+const newArray = [...originalArray, 4];
+console.log(originalArray); // [1, 2, 3]
+console.log(newArray);     // [1, 2, 3, 4]</code></pre>
+
+            <h3>3. First-Class Functions:</h3>
+            <p>Functions are treated like any other variable. They can be assigned to variables, passed as arguments, or returned from other functions.</p>
+
+            <h3>4. Higher-Order Functions:</h3>
+            <p>Functions that take one or more functions as arguments, or return a function as their result. Examples: <code>map</code>, <code>filter</code>, <code>reduce</code>.</p>
+            <pre><code>const numbers = [1, 2, 3, 4, 5];
+
+// map: transforms each element into a new array
+const doubled = numbers.map(num => num * 2); // [2, 4, 6, 8, 10]
+
+// filter: creates a new array with elements that pass a test
+const evens = numbers.filter(num => num % 2 === 0); // [2, 4]
+
+// reduce: reduces an array to a single value
+const sum = numbers.reduce((acc, curr) => acc + curr, 0); // 15</code></pre>
+
+            <h3>5. Function Composition:</h3>
+            <p>Combining simple functions to build more complex ones. The output of one function becomes the input of the next.</p>
+            <pre><code>const toUpperCase = str => str.toUpperCase();
+const addExclamation = str => str + "!";
+const greet = str => addExclamation(toUpperCase(str));
+
+console.log(greet("hello")); // "HELLO!"</code></pre>
+        </section>
+
+        <section>
+            <h2>Benefits of Functional Programming:</h2>
+            <ul>
+                <li><strong>Predictability:</strong> Pure functions make code easier to understand and predict.</li>
+                <li><strong>Testability:</strong> Pure functions are easy to test in isolation.</li>
+                <li><strong>Concurrency:</strong> Immutability and lack of side effects make it easier to write concurrent and parallel code.</li>
+                <li><strong>Modularity:</strong> Encourages breaking down problems into smaller, reusable functions.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Interactive Example:</h2>
+            <button id="demonstrateButton">Demonstrate FP Concepts</button>
+            <div id="output" class="output-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Functional Programming</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

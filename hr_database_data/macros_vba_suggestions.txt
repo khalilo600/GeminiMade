@@ -1,0 +1,121 @@
+### Human Resources (HR) Database - Macros/VBA Suggestions
+
+1.  **New Employee Onboarding Wizard (Example: Custom Form)**
+    *   **Location:** Create a new custom form (e.g., `frmOnboardingWizard`).
+    *   **Method:** Use multiple pages or tabs on the form, or separate forms opened sequentially.
+    *   **VBA Code (Conceptual Flow):**
+        ```vba
+        ' In a module or the form's code behind
+        Sub OpenOnboardingWizard()
+            DoCmd.OpenForm "frmOnboardingWizard"
+        End Sub
+
+        ' Inside frmOnboardingWizard, on a "Next" button click
+        Private Sub cmdNext_Click()
+            ' Validate current page data
+            If Me.CurrentPage = 1 Then ' Employee Details Page
+                ' Save Employee data to Employees table
+                ' DoCmd.RunCommand acCmdSaveRecord
+                ' Move to next page/form
+                Me.CurrentPage = 2 ' Or DoCmd.OpenForm "frmSalaryDetails", , , , acAdd
+            ElseIf Me.CurrentPage = 2 Then ' Salary Details Page
+                ' Save Salary data to Salaries table
+                ' DoCmd.RunCommand acCmdSaveRecord
+                Me.CurrentPage = 3
+            ' ... and so on for Benefits, etc.
+            End If
+        End Sub
+
+        ' On a "Finish" button click
+        Private Sub cmdFinish_Click()
+            ' Final save and close
+            DoCmd.RunCommand acCmdSaveRecord
+            MsgBox "New employee onboarded successfully!", vbInformation
+            DoCmd.Close acForm, Me.Name
+        End Sub
+        ```
+    *   **Note:** This would involve careful design of the form and its data sources, potentially using unbound controls and VBA to insert records into multiple tables.
+
+2.  **Calculate Tenure (Example: Employees Form)**
+    *   **Location:** `Employees` Form.
+    *   **Method:** Add an unbound Text Box named `txtTenure` to display the tenure.
+    *   **VBA Code (Function in a standard module):**
+        ```vba
+        Public Function CalculateTenure(HireDate As Date) As String
+            Dim Years As Integer
+            Dim Months As Integer
+            Dim Days As Integer
+
+            If IsNull(HireDate) Then
+                CalculateTenure = "N/A"
+                Exit Function
+            End If
+
+            Years = DateDiff("yyyy", HireDate, Date)
+            Months = DateDiff("m", HireDate, Date) - (Years * 12)
+            Days = DateDiff("d", DateAdd("m", Months, DateAdd("yyyy", Years, HireDate)), Date)
+
+            CalculateTenure = Years & " years, " & Months & " months, " & Days & " days"
+        End Function
+        ```
+    *   **On Current Event of `Employees` Form (to update `txtTenure`):**
+        ```vba
+        Private Sub Form_Current()
+            Me.txtTenure = CalculateTenure(Me.HireDate)
+        End Sub
+        ```
+
+3.  **Automated Reminders (Example: Upcoming Performance Reviews)**
+    *   **Location:** Create a new Macro or VBA Module.
+    *   **Method:** This would typically be triggered by a scheduled task outside of Access (e.g., Windows Task Scheduler) that opens Access and runs a specific function.
+    *   **VBA Code (in a standard module, e.g., `modReminders`):**
+        ```vba
+        Public Sub SendReviewReminders()
+            Dim db As DAO.Database
+            Dim rs As DAO.Recordset
+            Dim strEmailBody As String
+            Dim strEmailSubject As String
+            Dim strEmailAddress As String
+
+            Set db = CurrentDb
+            ' Query for employees whose reviews are due in the next 30 days
+            Set rs = db.OpenRecordset("SELECT EmployeeID, FirstName, LastName, Email FROM Employees WHERE HireDate Is Not Null AND DateAdd('yyyy', DateDiff('yyyy', HireDate, Date()) + 1, HireDate) Between Date() And DateAdd('d', 30, Date())", dbOpenSnapshot)
+
+            If Not rs.EOF Then
+                rs.MoveFirst
+                Do While Not rs.EOF
+                    strEmailAddress = rs!Email
+                    strEmailSubject = "Reminder: Upcoming Performance Review for " & rs!FirstName & " " & rs!LastName
+                    strEmailBody = "Dear " & rs!FirstName & "," & vbCrLf & vbCrLf & _
+                                   "This is a reminder that your annual performance review is approaching." & vbCrLf & _
+                                   "Please prepare accordingly." & vbCrLf & vbCrLf & _
+                                   "Regards," & vbCrLf & "HR Department"
+
+                    ' Send email (requires Outlook automation or similar)
+                    ' Example using Outlook:
+                    ' Dim olApp As Object
+                    ' Dim olMail As Object
+                    ' Set olApp = CreateObject("Outlook.Application")
+                    ' Set olMail = olApp.CreateItem(0)
+                    ' With olMail
+                    '     .To = strEmailAddress
+                    '     .Subject = strEmailSubject
+                    '     .Body = strEmailBody
+                    '     .Send ' Or .Display to review before sending
+                    ' End With
+                    ' Set olMail = Nothing
+                    ' Set olApp = Nothing
+
+                    Debug.Print "Reminder sent to: " & strEmailAddress ' For testing without Outlook
+
+                    rs.MoveNext
+                Loop
+            End If
+
+            rs.Close
+            Set rs = Nothing
+            Set db = Nothing
+            MsgBox "Performance review reminders processed.", vbInformation
+        End Sub
+        ```
+    *   **Note:** Sending emails directly from Access requires Outlook automation or a similar MAPI-compliant email client. The query for upcoming reviews might need adjustment based on how review dates are tracked (e.g., if `PerformanceReviews` table has a `NextReviewDate` field).

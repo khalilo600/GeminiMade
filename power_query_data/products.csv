@@ -1,0 +1,1001 @@
+ProductID,ProductName,Category,UnitPrice,StockLevel
+1,Adult OliveDrab 1,Books,275.55,53
+2,Stop DarkMagenta 2,Books,203.46,93
+3,Why FireBrick 3,Home Goods,403.1,133
+4,Structure SeaGreen 4,Electronics,110.23,193
+5,Speak Gray 5,Food,172.5,85
+6,Season Beige 6,Clothing,75.68,159
+7,Along RosyBrown 7,Electronics,43.52,1
+8,Along ForestGreen 8,Home Goods,118.2,14
+9,Hard LightYellow 9,Electronics,434.35,152
+10,Material Crimson 10,Toys,389.71,78
+11,Mr LightSeaGreen 11,Books,455.2,149
+12,Just Navy 12,Toys,394.81,49
+13,Statement DarkSlateBlue 13,Home Goods,450.17,1
+14,Civil MistyRose 14,Electronics,499.95,80
+15,Until GreenYellow 15,Food,194.58,167
+16,Shoulder Green 16,Food,205.27,86
+17,Performance Orchid 17,Electronics,292.28,29
+18,Us MediumOrchid 18,Toys,486.56,101
+19,Myself Coral 19,Toys,453.38,34
+20,Change Purple 20,Food,263.62,129
+21,Either Indigo 21,Books,185.48,59
+22,Place Beige 22,Clothing,132.66,17
+23,Cultural White 23,Electronics,412.88,32
+24,Give SeaGreen 24,Toys,85.05,145
+25,Show DarkGray 25,Food,298.91,190
+26,Kid SeaGreen 26,Clothing,259.44,190
+27,Prevent BlanchedAlmond 27,Books,437.44,76
+28,Nothing MediumSpringGreen 28,Food,309.83,144
+29,Specific MidnightBlue 29,Books,62.32,66
+30,Worker DarkCyan 30,Books,48.74,20
+31,Seek Green 31,Food,237.19,105
+32,Thousand LightSeaGreen 32,Books,424.89,164
+33,Course CadetBlue 33,Toys,73.2,129
+34,Story PapayaWhip 34,Home Goods,323.69,22
+35,Purpose LemonChiffon 35,Home Goods,340.98,14
+36,These Navy 36,Toys,312.28,102
+37,So IndianRed 37,Electronics,299.26,61
+38,Stop Indigo 38,Food,312.56,183
+39,Reason BlanchedAlmond 39,Clothing,243.6,36
+40,Nothing DodgerBlue 40,Electronics,170.31,35
+41,Save DarkSlateBlue 41,Electronics,408.76,111
+42,Must Magenta 42,Food,415.45,16
+43,Teacher White 43,Food,407.13,181
+44,Which Green 44,Electronics,275.2,20
+45,Girl Wheat 45,Clothing,420.11,43
+46,Trade MediumBlue 46,Food,253.47,165
+47,Air GreenYellow 47,Toys,416.55,100
+48,Them LightSeaGreen 48,Home Goods,438.76,52
+49,Open HotPink 49,Books,168.6,160
+50,Sound DodgerBlue 50,Home Goods,180.5,109
+51,Despite Khaki 51,Toys,234.09,68
+52,Series SaddleBrown 52,Books,333.76,176
+53,Accept LightGoldenRodYellow 53,Electronics,334.76,108
+54,Less Aquamarine 54,Clothing,343.08,75
+55,Medical DarkGray 55,Toys,413.81,160
+56,Add AntiqueWhite 56,Home Goods,68.13,128
+57,Think Violet 57,Toys,272.91,25
+58,Agent OrangeRed 58,Food,235.52,44
+59,Present Indigo 59,Clothing,336.12,14
+60,Cover SteelBlue 60,Electronics,445.74,95
+61,Language OrangeRed 61,Home Goods,421.51,33
+62,Feeling SpringGreen 62,Electronics,194.29,141
+63,Box SlateGray 63,Home Goods,486.85,74
+64,That MediumAquaMarine 64,Electronics,172.39,7
+65,Trade Magenta 65,Books,208.46,80
+66,First Teal 66,Toys,398.45,133
+67,Despite Cornsilk 67,Books,6.2,108
+68,Really LightCoral 68,Electronics,468.94,97
+69,Almost Brown 69,Home Goods,255.51,120
+70,Magazine Black 70,Electronics,133.59,11
+71,Nice Red 71,Books,27.08,9
+72,May LightYellow 72,Food,355.0,48
+73,Picture Coral 73,Food,159.25,134
+74,And LightCoral 74,Electronics,349.01,97
+75,Recognize Gainsboro 75,Home Goods,375.51,116
+76,Possible DeepPink 76,Home Goods,149.04,100
+77,Official Cyan 77,Clothing,368.09,180
+78,Two BlanchedAlmond 78,Clothing,406.71,101
+79,Detail DarkCyan 79,Books,283.61,37
+80,Third HoneyDew 80,Toys,227.35,87
+81,Include LightGray 81,Electronics,338.02,82
+82,Concern BlanchedAlmond 82,Clothing,225.01,0
+83,Memory LightSeaGreen 83,Electronics,118.84,1
+84,Lay Red 84,Food,257.06,13
+85,Involve MistyRose 85,Food,277.37,113
+86,Big Lavender 86,Food,328.18,123
+87,Become DimGray 87,Electronics,218.06,9
+88,Green Sienna 88,Books,209.77,121
+89,Become MediumVioletRed 89,Clothing,367.99,164
+90,Draw DarkGoldenRod 90,Food,406.37,17
+91,Reality Tomato 91,Food,319.94,91
+92,Opportunity LightGoldenRodYellow 92,Electronics,102.19,112
+93,Conference Wheat 93,Electronics,261.47,49
+94,Million Teal 94,Toys,432.55,156
+95,Action Ivory 95,Clothing,428.36,3
+96,Hope AntiqueWhite 96,Books,77.32,99
+97,Impact BlanchedAlmond 97,Clothing,433.59,76
+98,Herself Wheat 98,Electronics,135.7,73
+99,Chair MediumSlateBlue 99,Home Goods,471.81,151
+100,Student Moccasin 100,Toys,194.4,115
+101,Against LimeGreen 101,Home Goods,37.11,86
+102,Should Turquoise 102,Books,10.24,165
+103,Investment RoyalBlue 103,Books,232.98,114
+104,Drug LightSkyBlue 104,Electronics,79.96,57
+105,Great DimGray 105,Home Goods,306.43,162
+106,Board SaddleBrown 106,Electronics,411.3,2
+107,Cultural SeaShell 107,Toys,347.37,115
+108,Try Lime 108,Food,165.5,140
+109,Task LemonChiffon 109,Clothing,426.09,195
+110,Together SkyBlue 110,Home Goods,135.63,80
+111,Sound GoldenRod 111,Food,289.33,12
+112,Face MintCream 112,Books,456.68,119
+113,Letter MediumVioletRed 113,Clothing,301.87,82
+114,Gas PapayaWhip 114,Clothing,138.13,199
+115,Plan Gold 115,Electronics,445.18,172
+116,Half MediumSeaGreen 116,Food,330.31,32
+117,Wife Teal 117,Food,375.47,175
+118,Any White 118,Toys,21.24,117
+119,Audience Chocolate 119,Home Goods,374.96,111
+120,Culture Gray 120,Food,390.37,126
+121,View SaddleBrown 121,Toys,44.88,42
+122,Early ForestGreen 122,Books,461.01,128
+123,That Tomato 123,Toys,52.31,1
+124,Increase LightCyan 124,Toys,460.25,2
+125,Choice SeaGreen 125,Books,287.27,71
+126,Relationship FireBrick 126,Home Goods,25.5,157
+127,Provide DarkOrchid 127,Toys,221.17,122
+128,Indeed Olive 128,Home Goods,183.66,155
+129,Want Thistle 129,Electronics,244.38,131
+130,Range DarkMagenta 130,Electronics,275.24,43
+131,Million Yellow 131,Electronics,394.9,179
+132,Attorney SaddleBrown 132,Books,41.87,60
+133,World Plum 133,Food,15.03,182
+134,Anything Snow 134,Toys,458.7,9
+135,Factor HotPink 135,Electronics,178.34,7
+136,Good PapayaWhip 136,Food,224.46,75
+137,Color LawnGreen 137,Toys,334.48,31
+138,True BlanchedAlmond 138,Toys,227.04,103
+139,Represent Azure 139,Clothing,135.51,69
+140,Partner Purple 140,Books,214.4,49
+141,Last OliveDrab 141,Books,150.74,90
+142,World Peru 142,Food,341.06,74
+143,Last DeepPink 143,Electronics,255.92,82
+144,Toward Navy 144,Electronics,129.87,12
+145,Senior Cyan 145,Electronics,488.27,165
+146,Street MediumOrchid 146,Clothing,212.45,182
+147,Table MintCream 147,Electronics,384.65,140
+148,Page Magenta 148,Books,349.5,176
+149,Candidate DarkTurquoise 149,Home Goods,315.77,160
+150,Office BlueViolet 150,Electronics,354.62,193
+151,Staff MediumSlateBlue 151,Electronics,66.02,19
+152,Quite Brown 152,Home Goods,308.92,163
+153,Another SteelBlue 153,Home Goods,230.65,94
+154,Play Thistle 154,Food,381.27,192
+155,Role Navy 155,Toys,402.21,20
+156,Smile DarkViolet 156,Books,17.93,41
+157,Condition PapayaWhip 157,Books,240.79,169
+158,Few LightGreen 158,Books,194.04,36
+159,Seven MistyRose 159,Toys,177.22,13
+160,Name MistyRose 160,Clothing,217.46,89
+161,Far MediumSpringGreen 161,Books,435.41,196
+162,Sign LightSteelBlue 162,Home Goods,304.07,65
+163,Business SaddleBrown 163,Home Goods,41.36,20
+164,Wonder GhostWhite 164,Home Goods,166.38,93
+165,Nation Tan 165,Clothing,168.97,15
+166,Season Red 166,Clothing,123.24,70
+167,Color Snow 167,Books,418.61,157
+168,After Ivory 168,Books,167.1,42
+169,Daughter LightCoral 169,Books,338.48,16
+170,Large Purple 170,Home Goods,61.59,15
+171,Same Blue 171,Electronics,395.37,196
+172,Bad LightGoldenRodYellow 172,Clothing,330.79,107
+173,Treat MediumTurquoise 173,Books,31.25,95
+174,Because Navy 174,Books,351.15,42
+175,Project Beige 175,Home Goods,18.92,53
+176,Child Maroon 176,Food,53.69,155
+177,Friend LightSalmon 177,Books,206.82,154
+178,Lose Ivory 178,Books,450.5,156
+179,Sit SpringGreen 179,Clothing,80.36,67
+180,Opportunity Thistle 180,Clothing,135.71,196
+181,Establish PaleVioletRed 181,Electronics,371.34,29
+182,Church YellowGreen 182,Clothing,29.44,170
+183,Local Aqua 183,Toys,84.23,47
+184,Establish DarkSlateBlue 184,Books,110.75,102
+185,Put LawnGreen 185,Clothing,17.75,4
+186,Institution BlanchedAlmond 186,Clothing,293.69,195
+187,Shoulder Snow 187,Clothing,144.89,49
+188,Task DarkMagenta 188,Clothing,14.45,146
+189,When SeaShell 189,Home Goods,492.46,105
+190,Finish NavajoWhite 190,Books,156.4,70
+191,Resource MediumSlateBlue 191,Toys,321.31,153
+192,Yet Brown 192,Books,471.14,40
+193,Short Cyan 193,Electronics,51.89,134
+194,Never Orange 194,Food,498.52,59
+195,Push DarkMagenta 195,Toys,395.8,194
+196,Quickly LightSlateGray 196,Food,72.93,80
+197,Table SkyBlue 197,Clothing,383.85,67
+198,National Turquoise 198,Food,476.99,189
+199,Occur MediumPurple 199,Clothing,470.57,22
+200,Open Orange 200,Clothing,258.97,39
+201,Upon DarkRed 201,Clothing,186.78,48
+202,Popular PapayaWhip 202,Clothing,30.58,188
+203,Life GreenYellow 203,Clothing,282.86,129
+204,Herself PaleGreen 204,Books,492.23,14
+205,High DimGray 205,Clothing,454.66,45
+206,Change Purple 206,Books,227.35,130
+207,Any Violet 207,Home Goods,221.48,107
+208,Shake LightCoral 208,Electronics,447.14,11
+209,Great DimGray 209,Books,278.85,116
+210,Up MediumSlateBlue 210,Electronics,478.96,36
+211,Result Crimson 211,Home Goods,420.23,139
+212,Beyond BlanchedAlmond 212,Electronics,55.68,144
+213,Throughout MediumOrchid 213,Electronics,154.95,85
+214,Owner AntiqueWhite 214,Clothing,61.03,21
+215,Then Maroon 215,Books,106.36,166
+216,Grow Cornsilk 216,Clothing,317.59,79
+217,Media Gold 217,Electronics,206.7,52
+218,Wear GoldenRod 218,Toys,406.23,54
+219,Open Plum 219,Clothing,482.89,14
+220,South CornflowerBlue 220,Toys,71.55,145
+221,Base GoldenRod 221,Toys,79.92,196
+222,Professor PaleTurquoise 222,Books,85.12,144
+223,Seek DarkSalmon 223,Electronics,466.7,154
+224,Line Wheat 224,Home Goods,320.18,25
+225,No LightBlue 225,Toys,49.92,32
+226,Generation Orange 226,Books,400.51,75
+227,Those Gold 227,Toys,451.67,15
+228,Item DarkCyan 228,Food,340.64,183
+229,Series HoneyDew 229,Clothing,473.63,147
+230,Maintain MidnightBlue 230,Clothing,183.63,175
+231,Popular LightSalmon 231,Home Goods,298.86,43
+232,Group MediumVioletRed 232,Food,203.42,22
+233,Statement Red 233,Food,13.59,51
+234,Address DarkRed 234,Food,56.29,185
+235,Throughout Beige 235,Toys,200.35,190
+236,Week Yellow 236,Toys,441.73,150
+237,Key SteelBlue 237,Toys,466.79,162
+238,Employee Violet 238,Electronics,358.65,73
+239,Imagine SpringGreen 239,Clothing,451.47,175
+240,Important DarkCyan 240,Food,260.09,130
+241,Mother Fuchsia 241,Home Goods,389.53,116
+242,Receive LimeGreen 242,Toys,260.77,132
+243,Green ForestGreen 243,Clothing,147.91,87
+244,Increase PaleGreen 244,Home Goods,175.61,82
+245,Return SaddleBrown 245,Clothing,74.69,15
+246,Some FloralWhite 246,Clothing,226.38,125
+247,Save Khaki 247,Clothing,429.37,68
+248,Born HotPink 248,Toys,53.97,171
+249,Mention Brown 249,Clothing,362.49,96
+250,Surface Blue 250,Home Goods,271.23,148
+251,Rich Bisque 251,Food,93.74,124
+252,Music MintCream 252,Books,227.79,115
+253,Safe Cornsilk 253,Home Goods,108.54,97
+254,Mrs Linen 254,Toys,243.75,171
+255,Between MistyRose 255,Electronics,322.1,151
+256,Easy MediumBlue 256,Books,118.22,71
+257,Again MediumSpringGreen 257,Home Goods,300.11,20
+258,Unit PowderBlue 258,Books,106.08,164
+259,Professional MidnightBlue 259,Toys,437.16,162
+260,Itself Azure 260,Clothing,310.79,53
+261,Contain Salmon 261,Food,191.86,167
+262,Himself Lavender 262,Home Goods,498.03,119
+263,Sound Thistle 263,Toys,62.05,147
+264,Head PeachPuff 264,Clothing,62.06,198
+265,Us Red 265,Electronics,293.0,122
+266,Conference LawnGreen 266,Home Goods,300.93,108
+267,Than LightSeaGreen 267,Electronics,472.38,89
+268,Each MediumTurquoise 268,Clothing,439.23,58
+269,Store Black 269,Clothing,207.9,75
+270,Any Olive 270,Clothing,117.3,154
+271,Such DarkTurquoise 271,Electronics,23.37,49
+272,Prove Coral 272,Electronics,277.78,191
+273,Apply Gray 273,Food,333.45,107
+274,Century LightBlue 274,Toys,25.47,149
+275,May Lavender 275,Toys,415.11,118
+276,Painting MistyRose 276,Books,469.66,26
+277,Hope Red 277,Books,94.43,51
+278,Truth LightGoldenRodYellow 278,Books,105.32,120
+279,Chance YellowGreen 279,Toys,110.13,17
+280,Health SteelBlue 280,Home Goods,213.71,172
+281,Whole DarkCyan 281,Home Goods,340.45,165
+282,Recognize GreenYellow 282,Electronics,266.2,96
+283,Could DeepSkyBlue 283,Toys,362.38,83
+284,It MediumSeaGreen 284,Electronics,417.42,72
+285,Such CadetBlue 285,Books,480.27,91
+286,Whose Aquamarine 286,Electronics,319.26,11
+287,Debate AliceBlue 287,Food,255.18,184
+288,Boy HotPink 288,Electronics,62.59,96
+289,Kind Crimson 289,Books,141.8,80
+290,Education PapayaWhip 290,Home Goods,199.27,42
+291,Sister Plum 291,Clothing,344.23,115
+292,Especially LightGray 292,Food,155.67,76
+293,Tell HotPink 293,Toys,457.6,188
+294,Action LightCyan 294,Home Goods,344.05,146
+295,Become LightGray 295,Home Goods,269.87,0
+296,Only MediumTurquoise 296,Books,439.86,161
+297,Available DeepSkyBlue 297,Food,387.07,34
+298,Nearly DarkGray 298,Electronics,85.75,78
+299,Explain BlueViolet 299,Food,85.76,156
+300,Not MistyRose 300,Electronics,295.77,19
+301,Eight LavenderBlush 301,Electronics,205.79,1
+302,So BlueViolet 302,Clothing,446.75,71
+303,Cost Lavender 303,Toys,395.36,127
+304,Believe DarkSlateGray 304,Home Goods,258.34,133
+305,Research LightYellow 305,Electronics,260.65,48
+306,Mouth YellowGreen 306,Food,245.75,181
+307,Sea Coral 307,Electronics,99.47,169
+308,Perhaps AntiqueWhite 308,Clothing,357.72,113
+309,If GoldenRod 309,Home Goods,279.32,35
+310,Point MediumVioletRed 310,Food,13.02,108
+311,Myself DarkGreen 311,Food,258.07,174
+312,General NavajoWhite 312,Books,20.85,67
+313,Place Khaki 313,Home Goods,187.06,38
+314,Lot DarkSalmon 314,Home Goods,128.03,163
+315,Sign LightYellow 315,Food,490.65,192
+316,After Maroon 316,Home Goods,66.57,45
+317,Wonder AliceBlue 317,Books,451.17,37
+318,War CornflowerBlue 318,Food,197.58,104
+319,Education Aquamarine 319,Electronics,353.42,33
+320,Back Peru 320,Books,88.54,96
+321,Know DodgerBlue 321,Clothing,317.74,66
+322,Pattern MediumOrchid 322,Electronics,435.29,38
+323,Very IndianRed 323,Electronics,29.67,160
+324,Individual PeachPuff 324,Food,363.61,10
+325,Minute Aqua 325,Electronics,268.88,168
+326,Score LightSlateGray 326,Toys,346.33,115
+327,Box DarkMagenta 327,Electronics,302.3,199
+328,Respond GhostWhite 328,Books,256.12,154
+329,Away Crimson 329,Clothing,141.52,0
+330,Serve Purple 330,Toys,465.81,101
+331,Detail MediumSlateBlue 331,Food,358.19,189
+332,Sense DarkOrchid 332,Home Goods,200.26,1
+333,Control HotPink 333,Home Goods,419.73,139
+334,Character PaleTurquoise 334,Clothing,53.44,129
+335,Effort Gainsboro 335,Electronics,298.4,180
+336,Simple Snow 336,Electronics,495.73,192
+337,Exactly DarkTurquoise 337,Toys,88.09,139
+338,Exactly DarkTurquoise 338,Food,140.21,132
+339,Nor DarkGreen 339,Books,172.05,128
+340,Garden Moccasin 340,Food,170.27,173
+341,Simple MediumSpringGreen 341,Food,351.7,16
+342,Official LightCoral 342,Food,30.8,135
+343,So LightGoldenRodYellow 343,Clothing,348.21,146
+344,Fish SandyBrown 344,Books,481.28,156
+345,Cultural MediumSpringGreen 345,Clothing,289.97,156
+346,Follow Black 346,Home Goods,77.21,151
+347,Among DarkSalmon 347,Home Goods,497.22,155
+348,Husband LightBlue 348,Books,359.49,129
+349,Behind PowderBlue 349,Clothing,274.75,91
+350,Grow AliceBlue 350,Clothing,347.12,29
+351,Enjoy DarkGray 351,Clothing,293.58,23
+352,Without Teal 352,Food,446.99,65
+353,Become DarkSlateGray 353,Books,353.89,145
+354,Different HoneyDew 354,Books,190.07,22
+355,Drive MediumAquaMarine 355,Clothing,267.51,57
+356,Almost DarkBlue 356,Electronics,20.04,28
+357,Help CornflowerBlue 357,Books,222.42,23
+358,Left PowderBlue 358,Clothing,356.84,106
+359,Clearly DarkGoldenRod 359,Food,403.92,58
+360,History MediumBlue 360,Toys,430.63,31
+361,Weight MediumTurquoise 361,Toys,284.66,64
+362,Shoulder MediumSlateBlue 362,Home Goods,377.77,20
+363,Professor Orchid 363,Food,282.27,96
+364,I DarkSalmon 364,Clothing,311.14,195
+365,Religious DarkSeaGreen 365,Electronics,431.26,79
+366,Through Aqua 366,Food,388.0,162
+367,Ask SeaShell 367,Home Goods,419.1,178
+368,Place Red 368,Food,446.67,154
+369,Create Plum 369,Electronics,275.69,196
+370,Reflect Peru 370,Toys,196.11,125
+371,Under Aqua 371,Home Goods,119.97,116
+372,My DarkTurquoise 372,Clothing,268.04,160
+373,Fight SandyBrown 373,Electronics,350.9,174
+374,Tend Red 374,Electronics,95.28,56
+375,Play MediumSlateBlue 375,Electronics,157.18,149
+376,Design OrangeRed 376,Books,462.17,13
+377,Democratic YellowGreen 377,Food,122.76,143
+378,Light LightSalmon 378,Home Goods,220.38,198
+379,Program Azure 379,Clothing,460.95,58
+380,American Crimson 380,Books,462.69,92
+381,Response CadetBlue 381,Toys,143.89,144
+382,Within LightSeaGreen 382,Food,434.83,66
+383,Relate Wheat 383,Electronics,375.32,150
+384,Street Snow 384,Home Goods,137.06,1
+385,Particular PaleGreen 385,Books,335.34,114
+386,Blood GhostWhite 386,Electronics,27.06,106
+387,Pm Khaki 387,Toys,389.68,5
+388,For SaddleBrown 388,Clothing,289.27,194
+389,Their DarkOrchid 389,Home Goods,182.13,56
+390,Often Maroon 390,Toys,353.04,82
+391,Technology Aquamarine 391,Clothing,72.24,177
+392,Spend PaleGreen 392,Electronics,172.17,144
+393,Fine DarkCyan 393,Books,327.32,58
+394,Table Gainsboro 394,Home Goods,435.72,8
+395,Face Silver 395,Food,348.93,22
+396,Boy Beige 396,Clothing,449.12,3
+397,Sound Thistle 397,Books,472.26,82
+398,Tree DarkOrchid 398,Home Goods,225.84,143
+399,Together Khaki 399,Toys,178.5,192
+400,Follow Moccasin 400,Food,465.27,111
+401,Seem AliceBlue 401,Home Goods,387.84,76
+402,Condition SlateGray 402,Home Goods,495.63,199
+403,A PapayaWhip 403,Clothing,333.7,54
+404,Poor DarkRed 404,Electronics,252.21,106
+405,Beautiful GhostWhite 405,Electronics,322.07,58
+406,Seven Teal 406,Clothing,263.16,58
+407,Word MediumTurquoise 407,Electronics,414.87,180
+408,Rise LightBlue 408,Electronics,473.36,33
+409,Outside Chocolate 409,Home Goods,281.83,78
+410,Thus DarkOrange 410,Food,424.17,144
+411,This DarkOrange 411,Toys,85.08,120
+412,Contain DarkSlateBlue 412,Toys,124.59,89
+413,Account Yellow 413,Home Goods,214.99,172
+414,Contain Azure 414,Toys,71.99,157
+415,Last RoyalBlue 415,Home Goods,97.49,55
+416,Old MediumPurple 416,Clothing,64.08,8
+417,Attention Violet 417,Books,85.92,31
+418,Available PaleGreen 418,Clothing,367.65,135
+419,Approach Bisque 419,Electronics,16.3,23
+420,Agent DarkViolet 420,Clothing,263.44,98
+421,Religious MediumOrchid 421,Books,298.71,163
+422,Word GreenYellow 422,Food,392.5,164
+423,Poor LemonChiffon 423,Home Goods,76.05,3
+424,Financial LavenderBlush 424,Home Goods,201.34,84
+425,Act Salmon 425,Home Goods,32.22,15
+426,Health Gainsboro 426,Food,282.26,96
+427,Draw LightYellow 427,Toys,220.53,178
+428,Work PapayaWhip 428,Clothing,238.38,170
+429,Team LightCyan 429,Electronics,110.7,136
+430,Air PaleGoldenRod 430,Home Goods,81.47,86
+431,Service Indigo 431,Clothing,271.63,23
+432,Hold DeepPink 432,Books,317.14,194
+433,They Plum 433,Home Goods,241.06,183
+434,Discover White 434,Clothing,29.06,8
+435,Myself HotPink 435,Books,186.37,142
+436,Total Turquoise 436,Home Goods,392.01,153
+437,Institution FireBrick 437,Clothing,475.54,107
+438,Watch LightCyan 438,Books,240.13,70
+439,Team Linen 439,Clothing,282.28,106
+440,Time YellowGreen 440,Electronics,440.28,184
+441,Off Bisque 441,Electronics,205.31,32
+442,Impact Pink 442,Toys,98.12,170
+443,Phone Gainsboro 443,Toys,112.29,61
+444,Consumer Cornsilk 444,Home Goods,303.91,186
+445,Player Wheat 445,Toys,394.06,105
+446,You CadetBlue 446,Home Goods,447.91,143
+447,Measure BlanchedAlmond 447,Books,307.89,184
+448,Mission LimeGreen 448,Electronics,170.3,50
+449,Affect LightPink 449,Books,88.21,73
+450,Also MediumOrchid 450,Books,268.94,110
+451,Something SteelBlue 451,Toys,141.51,96
+452,Soldier ForestGreen 452,Books,230.46,3
+453,Put LightCoral 453,Toys,343.81,153
+454,Whatever ForestGreen 454,Food,38.87,42
+455,Though PaleGoldenRod 455,Clothing,171.77,173
+456,Leg Wheat 456,Clothing,93.38,184
+457,Pm MistyRose 457,Electronics,491.49,129
+458,Adult DarkMagenta 458,Clothing,473.81,162
+459,Wonder RoyalBlue 459,Food,156.24,50
+460,Put Beige 460,Food,432.06,122
+461,Center Crimson 461,Toys,390.37,11
+462,Ok SkyBlue 462,Books,457.87,13
+463,Per YellowGreen 463,Toys,292.0,178
+464,Physical Gainsboro 464,Books,311.58,19
+465,Become Gray 465,Books,173.39,181
+466,Minute DarkOrchid 466,Books,385.15,148
+467,Back LightSeaGreen 467,Home Goods,312.48,65
+468,Myself Azure 468,Food,287.36,8
+469,Quickly MediumAquaMarine 469,Books,319.38,15
+470,Live SeaGreen 470,Food,402.94,121
+471,Central DarkSlateGray 471,Food,125.23,165
+472,Face Plum 472,Home Goods,36.11,163
+473,Six Aquamarine 473,Toys,252.13,140
+474,Meet LimeGreen 474,Food,119.81,194
+475,Few DarkViolet 475,Food,53.53,2
+476,Forward LightYellow 476,Home Goods,492.44,145
+477,Prevent BurlyWood 477,Clothing,328.05,159
+478,Meet MediumOrchid 478,Food,288.02,106
+479,Artist Navy 479,Toys,194.73,12
+480,Car Gold 480,Electronics,179.01,77
+481,Mr Red 481,Toys,425.69,84
+482,Day DeepSkyBlue 482,Electronics,295.43,163
+483,Idea GoldenRod 483,Clothing,409.52,79
+484,Imagine LightYellow 484,Books,430.24,116
+485,Film DarkGreen 485,Food,364.54,166
+486,Book White 486,Home Goods,449.44,121
+487,Outside PaleGoldenRod 487,Electronics,464.99,148
+488,Each SteelBlue 488,Toys,57.36,184
+489,Alone Fuchsia 489,Books,253.46,104
+490,Rest Wheat 490,Clothing,50.05,171
+491,Successful PaleGoldenRod 491,Home Goods,488.15,25
+492,Southern CadetBlue 492,Food,344.35,143
+493,Always LightSteelBlue 493,Home Goods,209.17,174
+494,Similar Lavender 494,Clothing,443.74,192
+495,Hair Black 495,Food,170.74,57
+496,However SlateGray 496,Toys,181.01,44
+497,Economy PapayaWhip 497,Clothing,365.24,37
+498,Can Ivory 498,Clothing,316.56,142
+499,Budget SeaShell 499,Electronics,17.08,80
+500,Scientist MediumOrchid 500,Food,376.47,164
+501,One Red 501,Toys,350.15,68
+502,Democrat Maroon 502,Books,206.11,156
+503,Bad DarkOrange 503,Food,172.3,108
+504,Yes GoldenRod 504,Electronics,101.16,141
+505,Billion DarkOrchid 505,Home Goods,84.71,152
+506,Manager LimeGreen 506,Home Goods,453.82,149
+507,Whose Red 507,Books,107.54,108
+508,Culture Coral 508,Books,36.86,182
+509,Lot LightGoldenRodYellow 509,Food,47.31,159
+510,Decision Azure 510,Toys,180.57,200
+511,Necessary SeaGreen 511,Electronics,150.92,73
+512,Should MintCream 512,Food,12.52,143
+513,Site FireBrick 513,Books,341.77,69
+514,Teach Aqua 514,Food,8.6,100
+515,Usually Thistle 515,Toys,91.03,112
+516,Coach GoldenRod 516,Electronics,262.76,64
+517,Another Turquoise 517,Toys,340.1,86
+518,Peace Lavender 518,Clothing,335.47,199
+519,Result Orchid 519,Home Goods,369.29,49
+520,Once AntiqueWhite 520,Home Goods,379.62,74
+521,Garden OrangeRed 521,Food,276.17,45
+522,Candidate LightSalmon 522,Home Goods,247.9,73
+523,Break LightSteelBlue 523,Home Goods,62.15,51
+524,Dog Fuchsia 524,Electronics,365.26,91
+525,Lose DarkKhaki 525,Food,154.38,47
+526,Plan DodgerBlue 526,Books,448.13,88
+527,Moment LightBlue 527,Food,467.87,30
+528,Political Olive 528,Food,301.1,54
+529,Allow BurlyWood 529,Clothing,319.39,196
+530,Same Turquoise 530,Food,425.66,48
+531,Part Navy 531,Home Goods,42.38,126
+532,Voice Bisque 532,Books,131.73,78
+533,Not MintCream 533,Books,473.22,29
+534,Second Wheat 534,Clothing,267.59,69
+535,Administration SlateGray 535,Clothing,118.82,28
+536,Medical Peru 536,Clothing,55.44,104
+537,Until Blue 537,Food,199.12,171
+538,Say Wheat 538,Electronics,341.73,95
+539,Pick Khaki 539,Clothing,160.48,130
+540,Keep MediumAquaMarine 540,Clothing,388.91,47
+541,Ball DarkRed 541,Books,390.96,68
+542,Sound DimGray 542,Clothing,324.59,164
+543,Officer SpringGreen 543,Electronics,101.62,167
+544,Drop MistyRose 544,Food,230.17,192
+545,Not LightCoral 545,Toys,362.61,148
+546,Blood Indigo 546,Home Goods,352.65,161
+547,Assume IndianRed 547,Clothing,265.29,25
+548,Daughter Khaki 548,Clothing,58.49,83
+549,Chance NavajoWhite 549,Clothing,375.95,0
+550,Various LightGray 550,Food,193.22,13
+551,Shake SlateGray 551,Books,18.67,63
+552,Task Brown 552,Home Goods,317.33,189
+553,Run Bisque 553,Books,262.98,105
+554,Response DarkGray 554,Books,432.79,100
+555,Front Plum 555,Books,461.09,33
+556,Lawyer CornflowerBlue 556,Toys,462.58,55
+557,Political HoneyDew 557,Books,487.45,57
+558,Economy DarkOliveGreen 558,Home Goods,357.23,147
+559,Dinner DarkOliveGreen 559,Electronics,322.31,152
+560,Door SkyBlue 560,Food,411.86,146
+561,Camera Cyan 561,Books,23.83,116
+562,Person Ivory 562,Food,177.91,54
+563,History HoneyDew 563,Clothing,384.09,75
+564,He PapayaWhip 564,Home Goods,151.72,134
+565,Plant DarkRed 565,Food,47.61,184
+566,Action Chartreuse 566,Electronics,188.11,25
+567,Right Yellow 567,Home Goods,113.31,168
+568,Box Violet 568,Toys,347.88,196
+569,Party Brown 569,Food,375.82,14
+570,Probably GhostWhite 570,Clothing,381.94,167
+571,Guess Violet 571,Electronics,276.8,132
+572,Finish LightSalmon 572,Electronics,297.47,96
+573,International YellowGreen 573,Home Goods,132.53,49
+574,Art MediumVioletRed 574,Electronics,265.85,117
+575,Particularly Indigo 575,Home Goods,214.88,136
+576,Report Gray 576,Toys,123.63,90
+577,Room DeepPink 577,Food,134.8,159
+578,Method BurlyWood 578,Food,314.19,195
+579,Last Pink 579,Toys,389.43,167
+580,Key Tomato 580,Food,488.08,99
+581,Rest Ivory 581,Home Goods,153.58,159
+582,Science Sienna 582,Toys,427.61,151
+583,Now Coral 583,Clothing,66.06,67
+584,You MediumOrchid 584,Toys,223.34,148
+585,Brother LawnGreen 585,Clothing,145.71,31
+586,Visit AntiqueWhite 586,Food,327.6,45
+587,Receive Azure 587,Electronics,140.54,117
+588,Artist SpringGreen 588,Home Goods,332.12,35
+589,Pull LightSalmon 589,Toys,252.56,126
+590,Treat LemonChiffon 590,Books,28.26,145
+591,Knowledge SaddleBrown 591,Electronics,288.2,33
+592,Run Gainsboro 592,Books,72.2,183
+593,Ground NavajoWhite 593,Clothing,299.36,121
+594,Return LightGoldenRodYellow 594,Food,347.0,161
+595,Natural IndianRed 595,Toys,21.49,7
+596,Process MediumAquaMarine 596,Food,39.49,14
+597,Outside Cyan 597,Clothing,391.31,1
+598,Woman LavenderBlush 598,Books,28.52,160
+599,Get MistyRose 599,Books,186.34,136
+600,Claim Silver 600,Clothing,21.53,131
+601,Foreign SandyBrown 601,Electronics,92.84,110
+602,Miss Cornsilk 602,Toys,249.21,173
+603,Amount MediumSlateBlue 603,Books,395.82,108
+604,Foot OldLace 604,Clothing,190.18,112
+605,Smile PaleVioletRed 605,Food,262.24,100
+606,Hit DarkGreen 606,Clothing,85.74,158
+607,Walk PaleGoldenRod 607,Electronics,128.82,61
+608,Hear Aqua 608,Toys,192.16,36
+609,His WhiteSmoke 609,Toys,46.31,99
+610,Partner MediumSpringGreen 610,Clothing,25.94,86
+611,Out LimeGreen 611,Food,233.48,93
+612,It RoyalBlue 612,Toys,137.35,93
+613,Wrong LightCyan 613,Food,30.01,120
+614,Call PaleTurquoise 614,Books,122.74,84
+615,Others Tan 615,Clothing,303.13,121
+616,Born LightGoldenRodYellow 616,Home Goods,168.73,14
+617,Answer SeaShell 617,Books,196.48,104
+618,Suggest DarkSalmon 618,Electronics,184.16,51
+619,Two SandyBrown 619,Books,143.85,59
+620,There MediumAquaMarine 620,Books,246.27,103
+621,Person Silver 621,Home Goods,220.12,41
+622,Analysis LavenderBlush 622,Books,38.44,154
+623,Difficult OrangeRed 623,Books,119.97,171
+624,Total LightYellow 624,Toys,145.87,108
+625,Structure YellowGreen 625,Electronics,428.96,44
+626,Team Silver 626,Electronics,160.13,111
+627,President SlateBlue 627,Clothing,233.37,109
+628,Couple OliveDrab 628,Food,178.99,123
+629,Partner DarkOrange 629,Electronics,286.75,185
+630,Surface PaleTurquoise 630,Home Goods,338.88,126
+631,Once Linen 631,Books,286.16,198
+632,Research HoneyDew 632,Electronics,411.32,131
+633,Fine AliceBlue 633,Electronics,224.73,94
+634,Development Bisque 634,Electronics,396.07,200
+635,Fact RoyalBlue 635,Toys,324.91,70
+636,Specific BlueViolet 636,Clothing,148.41,110
+637,Great SlateGray 637,Clothing,77.42,49
+638,On DarkMagenta 638,Home Goods,15.5,63
+639,Then MediumSlateBlue 639,Food,338.98,181
+640,Drug PowderBlue 640,Food,479.8,47
+641,Lot FloralWhite 641,Home Goods,145.63,36
+642,Friend DarkSlateGray 642,Clothing,365.67,173
+643,Choice MistyRose 643,Clothing,496.82,186
+644,Someone BurlyWood 644,Home Goods,451.41,22
+645,So DarkOliveGreen 645,Food,165.42,46
+646,Away Orange 646,Home Goods,462.7,34
+647,Hope Chartreuse 647,Clothing,304.58,113
+648,Huge FloralWhite 648,Electronics,16.95,76
+649,Measure Peru 649,Clothing,384.61,179
+650,Recognize Maroon 650,Books,55.75,197
+651,She LightSeaGreen 651,Food,323.73,49
+652,Your Maroon 652,Clothing,15.41,76
+653,Note MediumPurple 653,Clothing,441.42,103
+654,Special Yellow 654,Toys,354.73,3
+655,Actually LightPink 655,Books,368.3,110
+656,Finish MidnightBlue 656,Electronics,87.54,199
+657,Million Plum 657,Food,400.88,38
+658,Activity OrangeRed 658,Clothing,316.99,102
+659,Mother SeaGreen 659,Food,276.37,122
+660,And SeaShell 660,Electronics,265.73,151
+661,Look DarkGray 661,Electronics,18.68,0
+662,Identify Gainsboro 662,Toys,237.36,199
+663,Dog Plum 663,Home Goods,254.19,53
+664,Child SeaShell 664,Electronics,212.56,48
+665,Plant Cornsilk 665,Electronics,191.65,0
+666,Name Snow 666,Toys,390.2,18
+667,Staff DarkSlateBlue 667,Electronics,205.75,38
+668,Without Cyan 668,Electronics,89.56,84
+669,Partner Chocolate 669,Clothing,81.87,192
+670,Collection Salmon 670,Clothing,266.52,114
+671,Model MediumSpringGreen 671,Toys,493.52,119
+672,Yourself Tomato 672,Home Goods,208.45,74
+673,Window SkyBlue 673,Toys,153.27,1
+674,Less DimGray 674,Food,342.36,195
+675,Simple LightGray 675,Clothing,334.81,131
+676,Scientist Ivory 676,Books,392.5,76
+677,Fill CadetBlue 677,Clothing,446.41,110
+678,Morning GoldenRod 678,Food,471.49,182
+679,Major Chocolate 679,Home Goods,340.98,84
+680,Process MediumVioletRed 680,Home Goods,345.53,80
+681,Ability DarkBlue 681,Toys,153.95,129
+682,Agree Peru 682,Home Goods,142.92,89
+683,Education White 683,Books,204.46,100
+684,Data LemonChiffon 684,Home Goods,227.48,5
+685,Believe Fuchsia 685,Books,451.34,10
+686,Leave Azure 686,Electronics,124.14,40
+687,Indicate DarkSlateGray 687,Home Goods,217.23,12
+688,Rather Plum 688,Toys,268.77,114
+689,Head LightYellow 689,Electronics,184.91,148
+690,Event Indigo 690,Clothing,85.32,183
+691,Special Bisque 691,Home Goods,450.57,156
+692,Surface Azure 692,Clothing,203.94,54
+693,During Pink 693,Clothing,340.87,67
+694,Draw DarkGoldenRod 694,Food,266.62,197
+695,Them MediumSeaGreen 695,Clothing,145.1,88
+696,More DarkSlateBlue 696,Electronics,357.37,120
+697,Must SteelBlue 697,Electronics,65.13,107
+698,Fire Green 698,Food,345.92,28
+699,Wonder GreenYellow 699,Electronics,29.32,21
+700,Instead DarkKhaki 700,Electronics,168.28,26
+701,Market Chartreuse 701,Clothing,434.69,134
+702,Charge AntiqueWhite 702,Electronics,116.95,110
+703,Letter Peru 703,Clothing,222.59,199
+704,Service FireBrick 704,Electronics,263.75,134
+705,Remember YellowGreen 705,Food,177.11,10
+706,Know BlanchedAlmond 706,Toys,72.48,175
+707,Production LightCyan 707,Food,344.27,26
+708,Movement AntiqueWhite 708,Electronics,303.38,103
+709,Star DarkOrange 709,Electronics,392.75,53
+710,Child DimGray 710,Toys,476.35,83
+711,Town Khaki 711,Toys,290.05,55
+712,Season Red 712,Clothing,406.87,142
+713,Modern Yellow 713,Electronics,267.74,49
+714,Stay PeachPuff 714,Toys,82.63,157
+715,Every Indigo 715,Toys,341.33,57
+716,Entire Blue 716,Home Goods,224.63,187
+717,During OrangeRed 717,Electronics,321.47,136
+718,Boy Indigo 718,Books,277.25,105
+719,Happen LavenderBlush 719,Food,135.66,45
+720,Ask DarkGray 720,Clothing,441.7,176
+721,According HotPink 721,Food,68.47,99
+722,Project Gold 722,Clothing,246.48,189
+723,Billion Beige 723,Home Goods,26.67,133
+724,Generation Linen 724,Books,111.11,37
+725,Environmental Brown 725,Toys,440.84,27
+726,Author Aqua 726,Books,28.2,42
+727,Ok YellowGreen 727,Toys,104.97,85
+728,Different Gainsboro 728,Clothing,259.93,45
+729,Challenge MidnightBlue 729,Home Goods,371.91,197
+730,Item BurlyWood 730,Books,288.34,142
+731,Bag PaleTurquoise 731,Clothing,46.93,85
+732,No Gray 732,Food,125.87,170
+733,Bank DarkOrange 733,Food,40.86,189
+734,Road MediumSlateBlue 734,Toys,440.93,143
+735,Live LimeGreen 735,Food,348.75,194
+736,Large CadetBlue 736,Food,444.04,20
+737,Chair PaleTurquoise 737,Clothing,370.59,136
+738,Cold Tomato 738,Clothing,219.77,47
+739,Central MediumAquaMarine 739,Food,498.96,199
+740,Network DarkBlue 740,Home Goods,386.03,143
+741,Tell SeaShell 741,Home Goods,217.65,8
+742,Big DarkKhaki 742,Clothing,266.53,52
+743,Voice PaleGreen 743,Clothing,310.31,100
+744,Answer LightBlue 744,Books,242.6,39
+745,Painting Teal 745,Toys,499.24,43
+746,Own DarkKhaki 746,Toys,281.18,159
+747,Serious SandyBrown 747,Books,489.12,113
+748,Debate Khaki 748,Electronics,97.07,156
+749,Condition Bisque 749,Electronics,351.54,133
+750,Summer DodgerBlue 750,Food,150.47,71
+751,Chance Ivory 751,Food,473.74,185
+752,Daughter Cornsilk 752,Electronics,431.64,25
+753,Worry Salmon 753,Electronics,207.08,6
+754,Treatment Red 754,Books,409.92,148
+755,Spring LemonChiffon 755,Electronics,313.51,174
+756,Majority DarkSlateBlue 756,Books,333.35,140
+757,Stand LightGreen 757,Electronics,385.93,12
+758,Decade NavajoWhite 758,Food,386.21,194
+759,Pull Magenta 759,Toys,394.54,170
+760,Able Salmon 760,Electronics,429.65,49
+761,Address Tomato 761,Home Goods,450.2,174
+762,House FireBrick 762,Electronics,20.81,103
+763,So Bisque 763,Home Goods,133.07,143
+764,Be DarkSeaGreen 764,Food,297.38,93
+765,Movement Teal 765,Home Goods,73.39,149
+766,Attention Azure 766,Food,419.08,76
+767,Tend DarkOliveGreen 767,Toys,59.95,31
+768,Little GoldenRod 768,Electronics,389.76,5
+769,Leader Bisque 769,Books,179.79,74
+770,Than LightGreen 770,Books,428.93,120
+771,Pull YellowGreen 771,Clothing,271.89,25
+772,Voice Tan 772,Home Goods,82.42,67
+773,Drug Blue 773,Electronics,442.32,128
+774,Human Magenta 774,Clothing,384.0,180
+775,Land PaleTurquoise 775,Clothing,305.93,93
+776,Game SlateGray 776,Books,298.35,13
+777,Key SlateBlue 777,Electronics,277.22,128
+778,Reach LawnGreen 778,Home Goods,484.63,164
+779,Decide DodgerBlue 779,Electronics,206.94,25
+780,News PapayaWhip 780,Electronics,497.02,16
+781,Maybe HoneyDew 781,Books,268.11,93
+782,Impact Orange 782,Toys,420.2,51
+783,Fine Khaki 783,Home Goods,488.94,131
+784,Itself DeepPink 784,Books,32.49,51
+785,Like Gainsboro 785,Toys,406.22,1
+786,Public SteelBlue 786,Electronics,37.06,19
+787,Fight MediumTurquoise 787,Electronics,192.79,69
+788,Moment PaleTurquoise 788,Food,266.49,147
+789,Discover NavajoWhite 789,Food,347.23,88
+790,Past FireBrick 790,Electronics,226.75,109
+791,International Purple 791,Home Goods,132.82,143
+792,Team Cyan 792,Toys,61.5,94
+793,Budget Olive 793,Books,346.98,72
+794,Tough MediumSpringGreen 794,Books,258.48,103
+795,Deep Blue 795,Clothing,303.93,17
+796,Long Orange 796,Electronics,125.81,62
+797,Out Beige 797,Toys,349.22,176
+798,System DeepPink 798,Toys,60.02,137
+799,Affect LemonChiffon 799,Clothing,301.65,54
+800,Know Orchid 800,Toys,300.95,196
+801,Carry RosyBrown 801,Home Goods,398.74,130
+802,Policy RosyBrown 802,Home Goods,483.1,71
+803,Wonder PaleGoldenRod 803,Books,294.88,93
+804,Budget Yellow 804,Toys,242.29,16
+805,Shake PeachPuff 805,Food,205.31,93
+806,Chance Snow 806,Books,48.86,158
+807,Future DarkGreen 807,Home Goods,219.96,140
+808,Four DarkGreen 808,Toys,281.43,37
+809,Stock MediumSpringGreen 809,Electronics,222.46,33
+810,Story Plum 810,Food,16.07,152
+811,Expert SpringGreen 811,Toys,373.41,50
+812,Study LightBlue 812,Toys,206.1,50
+813,Challenge Brown 813,Toys,152.82,183
+814,Sea PowderBlue 814,Clothing,489.24,157
+815,Occur Indigo 815,Electronics,379.49,71
+816,Protect LightCyan 816,Clothing,353.1,77
+817,Gas DeepPink 817,Home Goods,276.5,173
+818,Last DarkViolet 818,Toys,224.36,80
+819,Bad Cyan 819,Books,161.07,155
+820,Property WhiteSmoke 820,Toys,132.19,164
+821,Position PowderBlue 821,Clothing,358.36,151
+822,Establish CadetBlue 822,Clothing,205.79,166
+823,Threat OldLace 823,Clothing,276.62,187
+824,Determine WhiteSmoke 824,Clothing,311.3,102
+825,Day Yellow 825,Books,184.5,44
+826,Thought LightBlue 826,Food,129.77,186
+827,Manager AntiqueWhite 827,Food,229.77,131
+828,Professional SlateGray 828,Electronics,238.32,179
+829,Money DarkGray 829,Clothing,88.74,195
+830,Stock LawnGreen 830,Clothing,361.93,34
+831,Thing RosyBrown 831,Electronics,495.24,35
+832,Story Indigo 832,Food,385.79,89
+833,Day WhiteSmoke 833,Clothing,124.2,1
+834,Activity Yellow 834,Toys,435.28,144
+835,Size CornflowerBlue 835,Home Goods,400.59,64
+836,Smile Chartreuse 836,Toys,136.32,144
+837,Certainly Aqua 837,Clothing,143.69,65
+838,General SpringGreen 838,Food,373.06,119
+839,Weight DarkSeaGreen 839,Food,278.37,117
+840,Course DarkRed 840,Home Goods,35.57,48
+841,At SeaGreen 841,Books,136.89,142
+842,Product BlanchedAlmond 842,Clothing,432.52,15
+843,Positive Orange 843,Clothing,30.84,112
+844,Maintain LightSkyBlue 844,Books,250.82,7
+845,Several SpringGreen 845,Food,158.22,188
+846,Card Gold 846,Toys,252.39,154
+847,Force MidnightBlue 847,Electronics,340.28,167
+848,Day MediumAquaMarine 848,Electronics,102.99,48
+849,Religious LightSkyBlue 849,Toys,393.72,119
+850,State LightGoldenRodYellow 850,Food,94.06,126
+851,Could Orange 851,Home Goods,314.6,179
+852,Guy Yellow 852,Clothing,242.12,109
+853,Yes RoyalBlue 853,Food,464.6,188
+854,Candidate MintCream 854,Toys,297.11,92
+855,Quickly DarkGoldenRod 855,Books,439.59,105
+856,Into DarkSalmon 856,Clothing,292.14,188
+857,Compare GoldenRod 857,Electronics,310.86,186
+858,Others PaleTurquoise 858,Home Goods,161.59,52
+859,Performance Salmon 859,Food,63.41,83
+860,Time PeachPuff 860,Food,78.89,3
+861,Decide Turquoise 861,Clothing,129.68,41
+862,Hot OldLace 862,Clothing,201.64,95
+863,Interesting AliceBlue 863,Toys,114.04,51
+864,Believe MistyRose 864,Toys,41.69,67
+865,Behind Lavender 865,Home Goods,59.05,187
+866,Loss Snow 866,Books,424.48,176
+867,Build Plum 867,Home Goods,28.43,173
+868,Too GhostWhite 868,Food,276.21,145
+869,Where LightGray 869,Electronics,43.64,194
+870,Get Lavender 870,Food,285.15,102
+871,Provide AliceBlue 871,Food,165.26,8
+872,Although PaleGoldenRod 872,Food,160.07,110
+873,Spring DarkGray 873,Electronics,127.14,197
+874,Represent LawnGreen 874,Books,345.8,104
+875,Up Gainsboro 875,Books,250.19,84
+876,Soon OldLace 876,Food,236.09,137
+877,Position Salmon 877,Food,112.09,130
+878,Far Snow 878,Clothing,411.85,35
+879,To IndianRed 879,Food,376.58,56
+880,Surface HotPink 880,Books,332.98,169
+881,Boy AliceBlue 881,Clothing,167.59,66
+882,The Navy 882,Home Goods,486.12,150
+883,Mouth GoldenRod 883,Food,181.73,45
+884,Born MistyRose 884,Electronics,72.94,114
+885,Spend LightBlue 885,Toys,484.36,69
+886,Example Purple 886,Toys,190.63,90
+887,Situation LightSkyBlue 887,Electronics,274.28,25
+888,Mother Coral 888,Electronics,352.93,16
+889,True IndianRed 889,Electronics,46.64,52
+890,Prepare Beige 890,Clothing,73.33,125
+891,Give MidnightBlue 891,Food,166.84,155
+892,News BurlyWood 892,Books,168.56,48
+893,Finish DarkKhaki 893,Electronics,308.85,54
+894,Generation Maroon 894,Electronics,491.19,51
+895,Still MediumOrchid 895,Books,441.7,77
+896,Challenge PeachPuff 896,Clothing,358.98,60
+897,Tend SaddleBrown 897,Food,337.8,4
+898,Into DarkOrchid 898,Food,43.65,64
+899,Movement LemonChiffon 899,Home Goods,313.55,108
+900,Hear Purple 900,Toys,493.74,120
+901,Way Gainsboro 901,Food,106.27,186
+902,Current RoyalBlue 902,Clothing,163.93,67
+903,Continue Navy 903,Electronics,441.28,61
+904,Moment WhiteSmoke 904,Food,303.3,180
+905,Skin Aquamarine 905,Electronics,197.7,180
+906,Such LimeGreen 906,Home Goods,131.62,85
+907,Full GreenYellow 907,Electronics,382.44,75
+908,Our MediumOrchid 908,Electronics,209.62,35
+909,Everything LightPink 909,Clothing,332.22,12
+910,Not LawnGreen 910,Toys,370.26,136
+911,Weight Yellow 911,Home Goods,375.3,29
+912,Citizen PapayaWhip 912,Food,178.86,69
+913,There AliceBlue 913,Home Goods,398.45,61
+914,Lot DarkKhaki 914,Home Goods,255.58,12
+915,Street DeepSkyBlue 915,Food,431.81,187
+916,Board BurlyWood 916,Toys,289.73,195
+917,Example LightPink 917,Electronics,466.32,160
+918,Last LemonChiffon 918,Toys,322.71,6
+919,Market DodgerBlue 919,Home Goods,117.04,42
+920,Paper Gainsboro 920,Toys,94.02,0
+921,Response Snow 921,Books,353.64,6
+922,Recent HoneyDew 922,Clothing,149.21,26
+923,Necessary Salmon 923,Toys,482.06,60
+924,Type LemonChiffon 924,Clothing,171.11,122
+925,Guy White 925,Food,301.71,183
+926,Suggest DarkViolet 926,Home Goods,311.94,1
+927,Surface Peru 927,Food,365.4,48
+928,Security Thistle 928,Books,76.88,130
+929,Produce LemonChiffon 929,Clothing,394.6,19
+930,Party YellowGreen 930,Books,357.93,88
+931,Well Blue 931,Electronics,423.88,19
+932,Citizen LightCyan 932,Home Goods,384.98,157
+933,See RoyalBlue 933,Toys,376.86,176
+934,Marriage OliveDrab 934,Toys,183.78,96
+935,President SlateGray 935,Electronics,169.81,196
+936,Short SlateBlue 936,Electronics,196.77,50
+937,Body OldLace 937,Clothing,465.02,68
+938,Safe Violet 938,Food,417.8,37
+939,Bring HotPink 939,Toys,346.21,62
+940,Adult Sienna 940,Clothing,427.22,130
+941,Offer SandyBrown 941,Books,298.8,126
+942,Total MediumSpringGreen 942,Toys,43.49,3
+943,Above Gainsboro 943,Clothing,444.59,11
+944,Same DarkBlue 944,Clothing,93.53,41
+945,Admit ForestGreen 945,Clothing,189.35,118
+946,Without LightSalmon 946,Electronics,392.5,4
+947,Ahead Sienna 947,Clothing,53.29,189
+948,Arm SaddleBrown 948,Clothing,415.68,77
+949,Life Beige 949,Toys,122.3,59
+950,Enjoy LightSteelBlue 950,Home Goods,355.26,51
+951,Successful PowderBlue 951,Clothing,106.9,57
+952,Describe Violet 952,Books,262.27,92
+953,With Salmon 953,Food,176.59,190
+954,Guess MediumPurple 954,Toys,166.55,123
+955,At Wheat 955,Home Goods,33.16,20
+956,Value RoyalBlue 956,Home Goods,439.28,44
+957,Organization LavenderBlush 957,Books,277.08,156
+958,Yet AntiqueWhite 958,Toys,167.36,155
+959,International LightPink 959,Food,221.23,144
+960,Newspaper Khaki 960,Clothing,88.81,118
+961,At SpringGreen 961,Books,366.37,123
+962,Season Aquamarine 962,Toys,464.28,43
+963,Rest LightGoldenRodYellow 963,Electronics,112.03,124
+964,Some Orchid 964,Toys,303.96,185
+965,Theory Plum 965,Home Goods,450.77,199
+966,Himself Thistle 966,Toys,487.02,142
+967,Activity GhostWhite 967,Electronics,80.88,111
+968,Alone LightGray 968,Food,276.07,28
+969,Discover Violet 969,Books,310.1,43
+970,Discover NavajoWhite 970,Food,424.77,168
+971,Couple Tan 971,Electronics,90.19,188
+972,Personal CornflowerBlue 972,Books,119.68,189
+973,Research Sienna 973,Home Goods,78.26,192
+974,How Violet 974,Toys,309.85,50
+975,Like PaleGoldenRod 975,Food,485.76,154
+976,Item Violet 976,Clothing,417.89,169
+977,Fall LightCyan 977,Toys,82.71,191
+978,With LightCoral 978,Toys,446.99,200
+979,Enjoy BurlyWood 979,Home Goods,184.17,35
+980,Miss Purple 980,Electronics,255.77,28
+981,Fear LightYellow 981,Books,184.65,195
+982,Piece SlateBlue 982,Books,299.24,32
+983,Serious Thistle 983,Home Goods,81.22,68
+984,Commercial SlateBlue 984,Toys,252.37,147
+985,Carry MediumTurquoise 985,Clothing,56.28,166
+986,Into DarkSeaGreen 986,Electronics,473.98,167
+987,Hundred LightBlue 987,Home Goods,150.83,132
+988,Mention LightCyan 988,Clothing,390.66,119
+989,Explain DarkGreen 989,Food,92.65,100
+990,But Maroon 990,Electronics,250.2,20
+991,Any AliceBlue 991,Food,391.11,107
+992,Development Thistle 992,Toys,284.07,84
+993,Most Olive 993,Home Goods,211.62,55
+994,Even LightGreen 994,Electronics,376.72,197
+995,Thought Thistle 995,Home Goods,118.93,112
+996,Half MediumPurple 996,Food,386.46,92
+997,East WhiteSmoke 997,Books,124.97,130
+998,Address Aqua 998,Electronics,247.75,43
+999,Room DarkOliveGreen 999,Toys,227.13,83
+1000,Rate DeepPink 1000,Toys,13.23,138

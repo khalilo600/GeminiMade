@@ -1,0 +1,78 @@
+### Shipping Agency Database - Macros/VBA Suggestions
+
+1.  **Automate Status Updates (Example: Shipments Form)**
+    *   **Location:** `Shipments` Form.
+    *   **Method:** Add a Command Button named `cmdUpdateStatus`.
+    *   **On Click Event of `cmdUpdateStatus` (VBA):**
+        ```vba
+        Private Sub cmdUpdateStatus_Click()
+            ' This is a simplified example. In a real scenario, this might
+            ' involve checking a TrackingUpdates subform or an external API.
+            ' For now, let's cycle through common statuses.
+            Select Case Me.Status.Value
+                Case "Pending"
+                    Me.Status = "In Transit"
+                Case "In Transit"
+                    Me.Status = "Delivered"
+                    Me.ActualDeliveryDate = Date ' Set actual delivery date
+                Case Else
+                    Me.Status = "Pending" ' Reset or set to default
+            End Select
+            Me.Dirty = False ' Save changes
+        End Sub
+        ```
+    *   **Note:** For more advanced automation, this would involve a separate `TrackingUpdates` table (as suggested in `access_suggestions.txt`) and logic to determine status based on the latest tracking event.
+
+2.  **Generate Invoice (Example: Shipments Form)**
+    *   **Location:** `Shipments` Form.
+    *   **Method:** Add a Command Button named `cmdGenerateInvoice`.
+    *   **On Click Event of `cmdGenerateInvoice` (VBA):**
+        ```vba
+        Private Sub cmdGenerateInvoice_Click()
+            ' Check if an invoice already exists for this shipment
+            If DCount("InvoiceID", "Invoices", "ShipmentID = " & Me.ShipmentID) = 0 Then
+                ' Open the Invoices form to a new record
+                DoCmd.OpenForm "Invoices", acNormal, , , acAdd
+                ' Populate fields in the new invoice record
+                Forms!Invoices!ShipmentID = Me.ShipmentID
+                Forms!Invoices!InvoiceDate = Date
+                ' Assuming TotalAmount is calculated based on shipment weight, distance, etc.
+                ' For simplicity, let's use a placeholder or a calculated value
+                Forms!Invoices!TotalAmount = Me.Weight * 0.5 ' Example: $0.5 per unit weight
+                Forms!Invoices!PaymentStatus = "Pending"
+                DoCmd.Close acForm, "Invoices", acSaveYes ' Save and close the new invoice
+                MsgBox "Invoice generated successfully!", vbInformation
+            Else
+                MsgBox "An invoice already exists for this shipment.", vbInformation
+            End If
+        End Sub
+        ```
+
+3.  **Search Functionality (Example: Shipments Form - Search by ShipmentID)**
+    *   **Location:** `Shipments` Form.
+    *   **Method:** Add a Text Box named `txtSearchShipmentID` and a Command Button named `cmdSearch`.
+    *   **On Click Event of `cmdSearch` (VBA):**
+        ```vba
+        Private Sub cmdSearch_Click()
+            Dim strSearch As String
+            strSearch = Me.txtSearchShipmentID.Value
+
+            If Not IsNull(strSearch) And strSearch <> "" Then
+                Me.Filter = "ShipmentID = " & strSearch
+                Me.FilterOn = True
+            Else
+                Me.FilterOn = False ' Clear filter if search box is empty
+            End If
+        End Sub
+        ```
+    *   **On Change Event of `txtSearchShipmentID` (Optional, for dynamic search):**
+        ```vba
+        Private Sub txtSearchShipmentID_Change()
+            If Not IsNull(Me.txtSearchShipmentID.Value) And Me.txtSearchShipmentID.Value <> "" Then
+                Me.Filter = "ShipmentID = " & Me.txtSearchShipmentID.Value
+                Me.FilterOn = True
+            Else
+                Me.FilterOn = False
+            End If
+        End Sub
+        ```

@@ -1,0 +1,64 @@
+-- DAX Math Functions Examples
+
+-- These functions are typically used in Measures to aggregate numerical data.
+
+-- 1. SUM(<column>)
+-- Purpose: Adds all the numbers in a column.
+-- Example: Calculate the total sales amount.
+-- Measure:
+-- Total Sales = SUM(Sales[TotalSale])
+
+-- 2. AVERAGE(<column>)
+-- Purpose: Calculates the arithmetic mean of the numbers in a column.
+-- Example: Calculate the average quantity sold per transaction.
+-- Measure:
+-- Average Quantity = AVERAGE(Sales[Quantity])
+
+-- 3. MIN(<column>)
+-- Purpose: Returns the smallest value in a column.
+-- Example: Find the lowest product price.
+-- Measure:
+-- Min Price = MIN(Products[Price])
+
+-- 4. MAX(<column>)
+-- Purpose: Returns the largest value in a column.
+-- Example: Find the highest product price.
+-- Measure:
+-- Max Price = MAX(Products[Price])
+
+-- 5. COUNT(<column>)
+-- Purpose: Counts the number of values in a column.
+-- Example: Count the total number of sales transactions.
+-- Measure:
+-- Number of Sales = COUNT(Sales[SalesID])
+
+-- 6. COUNTROWS(<table>)
+-- Purpose: Counts the number of rows in the specified table.
+-- Example: Count the total number of customers.
+-- Measure:
+-- Number of Customers = COUNTROWS(Customers)
+
+-- 7. DIVIDE(<numerator>, <denominator>, [<alternateresult>])
+-- Purpose: Performs division and handles division by zero errors gracefully. If the denominator is zero or BLANK, it returns the alternateresult (or BLANK if not provided).
+-- Example: Calculate the average sale value, handling potential division by zero.
+-- Measure:
+-- Average Sale Value = DIVIDE(SUM(Sales[TotalSale]), COUNT(Sales[SalesID]), 0)
+
+-- 8. ROUND(<number>, <num_digits>)
+-- Purpose: Rounds a number to the specified number of digits.
+-- Example: Round the average price to 2 decimal places.
+-- Measure:
+-- Rounded Average Price = ROUND(AVERAGE(Products[Price]), 2)
+
+-- 9. ABS(<number>)
+-- Purpose: Returns the absolute value of a number.
+-- Example: (Less common in direct sales data, but useful for deviations)
+-- Calculated Column (e.g., if you had a 'Variance' column):
+-- Absolute Variance = ABS([Variance])
+
+-- 10. SUMX(<table>, <expression>)
+-- Purpose: Returns the sum of an expression evaluated for each row in a table. Crucial for row-context calculations.
+-- Example: Calculate total sales by multiplying Quantity and Price for each row, then summing.
+-- Measure:
+-- Total Sales (SUMX) = SUMX(Sales, Sales[Quantity] * RELATED(Products[Price]) * (1 - Sales[Discount]))
+-- Note: RELATED is used here to access the Price from the Products table in a row context.

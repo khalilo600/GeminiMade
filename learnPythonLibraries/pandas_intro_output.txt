@@ -1,0 +1,109 @@
+--- Pandas Introduction ---
+
+1. Creating a DataFrame from a dictionary:
+      Name  Age      City  Score
+0    Alice   25  New York     85
+1      Bob   30    London     92
+2  Charlie   35     Paris     78
+3    David   28  New York     95
+4      Eve   22    London     88
+
+2. Basic DataFrame Info (df.info()):
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 5 entries, 0 to 4
+Data columns (total 4 columns):
+ #   Column  Non-Null Count  Dtype 
+---  ------  --------------  ----- 
+ 0   Name    5 non-null      object
+ 1   Age     5 non-null      int64 
+ 2   City    5 non-null      object
+ 3   Score   5 non-null      int64 
+dtypes: int64(2), object(2)
+memory usage: 292.0+ bytes
+
+3. Descriptive Statistics (df.describe()):
+             Age      Score
+count   5.000000   5.000000
+mean   28.000000  87.600000
+std     4.949747   6.580274
+min    22.000000  78.000000
+25%    25.000000  85.000000
+50%    28.000000  88.000000
+75%    30.000000  92.000000
+max    35.000000  95.000000
+
+4. Selecting a single column (Series): df['Name']
+0      Alice
+1        Bob
+2    Charlie
+3      David
+4        Eve
+Name: Name, dtype: object
+
+5. Selecting multiple columns (DataFrame): df[['Name', 'City']] 
+      Name      City
+0    Alice  New York
+1      Bob    London
+2  Charlie     Paris
+3    David  New York
+4      Eve    London
+
+6. Filtering rows where Age > 30: df[df['Age'] > 30]
+      Name  Age   City  Score
+2  Charlie   35  Paris     78
+
+7. Filtering rows for City == 'New York': df[df['City'] == 'New York']
+    Name  Age      City  Score
+0  Alice   25  New York     85
+3  David   28  New York     95
+
+8. Combining filters (Age > 25 AND City == 'London'):
+  Name  Age    City  Score
+1  Bob   30  London     92
+
+9. DataFrame after adding 'IsAdult' column:
+      Name  Age      City  Score  IsAdult
+0    Alice   25  New York     85     True
+1      Bob   30    London     92     True
+2  Charlie   35     Paris     78     True
+3    David   28  New York     95     True
+4      Eve   22    London     88     True
+
+10. DataFrame after modifying 'Score' column:
+      Name  Age      City  Score  IsAdult
+0    Alice   25  New York     90     True
+1      Bob   30    London     97     True
+2  Charlie   35     Paris     83     True
+3    David   28  New York    100     True
+4      Eve   22    London     93     True
+
+11. DataFrame after dropping 'IsAdult' column (original df is unchanged unless assigned):
+      Name  Age      City  Score
+0    Alice   25  New York     90
+1      Bob   30    London     97
+2  Charlie   35     Paris     83
+3    David   28  New York    100
+4      Eve   22    London     93
+Original df still has 'IsAdult':
+      Name  Age      City  Score  IsAdult
+0    Alice   25  New York     90     True
+1      Bob   30    London     97     True
+2  Charlie   35     Paris     83     True
+3    David   28  New York    100     True
+4      Eve   22    London     93     True
+
+12. Sorting by Age (ascending):
+      Name  Age      City  Score  IsAdult
+4      Eve   22    London     93     True
+0    Alice   25  New York     90     True
+3    David   28  New York    100     True
+1      Bob   30    London     97     True
+2  Charlie   35     Paris     83     True
+
+13. Sorting by Score (descending):
+      Name  Age      City  Score  IsAdult
+3    David   28  New York    100     True
+1      Bob   30    London     97     True
+4      Eve   22    London     93     True
+0    Alice   25  New York     90     True
+2  Charlie   35     Paris     83     True

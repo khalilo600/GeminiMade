@@ -1,0 +1,138 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+}
+
+h1 {
+    color: #6200ea;
+    margin-bottom: 25px;
+}
+
+.task-input-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.task-input-section input,
+.task-input-section select,
+.task-input-section button {
+    padding: 12px;
+    border: 1px solid #bb86fc;
+    border-radius: 8px;
+    font-size: 1em;
+    outline: none;
+}
+
+.task-input-section input[type="text"] {
+    flex-grow: 1;
+    min-width: 180px;
+}
+
+#addTaskBtn {
+    background-color: #6200ea;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#addTaskBtn:hover {
+    background-color: #3700b3;
+}
+
+.task-filters {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.task-filters label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.task-filters select {
+    padding: 8px;
+    border: 1px solid #bb86fc;
+    border-radius: 5px;
+    outline: none;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+#taskList li {
+    background-color: #ede7f6;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+#taskList li.completed {
+    background-color: #dcedc8;
+    text-decoration: line-through;
+    color: #757575;
+}
+
+#taskList li .task-details {
+    flex-grow: 1;
+}
+
+#taskList li .task-title {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #424242;
+}
+
+#taskList li .task-meta {
+    font-size: 0.9em;
+    color: #757575;
+}
+
+#taskList li .task-actions button {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background-color 0.3s ease;
+}
+
+#taskList li .task-actions button:hover {
+    background-color: #d32f2f;
+}
+
+#taskList li .task-actions .complete-btn {
+    background-color: #4caf50;
+}
+
+#taskList li .task-actions .complete-btn:hover {
+    background-color: #388e3c;
+}

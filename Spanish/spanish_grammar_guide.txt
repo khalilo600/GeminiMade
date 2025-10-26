@@ -1,0 +1,1477 @@
+SPANISH GRAMMAR GUIDE (A-Z)
+
+---
+
+**A: Articles (Artículos) & Adjectives (Adjetivos)**
+
+**Articles:** Words that define a noun as specific or unspecific.
+*   **Definite Articles (El, La, Los, Las - "the")**
+    *   Used for specific nouns. They agree in gender and number with the noun.
+    *   Examples:
+        *   *El libro* (The book - masculine singular)
+        *   *La casa* (The house - feminine singular)
+        *   *Los perros* (The dogs - masculine plural)
+        *   *Las flores* (The flowers - feminine plural)
+*   **Indefinite Articles (Un, Una, Unos, Unas - "a/an/some")**
+    *   Used for unspecific nouns. They also agree in gender and number.
+    *   Examples:
+        *   *Un coche* (A car - masculine singular)
+        *   *Una manzana* (An apple - feminine singular)
+        *   *Unos amigos* (Some friends - masculine plural)
+        *   *Unas sillas* (Some chairs - feminine plural)
+
+**Adjectives:** Words that describe nouns.
+*   They usually come *after* the noun they describe and must agree in gender and number.
+*   Examples:
+    *   *El coche rojo* (The red car)
+    *   *La casa grande* (The big house)
+    *   *Los perros pequeños* (The small dogs)
+    *   *Las flores bonitas* (The pretty flowers)
+
+**Vocabulary:**
+*   *libro* (book)
+*   *casa* (house)
+*   *perro* (dog)
+*   *flor* (flower)
+*   *coche* (car)
+*   *manzana* (apple)
+*   *amigo/a* (friend)
+*   *silla* (chair)
+*   *rojo/a* (red)
+*   *grande* (big)
+*   *pequeño/a* (small)
+*   *bonito/a* (pretty)
+
+---
+
+**B: Basic Greetings & *Ser* vs. *Estar* (Basic Differences)**
+
+**Basic Greetings:**
+*   *Hola* (Hello/Hi)
+*   *Buenos días* (Good morning)
+*   *Buenas tardes* (Good afternoon/evening)
+*   *Buenas noches* (Good evening/night)
+*   *¿Cómo estás?* (How are you? - informal)
+*   *¿Cómo está usted?* (How are you? - formal)
+*   *Bien, gracias* (Well, thank you)
+*   *Adiós* (Goodbye)
+*   *Hasta luego* (See you later)
+
+***Ser* vs. *Estar* (To Be):** Both mean "to be," but are used in different contexts.
+*   ***Ser* (Permanent/Essential Characteristics):** Used for identity, origin, time, occupation, inherent qualities.
+    *   Examples:
+        *   *Yo soy Juan.* (I am Juan - identity)
+        *   *Ella es de España.* (She is from Spain - origin)
+        *   *Son las tres.* (It is three o'clock - time)
+        *   *Él es médico.* (He is a doctor - occupation)
+        *   *La mesa es de madera.* (The table is made of wood - material/quality)
+*   ***Estar* (Temporary States/Locations):** Used for location, health, feelings, temporary conditions.
+    *   Examples:
+        *   *Yo estoy en casa.* (I am at home - location)
+        *   *Ella está enferma.* (She is sick - temporary condition)
+        *   *Nosotros estamos contentos.* (We are happy - feeling)
+        *   *El café está caliente.* (The coffee is hot - temporary state)
+
+**Vocabulary:**
+*   *Juan* (John)
+*   *España* (Spain)
+*   *médico/a* (doctor)
+*   *mesa* (table)
+*   *madera* (wood)
+*   *casa* (home)
+*   *enfermo/a* (sick)
+*   *contento/a* (happy)
+*   *café* (coffee)
+*   *caliente* (hot)
+
+---
+
+**C: Conjugation (Regular -AR Verbs) & Commands (Informal Tú)**
+
+**Regular -AR Verb Conjugation (Present Tense):**
+*   Verbs ending in -ar follow a predictable pattern.
+*   Example verb: *Hablar* (to speak)
+    *   *Yo hablo* (I speak)
+    *   *Tú hablas* (You speak - informal singular)
+    *   *Él/Ella/Usted habla* (He/She/You speak - formal singular)
+    *   *Nosotros/as hablamos* (We speak)
+    *   *Vosotros/as habláis* (You speak - informal plural, Spain)
+    *   *Ellos/Ellas/Ustedes hablan* (They/You speak - formal plural)
+
+**Commands (Informal Tú - Affirmative):**
+*   To tell someone (informally) to do something.
+*   For regular -AR verbs, it's the same as the *él/ella/usted* form of the present tense.
+*   Examples:
+    *   *¡Habla!* (Speak!)
+    *   *¡Canta!* (Sing!)
+    *   *¡Baila!* (Dance!)
+
+**Vocabulary:**
+*   *hablar* (to speak)
+*   *cantar* (to sing)
+*   *bailar* (to dance)
+*   *trabajar* (to work)
+*   *estudiar* (to study)
+*   *escuchar* (to listen)
+*   *comprar* (to buy)
+
+---
+
+**D: Demonstrative Pronouns/Adjectives & Direct Object Pronouns**
+
+**Demonstrative Pronouns/Adjectives:** Point out specific nouns, indicating distance.
+*   **Adjectives (come before noun, agree in gender/number):**
+    *   *Este/Esta/Estos/Estas* (this/these - near speaker)
+        *   *Este libro* (This book)
+        *   *Esta casa* (This house)
+    *   *Ese/Esa/Esos/Esas* (that/those - near listener)
+        *   *Ese coche* (That car)
+        *   *Esa silla* (That chair)
+    *   *Aquel/Aquella/Aquellos/Aquellas* (that/those - far from both)
+        *   *Aquel árbol* (That tree over there)
+        *   *Aquella montaña* (That mountain over there)
+*   **Pronouns (replace noun, agree in gender/number, often have accent mark to distinguish from adjectives):**
+    *   *Éste/Ésta/Éstos/Éstas* (this one/these ones)
+    *   *Ése/Ésa/Ésos/Ésas* (that one/those ones)
+    *   *Aquél/Aquélla/Aquéllos/Aquéllas* (that one/those ones over there)
+    *   Examples:
+        *   *¿Cuál libro quieres? Éste.* (Which book do you want? This one.)
+        *   *No quiero esa, quiero aquélla.* (I don't want that one, I want that one over there.)
+
+**Direct Object Pronouns (DOPs):** Replace direct objects (who/what receives the action of the verb).
+*   *Me* (me)
+*   *Te* (you - informal singular)
+*   *Lo* (him, it - masculine singular)
+*   *La* (her, it - feminine singular)
+*   *Nos* (us)
+*   *Os* (you - informal plural, Spain)
+*   *Los* (them - masculine plural, you - formal plural)
+*   *Las* (them - feminine plural, you - formal plural)
+*   DOPs usually come *before* the conjugated verb.
+*   Examples:
+    *   *Yo tengo el libro.* -> *Yo lo tengo.* (I have the book. -> I have it.)
+    *   *Ella ve a María.* -> *Ella la ve.* (She sees María. -> She sees her.)
+    *   *Compramos los coches.* -> *Los compramos.* (We buy the cars. -> We buy them.)
+
+**Vocabulary:**
+*   *árbol* (tree)
+*   *montaña* (mountain)
+*   *querer* (to want)
+*   *ver* (to see)
+*   *tener* (to have)
+*   *comprar* (to buy)
+*   *María* (Mary)
+
+---
+
+**E: *Estar* (Uses) & Emotions Vocabulary**
+
+***Estar* (Uses):** As mentioned in 'B', *estar* is used for temporary states, conditions, and locations.
+*   **Location:**
+    *   *Estoy en la cocina.* (I am in the kitchen.)
+    *   *¿Dónde está el baño?* (Where is the bathroom?)
+*   **Health/Feelings:**
+    *   *Ella está cansada.* (She is tired.)
+    *   *Estamos tristes.* (We are sad.)
+*   **Temporary Conditions:**
+    *   *La puerta está abierta.* (The door is open.)
+    *   *El agua está fría.* (The water is cold.)
+*   **Present Progressive (with -ndo form):**
+    *   *Estoy hablando.* (I am speaking.)
+    *   *Están comiendo.* (They are eating.)
+
+**Emotions Vocabulary:**
+*   *feliz* (happy)
+*   *triste* (sad)
+*   *enojado/a* (angry)
+*   *cansado/a* (tired)
+*   *preocupado/a* (worried)
+*   *nervioso/a* (nervous)
+*   *aburrido/a* (bored)
+*   *emocionado/a* (excited)
+*   *sorprendido/a* (surprised)
+*   *confundido/a* (confused)
+
+**Vocabulary:**
+*   *cocina* (kitchen)
+*   *baño* (bathroom)
+*   *puerta* (door)
+*   *abierto/a* (open)
+*   *agua* (water)
+*   *frío/a* (cold)
+*   *hablando* (speaking - present participle of *hablar*)
+*   *comiendo* (eating - present participle of *comer*)
+*   (See emotions vocabulary above)
+
+---
+
+**F: Future Tense (Futuro Simple) & Family Vocabulary**
+
+**Future Tense (Futuro Simple):** Expresses actions that *will* happen. It's generally formed by adding specific endings to the *infinitive* form of the verb.
+
+*   **Regular Endings (for all -AR, -ER, -IR verbs):**
+    *   -é
+    *   -ás
+    *   -á
+    *   -emos
+    *   -éis
+    *   -án
+
+*   **Example verb: *Hablar* (to speak)**
+    *   *Yo hablaré* (I will speak)
+    *   *Tú hablarás* (You will speak)
+    *   *Él/Ella/Usted hablará* (He/She/You will speak)
+    *   *Nosotros/as hablaremos* (We will speak)
+    *   *Vosotros/as hablaréis* (You will speak - Spain)
+    *   *Ellos/Ellas/Ustedes hablarán* (They/You will speak)
+
+*   **Common Irregular Verbs (stem changes, but same endings):**
+    *   *Haber* -> *habr-* (habré, habrás, etc.)
+    *   *Poder* -> *podr-* (podré, podrás, etc.)
+    *   *Querer* -> *querr-* (querré, querrás, etc.)
+    *   *Saber* -> *sabr-* (sabré, sabrás, etc.)
+    *   *Poner* -> *pondr-* (pondré, pondrás, etc.)
+    *   *Salir* -> *saldr-* (saldré, saldrás, etc.)
+    *   *Tener* -> *tendr-* (tendré, tendrás, etc.)
+    *   *Venir* -> *vendr-* (vendré, vendrás, etc.)
+    *   *Decir* -> *dir-* (diré, dirás, etc.)
+    *   *Hacer* -> *har-* (haré, harás, etc.)
+
+*   **Periphrastic Future (Ir a + Infinitive):** A very common way to express the future, especially in spoken Spanish, similar to "going to" in English.
+    *   Conjugate *ir* (to go) in the present tense + *a* + infinitive of the main verb.
+    *   Example: *Voy a estudiar mañana.* (I am going to study tomorrow.)
+
+**Family Vocabulary (La Familia):**
+*   *padre* (father), *madre* (mother)
+*   *hijo* (son), *hija* (daughter)
+*   *hermano* (brother), *hermana* (sister)
+*   *abuelo* (grandfather), *abuela* (grandmother)
+*   *tío* (uncle), *tía* (aunt)
+*   *primo* (cousin - male), *prima* (cousin - female)
+*   *sobrino* (nephew), *sobrina* (niece)
+*   *esposo* (husband), *esposa* (wife)
+*   *novio* (boyfriend), *novia* (girlfriend)
+
+**Vocabulary:**
+*   *mañana* (tomorrow)
+*   *estudiar* (to study)
+*   *ir* (to go)
+*   (See family vocabulary above)
+
+---
+
+**G: Gender of Nouns (Género de los Sustantivos) & *Gustar* and Similar Verbs**
+
+**Gender of Nouns:** All nouns in Spanish are either masculine or feminine.
+
+*   **General Rules:**
+    *   **Masculine:** Often end in -o, -ma, -s, or are compound nouns.
+        *   Examples: *el libro*, *el problema*, *el lunes*, *el paraguas* (umbrella)
+    *   **Feminine:** Often end in -a, -ción, -sión, -dad, -tad, -umbre.
+        *   Examples: *la casa*, *la canción*, *la televisión*, *la ciudad*, *la libertad*, *la costumbre* (custom)
+
+*   **Exceptions & Special Cases:**
+    *   Nouns ending in -e can be either: *el coche* (masculine), *la clase* (feminine).
+    *   Some feminine nouns starting with a stressed 'a' or 'ha' use *el* in the singular to avoid awkward pronunciation, but *las* in the plural.
+        *   Examples: *el agua* (the water), *las aguas*; *el águila* (the eagle), *las águilas*.
+    *   Nouns referring to people often change gender based on the person's gender: *el estudiante* (male student), *la estudiante* (female student).
+
+***Gustar* and Similar Verbs:** These verbs work differently than most. The subject of the sentence is actually the *thing* that is pleasing, and the person who likes it is the *indirect object*.
+
+*   **Structure:** (Indirect Object Pronoun) + Verb (conjugated to agree with the *thing* being liked) + Subject (the thing/person liked).
+    *   *Me gusta el café.* (I like coffee. - Literally: Coffee is pleasing to me.)
+    *   *Nos gustan los libros.* (We like books. - Literally: Books are pleasing to us.)
+
+*   **Indirect Object Pronouns:**
+    *   *Me* (to me)
+    *   *Te* (to you - informal singular)
+    *   *Le* (to him/her/you - formal singular)
+    *   *Nos* (to us)
+    *   *Os* (to you - informal plural, Spain)
+    *   *Les* (to them/you - formal plural)
+
+*   **Common Verbs that work like *Gustar*:**
+    *   *Encantar* (to love/be enchanted by)
+    *   *Doler* (to hurt)
+    *   *Faltar* (to lack/be missing)
+    *   *Importar* (to be important to)
+    *   *Interesar* (to interest)
+    *   *Molestar* (to bother)
+    *   *Parecer* (to seem/appear)
+
+**Vocabulary:**
+*   *problema* (problem)
+*   *lunes* (Monday)
+*   *paraguas* (umbrella)
+*   *canción* (song)
+*   *televisión* (television)
+*   *ciudad* (city)
+*   *libertad* (freedom)
+*   *costumbre* (custom)
+*   *clase* (class)
+*   *agua* (water)
+*   *águila* (eagle)
+*   *estudiante* (student)
+*   *café* (coffee)
+*   *libro* (book)
+*   *doler* (to hurt)
+*   *faltar* (to lack)
+*   *importar* (to be important)
+*   *interesar* (to interest)
+*   *molestar* (to bother)
+*   *parecer* (to seem)
+
+---
+
+**H: *Haber* (Impersonal & Auxiliary) & *Hay* vs. *Está/Están***
+
+***Haber* (Impersonal):** Used to express existence, similar to "there is" or "there are" in English. The most common form is *hay*.
+
+*   ***Hay* (Present Tense):** "There is" / "There are"
+    *   *Hay un libro en la mesa.* (There is a book on the table.)
+    *   *Hay muchos estudiantes en la clase.* (There are many students in the class.)
+*   **Other Tenses (Impersonal):**
+    *   *Había* (Imperfect): There was/were
+    *   *Hubo* (Preterite): There was/were (single event)
+    *   *Habrá* (Future): There will be
+    *   *Habría* (Conditional): There would be
+
+***Haber* (Auxiliary Verb):** Used with past participles to form compound tenses (perfect tenses), like the present perfect ("have done").
+
+*   **Present Perfect (Presente Perfecto):** *Haber* (conjugated) + Past Participle (-ado/-ido)
+    *   *Yo he hablado.* (I have spoken.)
+    *   *Ella ha comido.* (She has eaten.)
+    *   *Nosotros hemos vivido aquí.* (We have lived here.)
+
+***Hay* vs. *Está/Están*:** Both relate to existence or location, but *hay* is impersonal ("there is/are"), while *estar* refers to the specific location of a known item or person.
+
+*   ***Hay*:** Used to state the *existence* of something, often indefinite or general.
+    *   *Hay un restaurante aquí.* (There is a restaurant here.)
+    *   *¿Hay leche en la nevera?* (Is there milk in the fridge?)
+*   ***Está/Están*:** Used to state the *location* of a specific, known noun.
+    *   *El restaurante está en la esquina.* (The restaurant is on the corner.)
+    *   *La leche está en la nevera.* (The milk is in the fridge.)
+
+**Vocabulary:**
+*   *mesa* (table)
+*   *estudiante* (student)
+*   *clase* (class)
+*   *restaurante* (restaurant)
+*   *leche* (milk)
+*   *nevera* (fridge)
+*   *esquina* (corner)
+*   *hablado* (spoken - past participle of *hablar*)
+*   *comido* (eaten - past participle of *comer*)
+*   *vivido* (lived - past participle of *vivir*)
+
+---
+
+**I: Indirect Object Pronouns (IOPs) & Imperfect Tense (Pretérito Imperfecto)**
+
+**Indirect Object Pronouns (IOPs):** Indicate to whom or for whom an action is performed. They usually precede the conjugated verb.
+
+*   **IOPs:**
+    *   *Me* (to/for me)
+    *   *Te* (to/for you - informal singular)
+    *   *Le* (to/for him/her/you - formal singular)
+    *   *Nos* (to/for us)
+    *   *Os* (to/for you - informal plural, Spain)
+    *   *Les* (to/for them/you - formal plural)
+
+*   **Placement:** Like DOPs, IOPs usually come *before* the conjugated verb. With infinitives or present participles, they can attach to the end or precede the conjugated verb.
+    *   *Ella me da un regalo.* (She gives a gift to me.)
+    *   *Voy a comprarle un libro.* OR *Le voy a comprar un libro.* (I am going to buy a book for him/her.)
+
+*   **Clarification/Redundancy:** To clarify *le* or *les* (since they can mean "to him/her/you/them"), or for emphasis, a prepositional phrase with *a* is often added.
+    *   *Le doy el libro a Juan.* (I give the book to Juan.)
+    *   *Les escribo a mis padres.* (I write to my parents.)
+
+**Imperfect Tense (Pretérito Imperfecto):** Used to describe past actions that were habitual, ongoing, or to set the scene in the past. It often translates to "was/were -ing" or "used to -".
+
+*   **Regular Endings:**
+    *   **-AR verbs:** -aba, -abas, -aba, -ábamos, -abais, -aban
+        *   Example: *Hablar* -> *Yo hablaba* (I used to speak/I was speaking)
+    *   **-ER/-IR verbs:** -ía, -ías, -ía, -íamos, -íais, -ían
+        *   Example: *Comer* -> *Yo comía* (I used to eat/I was eating)
+        *   Example: *Vivir* -> *Yo vivía* (I used to live/I was living)
+
+*   **Irregular Verbs (only 3!):**
+    *   ***Ser* (to be):** *era, eras, era, éramos, erais, eran*
+    *   ***Ir* (to go):** *iba, ibas, iba, íbamos, ibais, iban*
+    *   ***Ver* (to see):** *veía, veías, veía, veíamos, veíais, veían*
+
+*   **Common Uses:**
+    *   **Habitual actions:** *De niño, jugaba al fútbol todos los días.* (As a child, I used to play soccer every day.)
+    *   **Ongoing actions:** *Mientras leía, ella cocinaba.* (While he was reading, she was cooking.)
+    *   **Descriptions in the past:** *La casa era grande y tenía un jardín.* (The house was big and had a garden.)
+    *   **Time/Age in the past:** *Eran las ocho y yo tenía diez años.* (It was eight o'clock and I was ten years old.)
+
+**Vocabulary:**
+*   *regalo* (gift)
+*   *escribir* (to write)
+*   *padres* (parents)
+*   *niño/a* (child)
+*   *jugar* (to play)
+*   *fútbol* (soccer)
+*   *todos los días* (every day)
+*   *mientras* (while)
+*   *leer* (to read)
+*   *cocinar* (to cook)
+*   *jardín* (garden)
+*   *años* (years)
+
+---
+
+**J: Days of the Week, Months, Seasons & Time Expressions**
+
+**Days of the Week (Los Días de la Semana):** (All masculine)
+*   *lunes* (Monday)
+*   *martes* (Tuesday)
+*   *miércoles* (Wednesday)
+*   *jueves* (Thursday)
+*   *viernes* (Friday)
+*   *sábado* (Saturday)
+*   *domingo* (Sunday)
+
+*   **Usage Notes:**
+    *   Days of the week are not capitalized in Spanish unless at the beginning of a sentence.
+    *   To say "on Monday," use *el lunes*. To say "on Mondays" (habitual), use *los lunes*.
+
+**Months of the Year (Los Meses del Año):** (All masculine)
+*   *enero* (January)
+*   *febrero* (February)
+*   *marzo* (March)
+*   *abril* (April)
+*   *mayo* (May)
+*   *junio* (June)
+*   *julio* (July)
+*   *agosto* (August)
+*   *septiembre* (September)
+*   *octubre* (October)
+*   *noviembre* (November)
+*   *diciembre* (December)
+
+*   **Usage Notes:** Months are not capitalized in Spanish unless at the beginning of a sentence.
+
+**Seasons (Las Estaciones del Año):**
+*   *la primavera* (spring)
+*   *el verano* (summer)
+*   *el otoño* (autumn/fall)
+*   *el invierno* (winter)
+
+**Time Expressions:**
+*   *¿Qué hora es?* (What time is it?)
+*   *Es la una.* (It's one o'clock.)
+*   *Son las dos.* (It's two o'clock.)
+*   *y cuarto* (quarter past)
+*   *y media* (half past)
+*   *menos cuarto* (quarter to)
+*   *en punto* (on the dot/sharp)
+*   *de la mañana* (in the morning)
+*   *de la tarde* (in the afternoon/evening)
+*   *de la noche* (at night)
+*   *hoy* (today)
+*   *ayer* (yesterday)
+*   *anteayer* (the day before yesterday)
+*   *pasado mañana* (the day after tomorrow)
+*   *la semana pasada* (last week)
+*   *el próximo mes* (next month)
+*   *el año que viene* (next year)
+
+**Vocabulary:**
+*   *hora* (hour/time)
+*   *cuarto* (quarter)
+*   *media* (half)
+*   *punto* (point)
+*   *mañana* (morning/tomorrow)
+*   *tarde* (afternoon/late)
+*   *noche* (night)
+*   *ayer* (yesterday)
+*   *semana* (week)
+*   *mes* (month)
+*   *año* (year)
+
+---
+
+**K: Loanwords & Foreign Terms (Palabras Extranjeras)**
+
+While not many native Spanish words start with 'K', it's common to find loanwords, especially from English, that retain the 'K'. These words are often adapted into Spanish pronunciation and sometimes spelling.
+
+*   **Examples:**
+    *   *El kilómetro* (kilometer)
+    *   *El karaoke* (karaoke)
+    *   *El kiwi* (kiwi)
+    *   *El kárate* (karate)
+    *   *El koala* (koala)
+    *   *El ketchup* (ketchup)
+
+*   **Usage Note:** When encountering a word starting with 'K' in Spanish, it's highly likely to be a foreign word. The pronunciation generally follows the original language or is adapted to a Spanish 'c' sound (like in 'casa').
+
+**Vocabulary:**
+*   *kilómetro* (kilometer)
+*   *karaoke* (karaoke)
+*   *kiwi* (kiwi)
+*   *kárate* (karate)
+*   *koala* (koala)
+*   *ketchup* (ketchup)
+
+---
+
+**L: *Lo*, *La*, *Los*, *Las* (Articles & Pronouns) & Locations Vocabulary**
+
+These words serve dual roles in Spanish: as definite articles and as direct object pronouns.
+
+**1. Definite Articles (already introduced in A):**
+*   *El, La, Los, Las* mean "the" and agree in gender and number with the noun they precede.
+    *   *El coche* (The car)
+    *   *La mesa* (The table)
+    *   *Los libros* (The books)
+    *   *Las sillas* (The chairs)
+
+**2. Direct Object Pronouns (DOPs - already introduced in D):**
+*   *Lo, La, Los, Las* replace direct objects (the noun receiving the action of the verb).
+*   They agree in gender and number with the noun they replace.
+*   **Placement:** Typically placed *before* the conjugated verb.
+    *   *¿Tienes el libro? Sí, **lo** tengo.* (Do you have the book? Yes, I have it.)
+    *   *¿Ves a María? Sí, **la** veo.* (Do you see María? Yes, I see her.)
+    *   *¿Compraste los regalos? Sí, **los** compré.* (Did you buy the gifts? Yes, I bought them.)
+    *   *¿Encontraste las llaves? Sí, **las** encontré.* (Did you find the keys? Yes, I found them.)
+
+*   **Special Case: The Neuter Article *Lo***
+    *   *Lo* as a neuter article does not refer to a noun but to an abstract idea, an adjective, or an adverb.
+    *   It often translates to "the... thing" or "what is..."
+    *   *Lo bueno* (The good thing / What is good)
+    *   *Lo importante es aprender.* (The important thing is to learn.)
+    *   *No entiendo lo que dices.* (I don't understand what you're saying.)
+
+**Locations Vocabulary (Lugares):**
+*   *la ciudad* (city)
+*   *el pueblo* (town/village)
+*   *la calle* (street)
+*   *la plaza* (square)
+*   *el parque* (park)
+*   *el restaurante* (restaurant)
+*   *el café* (cafe)
+*   *la tienda* (store)
+*   *el supermercado* (supermarket)
+*   *el banco* (bank)
+*   *la oficina de correos* (post office)
+*   *la biblioteca* (library)
+*   *la escuela* (school)
+*   *la universidad* (university)
+*   *el hospital* (hospital)
+*   *la iglesia* (church)
+*   *el museo* (museum)
+
+**Vocabulary:**
+*   *libro* (book)
+*   *mesa* (table)
+*   *silla* (chair)
+*   *regalo* (gift)
+*   *llave* (key)
+*   *aprender* (to learn)
+*   *entender* (to understand)
+*   *decir* (to say)
+*   (See locations vocabulary above)
+
+---
+
+**M: Modal Verbs (Verbos Modales) & Meals Vocabulary**
+
+Modal verbs express necessity, possibility, obligation, or ability. In Spanish, they are typically followed by an infinitive.
+
+**Common Modal Verbs:**
+
+*   ***Poder* (to be able to / can):** Expresses ability or permission.
+    *   *Yo **puedo** hablar español.* (I can speak Spanish.)
+    *   *¿**Puedes** ayudarme?* (Can you help me?)
+
+*   ***Querer* (to want to):** Expresses desire.
+    *   *Ella **quiere** viajar.* (She wants to travel.)
+    *   *No **quiero** comer ahora.* (I don't want to eat now.)
+
+*   ***Deber* (should / ought to / must):** Expresses obligation or probability.
+    *   *Ustedes **deben** estudiar más.* (You all should study more.)
+    *   *Él **debe** estar cansado.* (He must be tired.)
+
+*   ***Tener que* (to have to):** Expresses strong obligation.
+    *   *Nosotros **tenemos que** salir.* (We have to leave.)
+    *   *Tengo que trabajar.* (I have to work.)
+
+**Meals Vocabulary (Las Comidas):**
+*   *el desayuno* (breakfast)
+*   *el almuerzo* (lunch)
+*   *la cena* (dinner)
+*   *la merienda* (afternoon snack)
+*   *el aperitivo* (appetizer/snack before a meal)
+*   *el plato principal* (main course)
+*   *el postre* (dessert)
+*   *la bebida* (drink)
+
+**Vocabulary:**
+*   *hablar* (to speak)
+*   *ayudar* (to help)
+*   *viajar* (to travel)
+*   *comer* (to eat)
+*   *estudiar* (to study)
+*   *cansado/a* (tired)
+*   *salir* (to leave)
+*   *trabajar* (to work)
+*   (See meals vocabulary above)
+
+---
+
+**N: Numbers (Números) & Advanced Negation**
+
+**1. Cardinal Numbers (Números Cardinales):** Used for counting.
+
+*   **0-10:** *cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez*
+*   **11-19:** *once, doce, trece, catorce, quince, dieciséis, diecisiete, dieciocho, diecinueve*
+*   **20-29:** *veinte, veintiuno, veintidós, ... veintinueve*
+*   **Tens:** *diez, veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa*
+*   **Hundreds:** *cien/ciento, doscientos, trescientos, ... novecientos*
+*   **Thousands:** *mil, dos mil, ...*
+*   **Millions:** *un millón, dos millones, ...*
+
+*   **Usage Notes:**
+    *   *Uno* becomes *un* before a masculine noun: *un libro*. *Una* before a feminine noun: *una casa*.
+    *   *Ciento* becomes *cien* before nouns (masculine or feminine) and before *mil*: *cien libros*, *cien mil*.
+    *   Numbers agree in gender when they modify feminine nouns (e.g., *doscientas casas*, *veintiuna sillas*).
+
+**2. Advanced Negation:** Beyond simply placing *no* before the verb, Spanish uses other negative words.
+
+*   **Common Negative Words:**
+    *   *nadie* (no one, nobody)
+    *   *nada* (nothing, anything)
+    *   *ninguno/a* (no, none, not any)
+    *   *nunca* (never)
+    *   *jamás* (never, ever - stronger than *nunca*)
+    *   *tampoco* (neither, either)
+    *   *ni* (nor, not even)
+
+*   **Rules for Negative Words:**
+    *   If a negative word comes *before* the verb, *no* is not used.
+        *   ***Nadie** vino.* (No one came.)
+        *   ***Nunca** estudio.* (I never study.)
+    *   If a negative word comes *after* the verb, *no* **must** be used before the verb.
+        *   *No vino **nadie**.* (No one came.)
+        *   *No estudio **nunca**.* (I never study.)
+
+*   **Double Negatives (Multiple Negative Words):** It's common and correct to use multiple negative words in a single sentence, as long as the rules above are followed.
+    *   *No veo **nada** **nunca**.* (I never see anything.)
+    *   *No le doy **nada** a **nadie**.* (I don't give anything to anyone.)
+
+*   ***Ni... ni...* (Neither... nor...):**
+    *   *No quiero **ni** café **ni** té.* (I want neither coffee nor tea.)
+    *   ***Ni** Juan **ni** María vinieron.* (Neither Juan nor María came.)
+
+**Vocabulary:**
+*   *libro* (book)
+*   *casa* (house)
+*   *silla* (chair)
+*   *venir* (to come)
+*   *estudiar* (to study)
+*   *ver* (to see)
+*   *dar* (to give)
+*   *café* (coffee)
+*   *té* (tea)
+
+---
+
+**O: Ordinal Numbers (Números Ordinales), Occupations Vocabulary & *Ojalá***
+
+**1. Ordinal Numbers:** Indicate order or position (first, second, third, etc.).
+
+*   *primero/a* (first)
+*   *segundo/a* (second)
+*   *tercero/a* (third)
+*   *cuarto/a* (fourth)
+*   *quinto/a* (fifth)
+*   *sexto/a* (sixth)
+*   *séptimo/a* (seventh)
+*   *octavo/a* (eighth)
+*   *noveno/a* (ninth)
+*   *décimo/a* (tenth)
+
+*   **Usage Notes:**
+    *   They agree in gender and number with the noun they modify.
+    *   *Primero* and *tercero* drop the final 'o' when they precede a masculine singular noun: *el primer día*, *el tercer piso*.
+    *   Beyond tenth, cardinal numbers are often used instead of ordinals (e.g., *piso once* instead of *undécimo piso*).
+
+**2. Occupations Vocabulary (Ocupaciones):**
+*   *el/la profesor/a* (teacher)
+*   *el/la estudiante* (student)
+*   *el/la médico/a* (doctor)
+*   *el/la ingeniero/a* (engineer)
+*   *el/la abogado/a* (lawyer)
+*   *el/la artista* (artist)
+*   *el/la escritor/a* (writer)
+*   *el/la cocinero/a* (cook)
+*   *el/la camarero/a* (waiter/waitress)
+*   *el/la policía* (police officer)
+*   *el/la periodista* (journalist)
+
+**3. *Ojalá* (Hopefully / I wish):**
+*   Expresses hope or desire. It is always followed by the subjunctive mood.
+*   It can be used with or without *que*.
+    *   ***Ojalá** (que) venga.* (Hopefully he comes / I wish he would come.)
+    *   ***Ojalá** (que) no llueva mañana.* (Hopefully it doesn't rain tomorrow.)
+
+**Vocabulary:**
+*   *día* (day)
+*   *piso* (floor)
+*   *venir* (to come)
+*   *llover* (to rain)
+*   *mañana* (tomorrow)
+*   (See occupations vocabulary above)
+
+---
+
+**P: Prepositions (*Por* vs. *Para*) & Present Subjunctive (Introducción)**
+
+**1. Prepositions: *Por* vs. *Para***
+
+These two prepositions both translate to "for" or "by" in English, but their usage is distinct and often challenging for learners.
+
+*   ***Por* (Reasons, Means, Movement, Duration):**
+    *   **Cause/Reason:** *Gracias **por** la ayuda.* (Thanks for the help.)
+    *   **Means/Method:** *Hablamos **por** teléfono.* (We talk by phone.)
+    *   **Movement (through, along, by):** *Paseamos **por** el parque.* (We walk through the park.)
+    *   **Duration:** *Estudié **por** dos horas.* (I studied for two hours.)
+    *   **Exchange/Substitution:** *Te doy diez dólares **por** el libro.* (I give you ten dollars for the book.)
+    *   **Per (rate):** *Cinco veces **por** semana.* (Five times per week.)
+    *   **Agent in passive voice:** *Fue escrito **por** Cervantes.* (It was written by Cervantes.)
+
+*   ***Para* (Purpose, Destination, Recipient, Deadline):**
+    *   **Purpose/Goal (in order to):** *Estudio **para** aprender.* (I study to learn.)
+    *   **Destination:** *Salimos **para** Madrid.* (We leave for Madrid.)
+    *   **Recipient:** *Este regalo es **para** ti.* (This gift is for you.)
+    *   **Deadline/Specific Time:** *Necesito el informe **para** el lunes.* (I need the report for Monday.)
+    *   **Opinion:** *Para mí, es importante.* (For me, it's important.)
+    *   **Comparison (considering that):** *Para ser tan joven, sabe mucho.* (For being so young, he knows a lot.)
+
+**2. Present Subjunctive (Introducción):**
+
+The subjunctive mood is used to express uncertainty, subjectivity, emotion, desire, doubt, or unreality. It's often triggered by specific phrases or conjunctions.
+
+*   **Formation (Regular Verbs):**
+    *   Take the *yo* form of the present indicative.
+    *   Drop the 'o'.
+    *   Add the opposite vowel endings:
+        *   **-AR verbs:** -e, -es, -e, -emos, -éis, -en
+            *   Example: *Hablar* (yo hablo) -> *hable, hables, hable, hablemos, habléis, hablen*
+        *   **-ER/-IR verbs:** -a, -as, -a, -amos, -áis, -an
+            *   Example: *Comer* (yo como) -> *coma, comas, coma, comamos, comáis, coman*
+            *   Example: *Vivir* (yo vivo) -> *viva, vivas, viva, vivamos, viváis, vivan*
+
+*   **Common Irregularities:** Many verbs that are irregular in the *yo* form of the present indicative maintain that stem change in the subjunctive (e.g., *tener* -> *tenga*, *hacer* -> *haga*).
+
+*   **Key Uses (WEIRDO acronym helps):**
+    *   **W**ishes/Wants: *Quiero que **vengas**.* (I want you to come.)
+    *   **E**motions: *Me alegro de que **estés** aquí.* (I'm glad you're here.)
+    *   **I**mpersonal expressions: *Es importante que **estudies**.* (It's important that you study.)
+    *   **R**ecommendations/Requests: *Te recomiendo que **leas** este libro.* (I recommend that you read this book.)
+    *   **D**oubt/Denial: *Dudo que **sepa** la respuesta.* (I doubt he knows the answer.)
+    *   **O**jalá: *Ojalá que **llueva**.* (Hopefully it rains.)
+
+**Vocabulary:**
+*   *ayuda* (help)
+*   *teléfono* (telephone)
+*   *parque* (park)
+*   *hora* (hour)
+*   *dólar* (dollar)
+*   *semana* (week)
+*   *Cervantes* (Spanish writer)
+*   *aprender* (to learn)
+*   *Madrid* (city)
+*   *regalo* (gift)
+*   *informe* (report)
+*   *lunes* (Monday)
+*   *joven* (young)
+*   *saber* (to know)
+*   *venir* (to come)
+*   *alegrarse* (to be glad)
+*   *estar* (to be)
+*   *aquí* (here)
+*   *sentir* (to feel/be sorry)
+*   *poder* (to be able to)
+*   *dudar* (to doubt)
+*   *tener* (to have)
+*   *tiempo* (time)
+*   *creer* (to believe)
+*   *ser* (to be)
+*   *querer* (to want)
+*   *comer* (to eat)
+*   *aconsejar* (to advise)
+*   *dormir* (to sleep)
+*   *dinero* (money)
+*   *viajar* (to travel)
+*   *gustar* (to like)
+*   *llegar* (to arrive)
+*   *aprender* (to learn)
+*   *llover* (to rain)
+*   *salir* (to go out)
+
+---
+
+**Sentence Structure: Tenses, Pronouns, and Negations**
+
+Understanding how to structure sentences in Spanish is crucial. The basic word order is often Subject-Verb-Object (SVO), similar to English, but Spanish offers more flexibility, especially with pronouns and for emphasis.
+
+**1. Basic Sentence Structure (SVO)**
+
+*   **Subject + Verb + Object**
+    *   *Yo como una manzana.* (I eat an apple.)
+    *   *Ella lee un libro.* (She reads a book.)
+
+**2. Subject Pronouns**
+
+Subject pronouns (yo, tú, él, ella, usted, nosotros/as, vosotros/as, ellos, ellas, ustedes) are often omitted in Spanish because the verb conjugation already indicates the subject.
+
+*   *Como una manzana.* (I eat an apple. - 'Yo' is understood)
+*   *Leen un libro.* (They read a book. - 'Ellos/Ellas/Ustedes' is understood)
+
+**3. Negation**
+
+To make a sentence negative, simply place **no** directly before the conjugated verb.
+
+*   *Yo **no** como una manzana.* (I do not eat an apple.)
+*   *Ella **no** lee un libro.* (She does not read a book.)
+
+*   **Double Negatives:** Spanish often uses double negatives, which are grammatically correct and common.
+    *   *No veo **nada**.* (I don't see anything. / I see nothing.)
+    *   *No hay **nadie**.* (There isn't anyone. / There is no one.)
+    *   *Nunca **no** estudio.* (I never don't study - *This is incorrect. Only one negation word is needed if it precedes the verb. If it follows, 'no' is required before the verb.*)
+    *   *No estudio **nunca**.* (I never study.)
+    *   ***Nunca** estudio.* (I never study.)
+
+**4. Sentence Structure with Different Tenses**
+
+Here's how basic SVO structure applies across various tenses, with examples including pronouns and negation.
+
+*   **Present Tense (Presente)**
+    *   **Affirmative:** *Yo hablo español.* (I speak Spanish.)
+    *   **Negative:** *Ella no trabaja hoy.* (She doesn't work today.)
+    *   **With Object Pronoun:** *Lo compro.* (I buy it.) - *Object pronouns (lo, la, los, las, me, te, nos, os, le, les) typically precede the conjugated verb.*
+
+*   **Preterite Tense (Pretérito)**
+    *   **Affirmative:** *Nosotros comimos pizza ayer.* (We ate pizza yesterday.)
+    *   **Negative:** *Ellos no vieron la película.* (They didn't see the movie.)
+    *   **With Object Pronoun:** *La visité.* (I visited her.)
+
+*   **Imperfect Tense (Imperfecto)**
+    *   **Affirmative:** *Tú leías mucho de niño.* (You used to read a lot as a child.)
+    *   **Negative:** *Ustedes no vivían aquí.* (You all didn't live here.)
+    *   **With Object Pronoun:** *Me lo daban.* (They used to give it to me.) - *When both direct and indirect object pronouns are present, the indirect (me, te, le, nos, os, les) comes before the direct (lo, la, los, las). If 'le' or 'les' is followed by 'lo/la/los/las', 'le/les' changes to 'se'. Example: *Se lo daban.* (They used to give it to him/her/them.)*
+
+*   **Future Tense (Futuro Simple)**
+    *   **Affirmative:** *Él viajará mañana.* (He will travel tomorrow.)
+    *   **Negative:** *Ella no estudiará.* (She will not study.)
+    *   **With Object Pronoun:** *Te llamaré.* (I will call you.)
+
+*   **Conditional Tense (Condicional Simple)**
+    *   **Affirmative:** *Yo compraría un coche.* (I would buy a car.)
+    *   **Negative:** *Nosotros no iríamos.* (We would not go.)
+    *   **With Object Pronoun:** *Lo haría.* (I would do it.)
+
+*   **Present Perfect (Pretérito Perfecto Compuesto)**
+    *   **Affirmative:** *Ellos han comido.* (They have eaten.)
+    *   **Negative:** *Ella no ha visto la película.* (She has not seen the movie.)
+    *   **With Object Pronoun:** *Lo he hecho.* (I have done it.) - *Object pronouns always precede the auxiliary verb 'haber'.*
+
+*   **Present Progressive (Presente Progresivo)**
+    *   **Affirmative:** *Estoy hablando.* (I am speaking.)
+    *   **Negative:** *No estamos comiendo.* (We are not eating.)
+    *   **With Object Pronoun:** *Lo estoy haciendo.* OR *Estoy haciéndolo.* (I am doing it.) - *Object pronouns can either precede 'estar' or be attached to the end of the present participle.*
+
+**5. Interrogative Sentences (Questions)**
+
+*   **Yes/No Questions:** Often formed by simply changing intonation or inverting the subject and verb.
+    *   *¿Hablas español?* (Do you speak Spanish?)
+    *   *¿Trabaja ella hoy?* (Does she work today?)
+
+*   **Questions with Interrogative Words:** Place the interrogative word at the beginning, followed by the verb (often inverted with the subject).
+    *   *¿**Qué** comes?* (What are you eating?)
+    *   *¿**Dónde** vive él?* (Where does he live?)
+    *   *¿**Cuándo** viajarán ustedes?* (When will you all travel?)
+
+**6. Commands (Imperativo)**
+
+*   **Affirmative Commands:**
+    *   *¡Habla!* (Speak! - tú)
+    *   *¡Coma!* (Eat! - usted)
+    *   **With Object Pronouns:** Attach pronouns to the end of the affirmative command.
+        *   *¡Cómpralo!* (Buy it!)
+        *   *¡Dímelo!* (Tell it to me!)
+
+*   **Negative Commands:** Place **no** before the command form of the verb.
+    *   *¡No hables!* (Don't speak! - tú)
+    *   *¡No coma!* (Don't eat! - usted)
+    *   **With Object Pronouns:** Place pronouns before the negative command verb.
+        *   *¡No lo compres!* (Don't buy it!)
+        *   *¡No me lo digas!* (Don't tell it to me!)
+
+**Vocabulary:**
+*   *comer* (to eat)
+*   *manzana* (apple)
+*   *leer* (to read)
+*   *libro* (book)
+*   *español* (Spanish)
+*   *trabajar* (to work)
+*   *hoy* (today)
+*   *pizza* (pizza)
+*   *ayer* (yesterday)
+*   *ver* (to see)
+*   *película* (movie)
+*   *visitar* (to visit)
+*   *mucho* (a lot)
+*   *niño/a* (child)
+*   *vivir* (to live)
+*   *Madrid* (city)
+*   *viajar* (to travel)
+*   *mañana* (tomorrow)
+*   *estudiar* (to study)
+*   *llamar* (to call)
+*   *comprar* (to buy)
+*   *coche* (car)
+*   *ir* (to go)
+*   *hacer* (to do/make)
+*   *hablar* (to speak)
+*   *qué* (what)
+*   *dónde* (where)
+*   *cuándo* (when)
+*   *decir* (to say/tell)
+
+---
+
+**Q: Question Words (Interrogativos) & *Qué* vs. *Cuál***
+
+**1. Question Words (Interrogativos):** Used to ask for specific information. They always carry a written accent mark.
+
+*   *¿**Qué**?* (What?)
+    *   *¿Qué haces?* (What are you doing?)
+    *   *¿Qué es esto?* (What is this?)
+*   *¿**Quién**? / ¿**Quiénes**?* (Who? / Whom? - singular/plural)
+    *   *¿Quién es él?* (Who is he?)
+    *   *¿Con quién vas?* (With whom are you going?)
+*   *¿**Dónde**?* (Where?)
+    *   *¿Dónde vives?* (Where do you live?)
+*   *¿**Adónde**?* (To where? - implies movement)
+    *   *¿Adónde vas?* (Where are you going?)
+*   *¿**Cuándo**?* (When?)
+    *   *¿Cuándo llegas?* (When do you arrive?)
+*   *¿**Por qué**?* (Why?)
+    *   *¿Por qué estudias español?* (Why do you study Spanish?)
+*   *¿**Cómo**?* (How?)
+    *   *¿Cómo estás?* (How are you?)
+*   *¿**Cuánto**? / ¿**Cuánta**? / ¿**Cuántos**? / ¿**Cuántas**?* (How much? / How many? - agrees in gender/number)
+    *   *¿Cuánto dinero tienes?* (How much money do you have?)
+    *   *¿Cuántas personas hay?* (How many people are there?)
+
+**2. *Qué* vs. *Cuál*:** Both can mean "what" or "which," but their usage differs.
+
+*   ***Qué*** is used:
+    *   Before a noun when asking for a definition or general information (What kind of...?).
+        *   *¿Qué libro lees?* (What book are you reading? / Which book are you reading? - implies a general choice from many)
+    *   Before a verb when asking for a definition or explanation.
+        *   *¿Qué es la democracia?* (What is democracy?)
+    *   To ask for a definition or explanation.
+        *   *¿Qué quieres?* (What do you want?)
+
+*   ***Cuál*** (plural *cuáles*) is used:
+    *   When there is a choice among several options (Which one?).
+        *   *¿Cuál es tu color favorito?* (Which is your favorite color?)
+        *   *De estas camisas, ¿cuál prefieres?* (Of these shirts, which one do you prefer?)
+    *   Before the verb *ser* when asking for specific information or a selection.
+        *   *¿Cuáles son tus planes?* (What are your plans? / Which are your plans?)
+
+**Vocabulary:**
+*   *hacer* (to do/make)
+*   *esto* (this)
+*   *él* (he)
+*   *ir* (to go)
+*   *vivir* (to live)
+*   *llegar* (to arrive)
+*   *estudiar* (to study)
+*   *español* (Spanish)
+*   *estar* (to be)
+*   *dinero* (money)
+*   *persona* (person)
+*   *libro* (book)
+*   *leer* (to read)
+*   *democracia* (democracy)
+*   *querer* (to want)
+*   *color* (color)
+*   *favorito/a* (favorite)
+*   *camisa* (shirt)
+*   *preferir* (to prefer)
+*   *plan* (plan)
+
+---
+
+**R: Reflexive Verbs (Verbos Reflexivos) & Relative Pronouns (Pronombres Relativos)**
+
+**1. Reflexive Verbs:** Verbs where the subject performs the action *on itself*. They are always conjugated with a reflexive pronoun that matches the subject.
+
+*   **Reflexive Pronouns:**
+    *   *Me* (myself)
+    *   *Te* (yourself - informal singular)
+    *   *Se* (himself, herself, itself, yourself - formal singular)
+    *   *Nos* (ourselves)
+    *   *Os* (yourselves - informal plural, Spain)
+    *   *Se* (themselves, yourselves - formal plural)
+
+*   **Structure:** Reflexive Pronoun + Conjugated Verb
+    *   *Yo **me** lavo.* (I wash myself.)
+    *   *Ella **se** viste.* (She dresses herself.)
+    *   *Nosotros **nos** acostamos tarde.* (We go to bed late.)
+
+*   **Common Reflexive Verbs:**
+    *   *lavarse* (to wash oneself)
+    *   *vestirse* (to get dressed)
+    *   *acostarse* (to go to bed)
+    *   *levantarse* (to get up)
+    *   *ducharse* (to shower)
+    *   *afeitarse* (to shave)
+    *   *peinarse* (to comb one's hair)
+    *   *despertarse* (to wake up)
+    *   *sentarse* (to sit down)
+    *   *llamarse* (to be called / to call oneself)
+
+*   **Non-reflexive vs. Reflexive:** Many verbs can be used both ways, changing their meaning.
+    *   *Lavar el coche.* (To wash the car.) vs. *Lavarse las manos.* (To wash one's hands.)
+    *   *Dormir.* (To sleep.) vs. *Dormirse.* (To fall asleep.)
+
+**2. Relative Pronouns:** Connect a dependent clause to an independent clause, referring back to a noun or pronoun (the antecedent) in the main clause.
+
+*   ***Que*** (that, which, who, whom): The most common and versatile relative pronoun. Can refer to people or things.
+    *   *El libro **que** leí es interesante.* (The book that I read is interesting.)
+    *   *La chica **que** habla español es mi amiga.* (The girl who speaks Spanish is my amiga.)
+
+*   ***Quien** / **Quienes*** (who, whom): Refers only to people, often after prepositions or commas.
+    *   *Mi amigo, **quien** vive en Madrid, viene mañana.* (My friend, who lives in Madrid, is coming tomorrow.)
+    *   *La persona a **quien** di el regalo.* (The person to whom I gave the gift.)
+
+*   ***El cual** / **La cual** / **Los cuales** / **Las cuales*** (which, who): More formal, agrees in gender/number, often used after prepositions or for clarity.
+    *   *La casa en **la cual** vivimos.* (The house in which we live.)
+
+*   ***Cuyo** / **Cuya** / **Cuyos** / **Cuyas*** (whose): A possessive relative pronoun, agrees in gender/number with the *noun it precedes* (the possessed item), not the possessor.
+    *   *El hombre **cuyo** coche es rojo.* (The man whose car is red.)
+    *   *La mujer **cuyos** hijos estudian.* (The woman whose children study.)
+
+**Vocabulary:**
+*   *lavar* (to wash)
+*   *vestir* (to dress)
+*   *acostar* (to put to bed)
+*   *levantar* (to lift)
+*   *duchar* (to shower someone)
+*   *afeitar* (to shave someone)
+*   *peinar* (to comb one's hair)
+*   *despertar* (to wake up)
+*   *sentar* (to sit down)
+*   *llamar* (to call)
+*   *mano* (hand)
+*   *dormir* (to sleep)
+*   *coche* (car)
+*   *libro* (book)
+*   *interesante* (interesting)
+*   *chica* (girl)
+*   *hablar* (to speak)
+*   *amigo/a* (friend)
+*   *vivir* (to live)
+*   *Madrid* (city)
+*   *venir* (to come)
+*   *mañana* (tomorrow)
+*   *dar* (to give)
+*   *regalo* (gift)
+*   *casa* (house)
+*   *hombre* (man)
+*   *rojo/a* (red)
+*   *mujer* (woman)
+*   *hijo/a* (child)
+*   *estudiar* (to study)
+
+---
+
+**S: Subjunctive Mood (Advanced Uses) & Specific Conjunctions**
+
+**1. Subjunctive Mood (Advanced Uses):** Building on the introduction in 'P', the subjunctive is used in various complex sentence structures.
+
+*   **Uses with Impersonal Expressions:** When expressing opinions, judgments, or necessity without a specific subject.
+    *   *Es importante que **sepas** la verdad.* (It's important that you know the truth.)
+    *   *Es necesario que **vengan** temprano.* (It's necessary that they come early.)
+
+*   **Uses with Verbs of Emotion:** When the main clause expresses emotion (joy, sadness, fear, anger, surprise) about the action in the subordinate clause.
+    *   *Me alegro de que **estés** aquí.* (I'm glad you are here.)
+    *   *Siento que no **puedas** venir.* (I'm sorry that you can't come.)
+
+*   **Uses with Verbs of Doubt/Denial:** When the main clause expresses doubt, denial, or uncertainty.
+    *   *Dudo que **tenga** tiempo.* (I doubt that he has time.)
+    *   *No creo que **sea** verdad.* (I don't believe it's true.)
+
+*   **Uses with Verbs of Influence/Will:** When the main clause expresses a command, request, recommendation, or desire for someone else to do something.
+    *   *Quiero que **comas**.* (I want you to eat.)
+    *   *Te aconsejo que **duermas** más.* (I advise you to sleep more.)
+
+*   **Past Subjunctive (Imperfect Subjunctive):** Used for past actions, or present/future actions in hypothetical or contrary-to-fact situations.
+    *   **Formation:** Take the *ellos/ellas/ustedes* form of the preterite, drop the '-ron', and add the following endings:
+        *   -ra, -ras, -ra, -ramos, -rais, -ran (most common)
+        *   -se, -ses, -se, -semos, -seis, -sen (also correct, less common)
+    *   Example: *Hablar* (hablaron) -> *hablara, hablaras, hablara, habláramos, hablarais, hablaran*
+    *   *Si **tuviera** dinero, viajaría.* (If I had money, I would travel.)
+    *   *Me gustaría que **vinieras**.* (I would like you to come.)
+
+**2. Specific Conjunctions that Trigger Subjunctive:**
+
+*   **Time Conjunctions (when future/uncertain):** *cuando* (when), *después de que* (after), *en cuanto* (as soon as), *hasta que* (until), *mientras* (while).
+    *   *Te llamaré cuando **llegue**.* (I will call you when I arrive.)
+*   **Purpose/Condition Conjunctions:** *para que* (in order that), *a fin de que* (so that), *a menos que* (unless), *con tal de que* (provided that), *sin que* (without).
+    *   *Estudio para que **aprenda**.* (I study so that I learn.)
+*   **Concessive Conjunctions:** *aunque* (although, even if - if uncertainty is implied).
+    *   *Aunque **llueva**, saldremos.* (Even if it rains, we will go out.)
+
+**Vocabulary:**
+*   *saber* (to know)
+*   *verdad* (truth)
+*   *venir* (to come)
+*   *temprano* (early)
+*   *alegrarse* (to be glad)
+*   *estar* (to be)
+*   *aquí* (here)
+*   *sentir* (to feel/be sorry)
+*   *poder* (to be able to)
+*   *dudar* (to doubt)
+*   *tener* (to have)
+*   *tiempo* (time)
+*   *creer* (to believe)
+*   *ser* (to be)
+*   *querer* (to want)
+*   *comer* (to eat)
+*   *aconsejar* (to advise)
+*   *dormir* (to sleep)
+*   *dinero* (money)
+*   *viajar* (to travel)
+*   *gustar* (to like)
+*   *llegar* (to arrive)
+*   *aprender* (to learn)
+*   *llover* (to rain)
+*   *salir* (to go out)
+
+---
+
+**T: Time Expressions (*Desde*, *Hace*, *Durante*) & Travel Vocabulary**
+
+**1. Time Expressions:**
+
+*   ***Desde*** (since, from): Indicates a starting point in time.
+    *   *Estudio español **desde** 2020.* (I have been studying Spanish since 2020.)
+    *   *Trabajo **desde** las ocho.* (I work from eight o'clock.)
+
+*   ***Hace*** (ago, for - with duration): Used to express how long something has been happening or how long ago something happened.
+    *   **Duration:** *Estudio español **hace** cinco años.* (I have been studying Spanish for five years.) - *Note: Present tense verb is used for ongoing actions.*
+    *   **Ago:** *Llegué **hace** dos horas.* (I arrived two hours ago.) - *Note: Preterite tense verb is used for completed actions.*
+
+*   ***Durante*** (during, for): Indicates an action that occurred within a period of time.
+    *   *Leí un libro **durante** las vacaciones.* (I read a book during the holidays.)
+    *   *Estudiamos **durante** la noche.* (We studied during the night.)
+
+*   **Other Common Time Expressions:**
+    *   *siempre* (always)
+    *   *nunca* (never)
+    *   *a menudo* (often)
+    *   *a veces* (sometimes)
+    *   *todos los días* (every day)
+    *   *cada semana* (each week)
+    *   *por la mañana/tarde/noche* (in the morning/afternoon/night)
+
+**2. Travel Vocabulary (Viajes):**
+*   *el aeropuerto* (airport)
+*   *el avión* (airplane)
+*   *el billete/boleto* (ticket)
+*   *el pasaporte* (passport)
+*   *la maleta* (suitcase)
+*   *el hotel* (hotel)
+*   *la habitación* (room)
+*   *la reserva* (reservation)
+*   *el mapa* (map)
+*   *la guía turística* (tourist guide)
+*   *la playa* (beach)
+*   *la montaña* (mountain)
+*   *la ciudad* (city)
+*   *el campo* (countryside)
+*   *viajar* (to travel)
+*   *visitar* (to visit)
+*   *explorar* (to explore)
+*   *hacer la maleta* (to pack a suitcase)
+
+**Vocabulary:**
+*   *estudiar* (to study)
+*   *español* (Spanish)
+*   *año* (year)
+*   *trabajar* (to work)
+*   *hora* (hour)
+*   *llegar* (to arrive)
+*   *leer* (to read)
+*   *libro* (book)
+*   *vacaciones* (holidays)
+*   *noche* (night)
+*   (See travel vocabulary above)
+
+---
+
+**U: *Usted/Ustedes* Forms (Formal Address) & Useful Idiomatic Expressions**
+
+**1. *Usted/Ustedes* Forms (Formal Address):** Used to show respect or formality, typically with strangers, elders, or in professional settings. The verb conjugations for *usted* (singular) and *ustedes* (plural) are the same as *él/ella* and *ellos/ellas* respectively.
+
+*   **Formal Commands:**
+    *   **Affirmative:** Use the present subjunctive form.
+        *   *¡Hable!* (Speak! - usted)
+        *   *¡Coman!* (Eat! - ustedes)
+    *   **Negative:** Place *no* before the affirmative command form.
+        *   *¡No hable!* (Don't speak! - usted)
+        *   *¡No coman!* (Don't eat! - ustedes)
+
+*   **Pronoun Placement with Formal Commands:**
+    *   **Affirmative:** Attach object pronouns to the end of the command.
+        *   *¡Dígame!* (Tell me! - usted)
+        *   *¡Siéntense!* (Sit down! - ustedes)
+    *   **Negative:** Place object pronouns before the command.
+        *   *¡No me diga!* (Don't tell me! - usted)
+        *   *¡No se sienten!* (Don't sit down! - ustedes)
+
+**2. Useful Idiomatic Expressions:** Phrases whose meaning cannot be understood from the individual words.
+
+*   *Tener hambre/sed/frío/calor/sueño/miedo/razón/prisa.* (To be hungry/thirsty/cold/hot/sleepy/scared/right/in a hurry.) - *Note: Use 'tener' (to have) instead of 'ser' or 'estar' for these states.*
+    *   *Tengo hambre.* (I am hungry.)
+*   *Echar de menos a alguien.* (To miss someone.)
+    *   *Te echo de menos.* (I miss you.)
+*   *Estar de acuerdo.* (To agree.)
+    *   *Estoy de acuerdo contigo.* (I agree with you.)
+*   *De nada.* (You're welcome / It's nothing.)
+*   *Por favor.* (Please.)
+*   *Con permiso.* (Excuse me - to pass by someone.)
+*   *Lo siento.* (I'm sorry.)
+*   *No importa.* (It doesn't matter.)
+*   *¡Qué lástima!* (What a shame!)
+*   *¡Buen provecho!* (Enjoy your meal!)
+
+**Vocabulary:**
+*   *hablar* (to speak)
+*   *comer* (to eat)
+*   *decir* (to say/tell)
+*   *sentar* (to sit)
+*   *hambre* (hunger)
+*   *sed* (thirst)
+*   *frío* (cold)
+*   *calor* (heat)
+*   *sueño* (sleep/dream)
+*   *miedo* (fear)
+*   *razón* (reason/right)
+*   *prisa* (haste)
+*   *echar* (to throw/cast)
+*   *menos* (less)
+*   *acuerdo* (agreement)
+*   *contigo* (with you)
+*   *nada* (nothing)
+*   *importar* (to matter)
+*   *lástima* (pity/shame)
+*   *provecho* (benefit)
+
+---
+
+**V: Verb Tenses Overview & Vacation Vocabulary**
+
+**1. Verb Tenses Overview:** A summary of the most common and essential verb tenses in Spanish.
+
+*   **Indicative Mood (Facts, Certainty):**
+    *   **Presente (Present):** Actions happening now, habitual actions, general truths.
+        *   *Hablo, como, vivo.* (I speak, eat, live.)
+    *   **Pretérito (Preterite):** Completed actions in the past, specific point in time.
+        *   *Hablé, comí, viví.* (I spoke, ate, lived.)
+    *   **Imperfecto (Imperfect):** Ongoing, habitual, or descriptive actions in the past; setting the scene.
+        *   *Hablaba, comía, vivía.* (I used to speak/was speaking, used to eat/was eating, used to live/was living.)
+    *   **Futuro Simple (Simple Future):** Actions that will happen.
+        *   *Hablaré, comeré, viviré.* (I will speak, eat, live.)
+    *   **Condicional Simple (Simple Conditional):** Actions that would happen.
+        *   *Hablaría, comería, viviría.* (I would speak, eat, live.)
+    *   **Presente Perfecto (Present Perfect):** Actions that have happened (past action with present relevance).
+        *   *He hablado, he comido, he vivido.* (I have spoken, eaten, lived.)
+    *   **Pluscuamperfecto (Past Perfect):** Actions that had happened before another past action.
+        *   *Había hablado, había comido, había vivido.* (I had spoken, eaten, lived.)
+
+*   **Subjunctive Mood (Uncertainty, Emotion, Desire, Doubt):**
+    *   **Presente de Subjuntivo (Present Subjunctive):** Expresses wishes, emotions, doubts, recommendations in the present/future.
+        *   *Hable, coma, viva.* (That I speak, eat, live.)
+    *   **Imperfecto de Subjuntivo (Imperfect Subjunctive):** Expresses wishes, emotions, doubts, recommendations in the past, or hypothetical situations.
+        *   *Hablara/hablase, comiera/comiese, viviera/viviese.* (That I spoke/would speak, ate/would eat, lived/would live.)
+
+*   **Imperativo (Commands):** Direct orders or requests.
+    *   *¡Habla! ¡Come! ¡Vive!* (Speak! Eat! Live! - informal singular)
+    *   *¡Hable! ¡Coma! ¡Viva!* (Speak! Eat! Live! - formal singular)
+
+**2. Vacation Vocabulary (Vacaciones):**
+*   *la playa* (beach)
+*   *el mar* (sea)
+*   *la arena* (sand)
+*   *el sol* (sun)
+*   *nadar* (to swim)
+*   *tomar el sol* (to sunbathe)
+*   *relajarse* (to relax)
+*   *el viaje* (trip/journey)
+*   *el destino* (destination)
+*   *el turista* (tourist)
+*   *la aventura* (adventure)
+*   *explorar* (to explore)
+*   *descansar* (to rest)
+*   *disfrutar* (to enjoy)
+
+**Vocabulary:**
+*   *hablar* (to speak)
+*   *comer* (to eat)
+*   *vivir* (to live)
+*   *llegar* (to arrive)
+*   *ver* (to see)
+*   *hacer* (to do/make)
+*   *ir* (to go)
+*   *ser* (to be)
+*   *estar* (to be)
+*   *tener* (to have)
+*   (See vacation vocabulary above)
+
+---
+
+**W: Loanwords (Palabras Extranjeras)**
+
+Similar to 'K', 'W' is not a common letter in native Spanish words. Words beginning with 'W' are almost exclusively loanwords, primarily from English or German, and are often adapted into Spanish pronunciation.
+
+*   **Examples:**
+    *   *El whisky* (whiskey)
+    *   *El wáter* (toilet - common in Spain)
+    *   *El web* (web - often used as *la web* or *la página web*)
+    *   *El windsurf* (windsurfing)
+    *   *El walkie-talkie* (walkie-talkie)
+
+*   **Usage Note:** These words are generally used as they are, sometimes with slight phonetic adaptations. It's good to be aware that they exist and are integrated into the language.
+
+**Vocabulary:**
+*   *whisky* (whiskey)
+*   *wáter* (toilet)
+*   *web* (web)
+*   *windsurf* (windsurfing)
+*   *walkie-talkie* (walkie-talkie)
+
+---
+
+**X: Pronunciation of 'X' & Related Vocabulary**
+
+The letter 'X' in Spanish can have different pronunciations depending on the word and region.
+
+*   **Common Pronunciations:**
+    *   **/ks/ sound:** Most common, especially in words of Greek or Latin origin.
+        *   *Examen* (exam)
+        *   *Texto* (text)
+        *   *Éxito* (success)
+    *   **/s/ sound:** Less common, often at the beginning of words.
+        *   *Xilófono* (xylophone)
+    *   **/h/ sound (like English 'h'):** Historically, 'x' used to represent the /sh/ sound, which evolved into the /h/ sound in some words, notably place names.
+        *   *México* (Mexico - pronounced 'Méjico')
+        *   *Oaxaca* (Oaxaca - pronounced 'Oajaca')
+    *   **/ch/ sound:** In some indigenous words, particularly from Mayan languages.
+        *   *Xochimilco* (pronounced 'Sochimilco')
+
+**Related Vocabulary:**
+*   *examen* (exam)
+*   *texto* (text)
+*   *éxito* (success)
+*   *xilófono* (xylophone)
+*   *México* (Mexico)
+*   *Oaxaca* (Oaxaca - a state in Mexico)
+*   *xenofobia* (xenophobia)
+*   *xenofilia* (xenophilia)
+
+**Vocabulary:**
+*   (See related vocabulary above)
+
+---
+
+**Y: *Y* (and) vs. *E* (and) & *Ya* (already/now) & Y-related Vocabulary**
+
+**1. *Y* (and) vs. *E* (and):** Both mean "and," but their usage depends on the following word.
+
+*   ***Y***: Used before most words.
+    *   *Juan **y** María.* (Juan and María.)
+    *   *Rojo **y** azul.* (Red and blue.)
+*   ***E***: Used instead of *y* when the following word starts with the sound /i/ (i or hi-).
+    *   *Padre **e** hijo.* (Father and son.)
+    *   *Agua **e** hielo.* (Water and ice.)
+    *   *Inteligente **e** interesante.* (Intelligent and interesting.)
+
+**2. *Ya* (already / now / yet):** A versatile adverb with several meanings depending on context.
+
+*   **Already:**
+    *   *¿**Ya** terminaste?* (Did you finish already?)
+    *   *Sí, **ya** lo hice.* (Yes, I already did it.)
+*   **Now / At this point:**
+    *   *¡**Ya** voy!* (I'm coming now! / I'm on my way!)
+    *   ***Ya** es tarde.* (It's late now.)
+*   **Yet (in negative sentences):**
+    *   *Todavía no lo he hecho **ya**.* (I haven't done it yet.) - *More commonly: Todavía no lo he hecho.*
+*   **Finally / At last:**
+    *   *¡**Ya** llegó el tren!* (The train finally arrived!)
+
+**3. Y-related Vocabulary:**
+*   *yogur* (yogurt)
+*   *yate* (yacht)
+*   *yema* (egg yolk)
+*   *yegua* (mare)
+
+**Vocabulary:**
+*   *Juan* (John)
+*   *María* (Mary)
+*   *rojo* (red)
+*   *azul* (blue)
+*   *padre* (father)
+*   *hijo* (son)
+*   *agua* (water)
+*   *hielo* (ice)
+*   *inteligente* (intelligent)
+*   *interesante* (interesting)
+*   *terminar* (to finish)
+*   *hacer* (to do/make)
+*   *ir* (to go)
+*   *tarde* (late)
+*   *llegar* (to arrive)
+*   *tren* (train)
+*   (See Y-related vocabulary above)
+
+---
+
+**Z: Pronunciation of 'Z' & Zoo/Animal Vocabulary**
+
+**1. Pronunciation of 'Z':** The pronunciation of 'Z' (and 'C' before 'e' or 'i') is one of the most notable phonetic differences between Castilian Spanish (Spain) and Latin American Spanish.
+
+*   **Castilian Spanish (Spain):** 'Z' is pronounced like the 'th' in English "thin" (a voiceless dental fricative, /θ/).
+    *   *Zapato* (shoe) -> /θaˈpato/
+    *   *Cena* (dinner) -> /ˈθena/
+*   **Latin American Spanish (Seseo):** 'Z' is pronounced like the 's' in English "sit" (a voiceless alveolar fricative, /s/). This is called *seseo*.
+    *   *Zapato* (shoe) -> /saˈpato/
+    *   *Cena* (dinner) -> /ˈsena/
+
+**2. Zoo/Animal Vocabulary (Animales del Zoológico):**
+*   *el zoológico* (zoo)
+*   *la cebra* (zebra)
+*   *el zorro* (fox)
+*   *el león* (lion)
+*   *el tigre* (tiger)
+*   *el elefante* (elephant)
+*   *la jirafa* (giraffe)
+*   *el mono* (monkey)
+*   *el oso* (bear)
+*   *la serpiente* (snake)
+*   *el cocodrilo* (crocodile)
+*   *el pájaro* (bird)
+
+**Vocabulary:**
+*   *zapato* (shoe)
+*   *cena* (dinner)
+*   (See zoo/animal vocabulary above)

@@ -1,0 +1,11 @@
+ExerciseID,ExerciseName,Description,Category
+1,Running,Continuous running at a steady pace.,Cardio
+2,Cycling,"Riding a bicycle, indoor or outdoor.",Cardio
+3,Swimming,Full body workout in water.,Cardio
+4,Push-ups,Bodyweight exercise for chest and triceps.,Strength
+5,Squats,Bodyweight exercise for legs and glutes.,Strength
+6,Deadlifts,"Compound exercise for back, legs, and core.",Strength
+7,Plank,Core strengthening exercise.,Core
+8,Yoga,Series of postures and breathing exercises.,Flexibility
+9,Pilates,"Focuses on core strength, flexibility, and posture.",Flexibility
+10,Burpees,Full body explosive exercise.,HIIT

@@ -1,0 +1,59 @@
+### 1. School Database
+
+**Main Forms:**
+
+*   **Students Form:**
+    *   **Purpose:** Primary interface for adding, editing, and viewing student details.
+    *   **Fields:** `StudentID`, `FirstName`, `LastName`, `Email`, `PhoneNumber`, `DateOfBirth`, `Address`, `Gender`, `Pronouns`.
+    *   **Controls:** Text boxes for data, date picker for `DateOfBirth`, combo boxes for `Gender` and `Pronouns` (if using lookup tables).
+*   **Teachers Form:**
+    *   **Purpose:** Manage teacher information.
+    *   **Fields:** `TeacherID`, `FirstName`, `LastName`, `Email`, `PhoneNumber`, `DepartmentID`.
+    *   **Controls:** Text boxes, combo box for `DepartmentID` (linked to Departments table).
+*   **Courses Form:**
+    *   **Purpose:** Manage course details.
+    *   **Fields:** `CourseID`, `CourseName`, `CourseDescription`, `Credits`, `DepartmentID`.
+    *   **Controls:** Text boxes, combo box for `DepartmentID`.
+*   **Departments Form:**
+    *   **Purpose:** Manage academic departments.
+    *   **Fields:** `DepartmentID`, `DepartmentName`.
+    *   **Controls:** Text boxes.
+
+**Nested Forms (Subforms):**
+
+*   **Student Details Form (Main Form: Students):**
+    *   **Subform 1: Enrollments Subform:**
+        *   **Purpose:** Display all courses a student is enrolled in.
+        *   **Fields:** `EnrollmentID`, `CourseName` (from Courses table), `EnrollmentDate`, `Grade` (from Grades table).
+        *   **Link:** `StudentID` (Main) to `StudentID` (Subform).
+    *   **Subform 2: Grades Subform:**
+        *   **Purpose:** Show grades for the student's enrollments.
+        *   **Fields:** `CourseName`, `Grade`, `DateOfGrade`.
+        *   **Link:** `StudentID` (Main) to `StudentID` (Subform, via Enrollments).
+*   **Teacher Details Form (Main Form: Teachers):**
+    *   **Subform: Courses Taught Subform:**
+        *   **Purpose:** Display courses taught by the teacher (if `TeacherID` was added to `Courses` table, which is a good enhancement).
+        *   **Fields:** `CourseName`, `CourseDescription`, `Credits`.
+        *   **Link:** `TeacherID` (Main) to `TeacherID` (Subform).
+*   **Course Details Form (Main Form: Courses):**
+    *   **Subform: Enrolled Students Subform:**
+        *   **Purpose:** List all students enrolled in the selected course.
+        *   **Fields:** `FirstName`, `LastName` (from Students table), `EnrollmentDate`.
+        *   **Link:** `CourseID` (Main) to `CourseID` (Subform).
+
+**Other Access Features:**
+
+*   **Navigation Form:**
+    *   Create a central "Dashboard" form with buttons to open main forms (Students, Teachers, Courses, Departments) and key reports.
+*   **Reports:**
+    *   **Student Report Card:** A report based on a query joining Students, Enrollments, and Grades, showing a student's academic performance.
+    *   **Course Roster:** A report listing all students for a selected course.
+    *   **Department Overview:** A report showing teachers and courses for each department.
+*   **Queries:**
+    *   **Students_EnrolledInCourse:** A query to find all students in a specific course.
+    *   **Teachers_CoursesTaught:** A query to list courses taught by a teacher.
+    *   **AverageGrade_byCourse:** A query to calculate the average grade for each course.
+*   **Macros/VBA:**
+    *   **Data Validation:** Use form-level validation rules or VBA to ensure data integrity (e.g., `Credits` must be between 1 and 4).
+    *   **Button to Open Related Forms:** Add buttons to forms (e.g., on the `Students` form, a button to open a `Student Report Card` report for the current student).
+    *   **Search Functionality:** Implement search boxes on main forms to quickly find records.

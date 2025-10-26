@@ -1,0 +1,101 @@
+BenefitID,EmployeeID,BenefitType,EnrollmentDate,Status
+1,1,Vision Insurance,2025-05-13,Waived
+2,2,Life Insurance,2025-01-31,Waived
+3,3,Vision Insurance,2025-05-23,Enrolled
+4,4,Health Insurance,2025-06-13,Waived
+5,5,Life Insurance,2025-02-14,Enrolled
+6,6,Vision Insurance,2025-07-01,Enrolled
+7,7,Life Insurance,2025-06-13,Waived
+8,8,Life Insurance,2025-02-05,Waived
+9,9,Dental Insurance,2025-01-16,Waived
+10,10,Dental Insurance,2025-08-03,Enrolled
+11,11,Dental Insurance,2025-07-19,Waived
+12,12,Life Insurance,2025-06-10,Enrolled
+13,13,Vision Insurance,2025-04-12,Waived
+14,14,401K,2025-06-20,Enrolled
+15,15,Health Insurance,2025-08-28,Enrolled
+16,16,Dental Insurance,2025-05-10,Enrolled
+17,17,Vision Insurance,2025-05-20,Waived
+18,18,401K,2025-05-17,Waived
+19,19,Health Insurance,2025-10-17,Enrolled
+20,20,Health Insurance,2025-01-20,Waived
+21,21,Dental Insurance,2025-02-15,Enrolled
+22,22,Dental Insurance,2025-08-08,Enrolled
+23,23,401K,2025-03-28,Waived
+24,24,Vision Insurance,2025-02-20,Enrolled
+25,25,Vision Insurance,2025-02-08,Enrolled
+26,26,Life Insurance,2025-01-20,Enrolled
+27,27,401K,2025-04-08,Enrolled
+28,28,Dental Insurance,2025-05-18,Waived
+29,29,401K,2025-07-23,Enrolled
+30,30,Dental Insurance,2025-03-16,Waived
+31,31,401K,2025-09-11,Waived
+32,32,Dental Insurance,2025-03-31,Enrolled
+33,33,Health Insurance,2025-07-01,Waived
+34,34,401K,2025-07-18,Waived
+35,35,Vision Insurance,2025-02-25,Waived
+36,36,Vision Insurance,2025-02-23,Waived
+37,37,Vision Insurance,2025-06-24,Waived
+38,38,Life Insurance,2025-01-07,Enrolled
+39,39,Vision Insurance,2025-01-28,Waived
+40,40,Life Insurance,2025-06-17,Waived
+41,41,Dental Insurance,2025-08-10,Waived
+42,42,401K,2025-04-11,Waived
+43,43,Health Insurance,2025-01-16,Waived
+44,44,Health Insurance,2025-02-07,Enrolled
+45,45,Health Insurance,2025-04-20,Waived
+46,46,Vision Insurance,2025-05-21,Enrolled
+47,47,401K,2025-01-17,Enrolled
+48,48,401K,2025-09-25,Enrolled
+49,49,Life Insurance,2025-06-21,Enrolled
+50,50,Life Insurance,2025-06-19,Enrolled
+51,51,Vision Insurance,2025-10-22,Enrolled
+52,52,Life Insurance,2025-02-22,Enrolled
+53,53,Vision Insurance,2025-09-30,Enrolled
+54,54,Vision Insurance,2025-10-22,Enrolled
+55,55,Vision Insurance,2025-09-11,Enrolled
+56,56,Health Insurance,2025-04-21,Waived
+57,57,Dental Insurance,2025-06-19,Enrolled
+58,58,Dental Insurance,2025-07-03,Waived
+59,59,Dental Insurance,2025-08-12,Waived
+60,60,Dental Insurance,2025-07-10,Waived
+61,61,Life Insurance,2025-08-20,Waived
+62,62,Health Insurance,2025-06-20,Waived
+63,63,Dental Insurance,2025-04-20,Waived
+64,64,Life Insurance,2025-09-14,Waived
+65,65,Dental Insurance,2025-06-06,Enrolled
+66,66,Dental Insurance,2025-08-04,Enrolled
+67,67,Dental Insurance,2025-09-28,Waived
+68,68,Life Insurance,2025-02-28,Enrolled
+69,69,Health Insurance,2025-07-19,Waived
+70,70,Life Insurance,2025-07-08,Waived
+71,71,Vision Insurance,2025-10-16,Enrolled
+72,72,Life Insurance,2025-09-18,Enrolled
+73,73,401K,2025-02-11,Waived
+74,74,Health Insurance,2025-10-03,Enrolled
+75,75,Dental Insurance,2025-06-26,Waived
+76,76,Health Insurance,2025-02-10,Enrolled
+77,77,Vision Insurance,2025-06-29,Enrolled
+78,78,Vision Insurance,2025-07-28,Waived
+79,79,Life Insurance,2025-09-20,Enrolled
+80,80,Life Insurance,2025-07-04,Waived
+81,81,Dental Insurance,2025-07-01,Waived
+82,82,Health Insurance,2025-04-14,Waived
+83,83,Dental Insurance,2025-02-20,Waived
+84,84,Dental Insurance,2025-01-14,Waived
+85,85,Life Insurance,2025-06-03,Enrolled
+86,86,Dental Insurance,2025-01-23,Waived
+87,87,Vision Insurance,2025-01-11,Enrolled
+88,88,Dental Insurance,2025-10-15,Waived
+89,89,Dental Insurance,2025-08-22,Waived
+90,90,Vision Insurance,2025-09-18,Waived
+91,91,Life Insurance,2025-05-17,Enrolled
+92,92,401K,2025-05-26,Waived
+93,93,Health Insurance,2025-07-11,Waived
+94,94,Life Insurance,2025-09-30,Waived
+95,95,Life Insurance,2025-08-11,Waived
+96,96,Vision Insurance,2025-08-01,Waived
+97,97,Dental Insurance,2025-03-05,Waived
+98,98,Health Insurance,2025-05-28,Waived
+99,99,401K,2025-02-19,Enrolled
+100,100,Vision Insurance,2025-04-03,Waived

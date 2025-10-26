@@ -1,0 +1,501 @@
+DoctorID,DoctorName,Specialty,HospitalID
+1,Andrea Jones,Radiology,81
+2,Leon Hughes,Cardiology,30
+3,Robin Bryant,Psychiatry,82
+4,Sarah Larson,Emergency Medicine,36
+5,Jason Diaz,Pediatrics,21
+6,Kelly Santiago,Radiology,92
+7,Mandy Shepard,Surgery,6
+8,Karla Douglas,General Practice,65
+9,Jerry Cole,Oncology,6
+10,Kevin Wu,General Practice,23
+11,Joel Harrison,Cardiology,18
+12,Denise Kennedy,Surgery,11
+13,Joshua Henderson,Pediatrics,49
+14,Stephanie Camacho,Dermatology,69
+15,Melissa Strickland,Emergency Medicine,40
+16,Marissa Lewis,Anesthesiology,68
+17,Timothy Hansen,Psychiatry,92
+18,Dr. Nicole Klein,Radiology,57
+19,Clayton Harvey,Cardiology,68
+20,Aaron Taylor,Dermatology,32
+21,Jennifer Ramos,General Practice,32
+22,Shannon Davis,Radiology,22
+23,Steven Edwards,Emergency Medicine,18
+24,Brandon Tucker,Emergency Medicine,79
+25,Jim Lowery,Psychiatry,11
+26,Robert Leonard,Anesthesiology,76
+27,Tami Hunt,Anesthesiology,67
+28,Sandra Schmidt,Psychiatry,94
+29,Anthony Warren,Psychiatry,80
+30,Amber Mason,Orthopedics,37
+31,Christopher Holmes,Cardiology,54
+32,Sandra Carter,Pediatrics,67
+33,William Calhoun,Oncology,53
+34,Elizabeth Kim,Psychiatry,9
+35,Diana Barry,Dermatology,87
+36,Lisa Ramos,General Practice,73
+37,Samantha Gray,Orthopedics,19
+38,Mary Sullivan,Pediatrics,4
+39,Robert Dorsey Jr.,Neurology,80
+40,Jennifer Garcia,Cardiology,14
+41,Angela Rivera,Orthopedics,51
+42,Katrina Wilson,Psychiatry,37
+43,Kathleen Smith,Radiology,89
+44,Nicole Benton,Pediatrics,22
+45,Charles Castillo,Cardiology,44
+46,Micheal Garcia,Pediatrics,61
+47,Pamela Todd,Neurology,82
+48,Jesus Reyes,General Practice,59
+49,Judith Armstrong,Pediatrics,73
+50,Emily Smith,Pediatrics,67
+51,Emily Boyer,Dermatology,82
+52,Jacob Villegas,Cardiology,1
+53,Victor Jackson,Surgery,71
+54,Tamara Lewis,Neurology,98
+55,Jessica Holmes,Pediatrics,16
+56,Dale Oconnor Jr.,Orthopedics,37
+57,Morgan Rodriguez MD,Dermatology,16
+58,Madison Barry,Oncology,41
+59,Alexander Monroe,Dermatology,8
+60,Shawn Tucker,Orthopedics,28
+61,Anthony Smith,Pediatrics,12
+62,Ashley Mccormick,Orthopedics,96
+63,Raymond Torres,General Practice,53
+64,Aaron Williams,Radiology,21
+65,Gina Kidd,General Practice,81
+66,April Castillo,General Practice,71
+67,Angel Mays,Surgery,90
+68,Adam Butler,Radiology,28
+69,Robin Gonzalez,General Practice,57
+70,Kellie Cervantes,Neurology,38
+71,John Contreras Jr.,Cardiology,58
+72,Karen Barnes,Anesthesiology,25
+73,Kimberly Townsend,Anesthesiology,76
+74,Kyle Garcia,Dermatology,11
+75,Margaret Bell,General Practice,46
+76,Tyler Combs,Surgery,3
+77,Christine Kennedy,Pediatrics,64
+78,Ashley Harris,Neurology,77
+79,Steven Roberts,Pediatrics,75
+80,Richard Massey,Neurology,7
+81,Thomas Castro,Pediatrics,87
+82,Jason Velez,Radiology,100
+83,Stephanie Franco,Surgery,15
+84,Anthony Castillo,Dermatology,51
+85,Jessica Nunez,Surgery,85
+86,Devin Graham,Orthopedics,67
+87,Catherine Kramer,Emergency Medicine,36
+88,Sara Stewart,Radiology,37
+89,Kyle Le,Dermatology,36
+90,Amy Thomas,Oncology,39
+91,Latasha Reynolds,Anesthesiology,54
+92,Paula Morris,Dermatology,40
+93,Alison Peters,Emergency Medicine,25
+94,Tammy Jackson,Pediatrics,20
+95,Donna Dougherty,Neurology,16
+96,Joseph Martinez,Emergency Medicine,19
+97,Tammy Simpson,Surgery,80
+98,Michael Hunt,Dermatology,4
+99,Mr. Michael Norton,Anesthesiology,68
+100,Monica Dillon,Oncology,12
+101,Gina Wilkinson,Emergency Medicine,47
+102,Mr. Billy Santos,Pediatrics,65
+103,Miss Crystal Huber MD,Neurology,1
+104,Donald Brown,Cardiology,20
+105,Sean Fernandez,Psychiatry,19
+106,David Gray,Oncology,89
+107,Anthony Thomas,Emergency Medicine,11
+108,Tiffany Moreno,Orthopedics,11
+109,Gregory Harris,Anesthesiology,23
+110,Jacob Finley,General Practice,56
+111,Anthony Smith,Emergency Medicine,100
+112,Patricia Cruz,Orthopedics,93
+113,Nancy Bryan,General Practice,58
+114,Steven Robertson,Surgery,27
+115,Joshua James,Dermatology,23
+116,Alyssa Trevino,Anesthesiology,26
+117,Raymond Garcia,Oncology,36
+118,Terry Jenkins,Radiology,17
+119,Marissa Alexander,Radiology,92
+120,Lauren Smith,Radiology,40
+121,Amy Cochran,Orthopedics,88
+122,Brandi Barker,Anesthesiology,94
+123,Michael Reese,Emergency Medicine,70
+124,Hayley Sullivan,Anesthesiology,8
+125,Timothy Stephens,Psychiatry,52
+126,Courtney Love,Psychiatry,87
+127,Jason Miller,Dermatology,58
+128,Daisy Jones,Psychiatry,61
+129,Nicholas Ramirez,Dermatology,56
+130,Laura Walker,Anesthesiology,65
+131,Joel Phillips,Surgery,79
+132,Dr. David Blackwell,Psychiatry,88
+133,Sarah Pitts,Emergency Medicine,66
+134,Jonathan Brown,Radiology,55
+135,Samantha Carey,General Practice,52
+136,Jose Garrett,Dermatology,54
+137,Danny Stewart,Anesthesiology,51
+138,David Morrow,Oncology,20
+139,Curtis Payne,Neurology,79
+140,Joshua Dawson,Neurology,9
+141,Matthew Carter,Orthopedics,17
+142,Eric Rose,Psychiatry,16
+143,Ryan Wells,Psychiatry,4
+144,Stephanie Drake,Neurology,45
+145,Jennifer Salas,Cardiology,71
+146,Katherine Gentry,Psychiatry,11
+147,Alexis Reyes,General Practice,82
+148,Lori Hamilton,Oncology,48
+149,Tiffany Griffin,Cardiology,70
+150,Paul Roberson,Oncology,75
+151,Nicholas Miller,Oncology,95
+152,Jason Huber,Emergency Medicine,97
+153,Patrick Goodwin,Cardiology,5
+154,Kevin Hernandez,Neurology,68
+155,Courtney Schneider,Surgery,76
+156,Deanna Oneal,Psychiatry,45
+157,Michael Waller,Radiology,83
+158,Mallory Medina,Surgery,25
+159,Anthony Christian,Anesthesiology,88
+160,Jeffrey Hamilton,Orthopedics,30
+161,Aaron Scott,Neurology,35
+162,Brandon Cowan,Surgery,6
+163,Jody Brown,Cardiology,8
+164,William Montgomery,Radiology,25
+165,Michele Schroeder,Surgery,74
+166,Matthew Stanley,Cardiology,27
+167,Patricia Jacobs,Pediatrics,86
+168,Anna Bruce,Anesthesiology,46
+169,Diana Phillips,Pediatrics,13
+170,Joshua Blevins,Anesthesiology,21
+171,Renee Cervantes MD,Orthopedics,2
+172,Olivia Clark,Cardiology,67
+173,Stacey Young,Dermatology,90
+174,Mr. Cody Crawford,Surgery,51
+175,Devin Greer,Surgery,89
+176,Sarah Gonzalez,Anesthesiology,58
+177,Ruben Sims,Surgery,71
+178,Lisa Mason,Dermatology,37
+179,Audrey Singh,Orthopedics,66
+180,Melanie Huynh,Anesthesiology,89
+181,Monica Thomas,Dermatology,30
+182,Kelly Preston,Cardiology,82
+183,Melissa Hansen,Neurology,85
+184,Felicia Buckley,Surgery,8
+185,David Martinez,Psychiatry,70
+186,Margaret Bishop,Neurology,8
+187,Nicole Sanchez,Dermatology,72
+188,Michele Hill,Oncology,56
+189,Catherine Nelson,General Practice,9
+190,Laura Parker,Dermatology,84
+191,Brett Harper,Psychiatry,2
+192,Rachel Wu,Psychiatry,98
+193,Julia Garcia,Cardiology,96
+194,Kelly Campbell,Emergency Medicine,97
+195,Robert Hernandez,Radiology,98
+196,Joseph Brown,Anesthesiology,32
+197,Scott Garza II,Cardiology,88
+198,Mr. Edgar Lopez,Surgery,84
+199,Tracey Kramer,Radiology,86
+200,John Chapman,Psychiatry,5
+201,Robert Mullins,Cardiology,100
+202,Nicholas Osborne,Dermatology,80
+203,Cody Hogan,Anesthesiology,90
+204,Douglas Thomas,Emergency Medicine,8
+205,Kristina Dennis,Orthopedics,95
+206,Shannon Gibson,Pediatrics,38
+207,Susan Scott,Pediatrics,83
+208,Melissa Perez,Oncology,27
+209,Dustin Harris,Surgery,24
+210,Courtney Rowe,Emergency Medicine,90
+211,Caitlyn Roth,Cardiology,45
+212,Matthew Waller,Surgery,25
+213,Tina Jackson,Cardiology,17
+214,Alicia Davidson,Radiology,26
+215,Evan Fields,Neurology,34
+216,Susan Kennedy MD,Emergency Medicine,62
+217,Jason Lucero,Surgery,96
+218,Matthew Perry,Surgery,67
+219,Elizabeth Porter,Surgery,23
+220,Nancy Kirby,Oncology,83
+221,Johnny Martin,Dermatology,4
+222,Kayla Smith,Anesthesiology,2
+223,Martha Blankenship,Pediatrics,36
+224,Christina Kim,Anesthesiology,70
+225,Mary Foster,Surgery,50
+226,Kerri Norris,Oncology,85
+227,Desiree Jimenez,General Practice,52
+228,Jamie Griffin,Cardiology,61
+229,Ronald Campbell,Pediatrics,72
+230,Rachel Lopez,Psychiatry,5
+231,Anna Neal,General Practice,55
+232,Tyler Smith,Psychiatry,10
+233,Keith Petersen,Cardiology,13
+234,William Kelley,Anesthesiology,33
+235,Ryan Jones,Emergency Medicine,41
+236,Jeremy Hines,Dermatology,3
+237,Veronica Gray,Cardiology,21
+238,Jessica Simmons,Cardiology,53
+239,Spencer Perez,Radiology,34
+240,Sherri Wallace,Anesthesiology,45
+241,Heather Nelson,Dermatology,62
+242,Rachel Bryant,Neurology,89
+243,Anthony Phelps,Oncology,27
+244,Sarah Gordon,Cardiology,19
+245,Heidi Welch MD,Orthopedics,42
+246,Rebecca Grimes,Anesthesiology,21
+247,Michael Taylor,Neurology,58
+248,Tina Mcintyre,Anesthesiology,34
+249,Dale Grant,Orthopedics,21
+250,Ashlee Cruz,Orthopedics,53
+251,Ian Brown,Anesthesiology,19
+252,Sarah Mckinney,Anesthesiology,42
+253,Denise Boone,Surgery,42
+254,Michael Davis,General Practice,82
+255,Michelle Bowman,Surgery,14
+256,Jason Gutierrez,Cardiology,91
+257,Kristi Garcia,Emergency Medicine,83
+258,Chad Morales,General Practice,34
+259,Heather Harris,Emergency Medicine,90
+260,Hannah Gutierrez,Dermatology,20
+261,Richard York,Emergency Medicine,92
+262,Michelle Escobar,Anesthesiology,72
+263,Kara Robertson,Neurology,92
+264,Catherine Kennedy,Oncology,77
+265,Emily Myers,Radiology,25
+266,Joshua Turner,Neurology,30
+267,Dominic Schneider,Orthopedics,62
+268,John Jackson,Neurology,48
+269,Mr. Jacob Bryant,Dermatology,44
+270,Tyler Murphy,Radiology,69
+271,Janice Marsh,Pediatrics,89
+272,Lori Johnson,Dermatology,60
+273,Stephen Peck,Psychiatry,58
+274,Yolanda Montgomery,Surgery,30
+275,James Jackson,Emergency Medicine,35
+276,Melissa Dixon,Orthopedics,92
+277,Daniel Thompson,Pediatrics,45
+278,Dean Garcia,General Practice,37
+279,Anthony Carson,Neurology,40
+280,David Mccoy,Oncology,46
+281,Michael Faulkner,Oncology,97
+282,Gina Rodriguez,Anesthesiology,99
+283,Melissa Lynn,Cardiology,29
+284,Amanda Warren,Cardiology,74
+285,Vicki Blake,Pediatrics,11
+286,Shannon Stephenson,Emergency Medicine,17
+287,Jerry Williams,Radiology,50
+288,Joseph Davenport,Orthopedics,69
+289,Dale Mcbride,General Practice,77
+290,Kendra Patterson,Cardiology,73
+291,Wendy Griffith,Psychiatry,59
+292,Joel Griffin,Orthopedics,88
+293,William Moody,Psychiatry,25
+294,Michelle Johnson,Cardiology,95
+295,Jordan Meadows DVM,Pediatrics,46
+296,Tracy Chavez,Neurology,28
+297,James Cannon,Surgery,91
+298,David Jones,Dermatology,27
+299,Jill Livingston,Surgery,59
+300,Jack Castillo,Pediatrics,23
+301,Reginald Reid,Psychiatry,60
+302,Richard Park,Surgery,69
+303,Megan Meza,General Practice,36
+304,Wayne Powers,Psychiatry,29
+305,Jonathan Young,Anesthesiology,39
+306,Mr. Andrew Wall MD,Pediatrics,59
+307,Steven Ramos,Surgery,25
+308,Michael Smith,Cardiology,3
+309,Wendy Gonzalez,Pediatrics,23
+310,Sharon Serrano MD,Anesthesiology,77
+311,Christopher Glass,Anesthesiology,91
+312,Paul Hanson,Neurology,14
+313,Brian Gardner,Psychiatry,82
+314,Colin Hicks,Radiology,84
+315,Janice Foster,General Practice,37
+316,Molly Lopez,Neurology,33
+317,James Erickson,Neurology,12
+318,Laura Morton,Emergency Medicine,45
+319,Tristan Dominguez,Neurology,51
+320,Hannah Hernandez,Radiology,33
+321,Anthony Martin,General Practice,73
+322,Maria Delgado,Cardiology,28
+323,Laura Banks,Dermatology,37
+324,Joan Jackson,Radiology,50
+325,Justin Walker,Orthopedics,46
+326,Alison Nash,Radiology,80
+327,Tina Dunn,Radiology,42
+328,Michelle Brooks,Radiology,48
+329,Elizabeth Barton,Psychiatry,10
+330,Kyle Gardner,Psychiatry,8
+331,Elizabeth Adams,Psychiatry,94
+332,Shannon Hodges,Orthopedics,68
+333,Amanda Mcmahon,General Practice,47
+334,Joshua Rodriguez,Dermatology,5
+335,Luis Kirk,Neurology,96
+336,Scott Pope,Dermatology,88
+337,Melissa Vasquez,General Practice,52
+338,Sandra Stewart,Psychiatry,57
+339,James Meyers,General Practice,16
+340,Michael Scott,Oncology,14
+341,Taylor Cooper DDS,Emergency Medicine,10
+342,Deborah Hill,Pediatrics,12
+343,Joshua Bowen,Pediatrics,40
+344,Shannon Bennett,Cardiology,95
+345,Cody Fowler,Neurology,33
+346,Robert Davis,Orthopedics,3
+347,Stephanie Martinez,Emergency Medicine,77
+348,Alicia Walters,Anesthesiology,6
+349,Kathryn Potts,Psychiatry,25
+350,Molly Smith,Psychiatry,23
+351,Eddie Mccoy,Psychiatry,92
+352,Robert Peterson,Oncology,43
+353,Robert Francis,Orthopedics,48
+354,Shari Hernandez,Anesthesiology,46
+355,Jenna Landry,Surgery,98
+356,James Rogers,Psychiatry,61
+357,Amber Tucker,Pediatrics,71
+358,Barbara Jones,Oncology,35
+359,Elizabeth Alexander,Anesthesiology,38
+360,Sherri Turner,Oncology,3
+361,Michelle Webb,Orthopedics,9
+362,Timothy Martin,Psychiatry,23
+363,Richard Hall,Neurology,34
+364,Misty Cochran,Orthopedics,89
+365,Cheryl Cook,Neurology,2
+366,Ariana Wade,Psychiatry,84
+367,Amy Martinez,Dermatology,44
+368,Rodney Frazier,Surgery,37
+369,Michael Stanton,Neurology,79
+370,Luis Clark,Anesthesiology,11
+371,Kaitlin Jones,Radiology,4
+372,Summer Owen,General Practice,22
+373,Keith Davenport,Anesthesiology,46
+374,Warren Morgan,Pediatrics,92
+375,George Riley,Neurology,68
+376,Heather Rivera,Surgery,55
+377,Crystal Compton,Psychiatry,8
+378,Thomas Thompson,Dermatology,40
+379,Christopher Johnson,Dermatology,72
+380,Benjamin Carson,Orthopedics,67
+381,Robert Erickson,Dermatology,85
+382,Jacqueline Castro,Dermatology,88
+383,Laura Lutz,Dermatology,5
+384,Angela Baker,Dermatology,94
+385,Sarah Griffith,Anesthesiology,75
+386,Sean Rose,Radiology,9
+387,Cynthia Goodwin,Emergency Medicine,98
+388,Sarah Diaz,Surgery,32
+389,Jesse Harris,Psychiatry,99
+390,Amanda Wolfe,Orthopedics,3
+391,Miranda Allen,Anesthesiology,26
+392,Deborah Luna,Radiology,86
+393,Tracy Becker,Psychiatry,82
+394,Kristin Gillespie,Radiology,79
+395,Amanda Johnson,Surgery,39
+396,Amanda Sanders,Neurology,57
+397,Brittany Peters,Surgery,29
+398,Dustin Wise,Emergency Medicine,6
+399,Kathryn Webb,Surgery,69
+400,Alan Gordon,Oncology,83
+401,James Patel,Psychiatry,36
+402,Lisa Kaufman,Anesthesiology,14
+403,Anthony Lang,Emergency Medicine,21
+404,Robert Olson,Cardiology,100
+405,Julie Wilson,Neurology,96
+406,James Jones,Surgery,6
+407,Stephen Lopez,Oncology,52
+408,Justin Mcdonald,Emergency Medicine,27
+409,Deborah Sawyer,General Practice,7
+410,Jeffrey Lee,Pediatrics,8
+411,Anthony Mullins,Anesthesiology,29
+412,Deborah Morris,Neurology,47
+413,Alyssa Hall,Anesthesiology,31
+414,James Larson,Cardiology,86
+415,Kelly Newton,Oncology,25
+416,Joseph Williams,Psychiatry,82
+417,Donna Daniels,Psychiatry,38
+418,Natalie Smith,Orthopedics,48
+419,Natalie Duncan MD,Anesthesiology,35
+420,Cory Wells,Cardiology,98
+421,Robert Lewis,Pediatrics,77
+422,Mario Cooper,Pediatrics,88
+423,Theresa Mcmillan,Anesthesiology,48
+424,Ryan Meyer,Neurology,37
+425,Michael Flores,Emergency Medicine,34
+426,Francisco Thomas,Oncology,93
+427,Sarah Smith,Radiology,52
+428,Elaine Chapman,Dermatology,85
+429,Bryan David,General Practice,23
+430,Philip Carroll,Radiology,85
+431,Michele Bautista,Radiology,28
+432,Ivan Mills,Dermatology,28
+433,Jeanne Wang,Orthopedics,58
+434,Jordan Woodward,Anesthesiology,65
+435,Martha Anderson,Radiology,47
+436,Ms. Kimberly Johnson,Pediatrics,95
+437,Michelle Parsons,Surgery,43
+438,Brittney Love,Radiology,12
+439,Lauren Anderson,Oncology,13
+440,William Johnson,Oncology,57
+441,Melissa Smith,Cardiology,67
+442,Kelsey Terrell,Pediatrics,66
+443,Tammy Palmer,Neurology,20
+444,Derrick Figueroa,Cardiology,35
+445,Edward Benton,Neurology,48
+446,Brenda Bolton,Pediatrics,57
+447,Carolyn Mendoza,Orthopedics,67
+448,Jennifer Neal,Dermatology,44
+449,Patricia Richardson,Psychiatry,34
+450,Evan Jacobs,Emergency Medicine,4
+451,Ellen Adams,Emergency Medicine,11
+452,Melinda Moss,Pediatrics,74
+453,Gregory Winters,Anesthesiology,75
+454,John Davenport,Radiology,44
+455,Crystal Brown,Radiology,12
+456,Anthony Ward,Psychiatry,12
+457,Dr. Kimberly Faulkner,Emergency Medicine,2
+458,Carmen Gonzales,Emergency Medicine,74
+459,Adrian Turner,Psychiatry,85
+460,Frank Torres,Emergency Medicine,9
+461,Tonya Gonzalez,Neurology,9
+462,Stephen Jacobs,Oncology,36
+463,Michael Rogers,Oncology,85
+464,Cynthia Morgan,Dermatology,63
+465,Rebecca Gilbert,Neurology,63
+466,Jessica Campos,Radiology,74
+467,Dr. Jesse Matthews,Anesthesiology,7
+468,Michael Watson,Dermatology,17
+469,Gerald Taylor,Neurology,41
+470,Laura Williams,Neurology,72
+471,Christopher Wagner,Surgery,83
+472,Rachel Nelson,Radiology,80
+473,Felicia Mason,Neurology,25
+474,Natalie Arnold,General Practice,63
+475,Jordan Carter,Radiology,16
+476,April Nicholson,Anesthesiology,7
+477,Philip Cochran,Psychiatry,93
+478,Cathy Martinez,Cardiology,57
+479,Carl Huffman,Cardiology,40
+480,Caitlin Robinson,Radiology,90
+481,Antonio Cox,Neurology,21
+482,Michael Donaldson,Radiology,65
+483,Michael Murphy,Cardiology,32
+484,Mary Campbell,Psychiatry,25
+485,David Pham,Surgery,33
+486,Melissa Huber,Anesthesiology,48
+487,Caitlin Spencer,Radiology,51
+488,Tammy Weiss,Dermatology,25
+489,Tiffany Frye,Pediatrics,6
+490,Chris Page,Oncology,44
+491,Elizabeth Brown,Cardiology,49
+492,Alan Martin,General Practice,39
+493,Tyler Kelly,Neurology,91
+494,Troy Henderson,Pediatrics,98
+495,Brandon Scott,Dermatology,64
+496,Tara Edwards,Surgery,97
+497,Gina Ruiz,Dermatology,69
+498,Nancy Watson,General Practice,50
+499,Mrs. Brittney Wright,Dermatology,26
+500,Margaret West,Cardiology,67

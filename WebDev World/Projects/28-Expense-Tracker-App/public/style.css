@@ -1,0 +1,116 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e8f5e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+}
+
+h1 {
+    color: #2e7d32;
+    margin-bottom: 25px;
+}
+
+.add-expense-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+.add-expense-section input,
+.add-expense-section button {
+    padding: 12px;
+    border: 1px solid #a5d6a7;
+    border-radius: 8px;
+    font-size: 1em;
+    outline: none;
+}
+
+.add-expense-section input[type="text"],
+.add-expense-section input[type="number"] {
+    flex-grow: 1;
+    min-width: 150px;
+}
+
+.add-expense-section input[type="date"] {
+    min-width: 120px;
+}
+
+#addExpenseBtn {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#addExpenseBtn:hover {
+    background-color: #388e3c;
+}
+
+.expenses-list-section h2 {
+    color: #388e3c;
+    margin-bottom: 15px;
+}
+
+#expensesList {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+#expensesList li {
+    background-color: #f1f8e9;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+#expensesList li span {
+    flex-grow: 1;
+}
+
+#expensesList li .expense-amount {
+    font-weight: bold;
+    color: #d32f2f;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+#expensesList li .expense-date {
+    color: #757575;
+    font-size: 0.9em;
+}
+
+#expensesList li button {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#expensesList li button:hover {
+    background-color: #d32f2f;
+}

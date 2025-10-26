@@ -1,0 +1,96 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.weather-app-container {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    text-align: center;
+    color: #333;
+}
+
+h1 {
+    color: #007bff;
+    margin-bottom: 25px;
+}
+
+.input-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+#city-input {
+    padding: 12px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1em;
+    width: 70%;
+    margin-right: 10px;
+}
+
+#get-weather-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#get-weather-btn:hover {
+    background-color: #218838;
+}
+
+#weather-display {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    border: 1px solid #e2e6ea;
+}
+
+#city-name {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #0056b3;
+}
+
+#temperature {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#description {
+    font-size: 1.3em;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+#humidity, #wind-speed {
+    font-size: 1em;
+    color: #6c757d;
+}
+
+.error-text {
+    color: #dc3545;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.hide {
+    display: none;
+}

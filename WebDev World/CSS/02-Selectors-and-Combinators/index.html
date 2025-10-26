@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors and Combinators</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Selectors and Combinators Demonstration</h1>
+
+    <section>
+        <h2>Basic Selectors (Element, Class, ID)</h2>
+        <p>This is a paragraph styled by an <strong>element selector</strong>.</p>
+        <div class="my-class">This is a div styled by a <strong>class selector</strong>.</div>
+        <p class="my-class">This is a paragraph also styled by the same <strong>class selector</strong>.</p>
+        <span id="my-id">This is a span styled by an <strong>ID selector</strong>.</span>
+    </section>
+
+    <section>
+        <h2>Attribute Selectors</h2>
+        <input type="text" placeholder="Text input">
+        <input type="email" placeholder="Email input">
+        <a href="#" target="_blank">Link with target attribute</a>
+        <a href="#">Normal link</a>
+    </section>
+
+    <section>
+        <h2>Combinators</h2>
+        <div class="parent">
+            <p>This is a <span>descendant</span> paragraph.</p>
+            <span>This is a descendant span.</span>
+            <p>Another <span>descendant</span> paragraph.</p>
+        </div>
+
+        <div class="parent-child">
+            <p>This is a <strong>child</strong> paragraph.</p>
+            <span>This is a child span.</span>
+            <div>
+                <p>This is a descendant, not a direct child.</p>
+            </div>
+        </div>
+
+        <div class="sibling-example">
+            <h3>Adjacent Sibling (+)</h3>
+            <p>I am the first paragraph.</p>
+            <p>I am the adjacent sibling of the first paragraph.</p>
+            <span>I am a span.</span>
+            <p>I am another paragraph, but not adjacent to the first paragraph.</p>
+        </div>
+
+        <div class="sibling-example">
+            <h3>General Sibling (~)</h3>
+            <p>I am the first paragraph.</p>
+            <span>I am a span.</span>
+            <p>I am a general sibling of the first paragraph.</p>
+            <div>I am a div.</div>
+            <p>I am another general sibling.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

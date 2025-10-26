@@ -1,0 +1,17 @@
+/* _variables.scss - Example Sass variables */
+$primary-color: #007bff;
+$secondary-color: #6c757d;
+$text-color: #333;
+$background-color: #f0f2f5;
+$card-bg: #ffffff;
+$spacing: 20px;
+
+@mixin button-style($bg-color) {
+    background-color: $bg-color;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}

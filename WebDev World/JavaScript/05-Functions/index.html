@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>05 Functions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>05 Functions</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to Functions</h2>
+            <p>Functions are one of the fundamental building blocks in JavaScript. A function is a set of statements that performs a task or calculates a value. They allow you to encapsulate code, make it reusable, and organize your programs.</p>
+        </section>
+
+        <section>
+            <h2>Defining Functions:</h2>
+
+            <h3>1. Function Declarations</h3>
+            <p>The traditional way to define a function. They are hoisted, meaning they can be called before they are defined in the code.</p>
+            <pre><code>function greet(name) {
+  return "Hello, " + name + "!";
+}
+
+console.log(greet("Alice")); // Output: Hello, Alice!</code></pre>
+
+            <h3>2. Function Expressions</h3>
+            <p>Define a function as part of an expression, typically assigned to a variable. They are not hoisted.</p>
+            <pre><code>const sayHello = function(name) {
+  return "Hello, " + name + "!";
+};
+
+console.log(sayHello("Bob")); // Output: Hello, Bob!</code></pre>
+
+            <h3>3. Arrow Functions (ES6+)</h3>
+            <p>A more concise syntax for writing function expressions. They do not have their own <code>this</code> context.</p>
+            <pre><code>const add = (a, b) => a + b;
+
+console.log(add(5, 3)); // Output: 8
+
+const multiply = (a, b) => {
+  // Multi-line arrow function requires return statement
+  return a * b;
+};</code></pre>
+        </section>
+
+        <section>
+            <h2>Function Parameters and Arguments:</h2>
+            <p><strong>Parameters:</strong> The named variables listed in the function definition.<br>
+            <strong>Arguments:</strong> The actual values passed to the function when it is called.</p>
+            <pre><code>function calculateSum(num1, num2) { // num1, num2 are parameters
+  return num1 + num2;
+}
+
+calculateSum(10, 20); // 10, 20 are arguments</code></pre>
+        </section>
+
+        <section>
+            <h2>Return Values:</h2>
+            <p>Functions can return a value using the <code>return</code> statement. If no <code>return</code> statement is specified, the function implicitly returns <code>undefined</code>.</p>
+        </section>
+
+        <section>
+            <h2>Scope:</h2>
+            <p>Variables defined inside a function are local to that function and cannot be accessed from outside (function scope).</p>
+            <pre><code>function myFunction() {
+  let localVar = "I am local";
+  console.log(localVar);
+}
+myFunction();
+// console.log(localVar); // This would cause an error</code></pre>
+        </section>
+
+        <section>
+            <h2>Callback Functions:</h2>
+            <p>A callback function is a function passed into another function as an argument, which is then invoked inside the outer function to complete some kind of routine or action.</p>
+            <pre><code>function fetchData(callback) {
+  // Simulate fetching data asynchronously
+  setTimeout(() => {
+    const data = "Some data from server";
+    callback(data);
+  }, 1000);
+}
+
+fetchData(function(data) {
+  console.log("Data received: " + data);
+});</code></pre>
+        </section>
+
+        <section>
+            <h2>Interactive Example:</h2>
+            <button id="demonstrateButton">Demonstrate Functions</button>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Functions</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

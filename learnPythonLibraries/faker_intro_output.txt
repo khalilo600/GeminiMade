@@ -1,0 +1,40 @@
+--- Faker Introduction ---
+
+1. Basic Faker Examples (default locale - en_US usually):
+Name: Lauren Lynn
+Address: 46129 Hardy Well Suite 297
+Bruceshire, AL 59222
+Email: nicole09@example.com
+Phone Number: 268-916-8912x90159
+Text: Poor power give general whole management.
+Company: Jackson LLC
+Job: Accountant, chartered certified
+Country: Romania
+City: Brittanyville
+
+2. Faker Examples (French locale - fr_FR):
+Name (FR): Christelle Delahaye
+Address (FR): 5, boulevard de Breton
+75125 Gauthier
+Company (FR): Lemaire SARL
+
+3. Generating specific data types:
+Date between 2020 and 2023: 2023-05-14
+Date and Time between two specific dates: 2023-09-30 06:58:25.582064
+Random digit: 1
+Random number (up to 1000): 247
+
+4. Generating lists of fake data:
+List of names: ['Karen Jacobson', 'Denise Lynch', 'Jessica Schwartz']
+List of cities: ['Lisafort', 'Julieshire', 'Port Kathystad']
+
+5. Using specific providers directly:
+Credit Card Number: 577804204367
+License Plate: ODH X64
+
+6. Customizing data generation (unique emails):
+Unique Emails: ['miguelmendez@example.com', 'ericsmith@example.org', 'elizabethfuller@example.net']
+
+7. Seeding for reproducible results:
+Seeded Name 1: Norma Fisher
+Seeded Name 2: Norma Fisher

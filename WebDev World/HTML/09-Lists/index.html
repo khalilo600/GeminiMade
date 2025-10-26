@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>HTML Lists Demonstration</h1>
+
+    <section>
+        <h2>Unordered List (`<ul>`)</h2>
+        <p>Used for lists where the order of items does not matter.</p>
+        <ul>
+            <li>Apples</li>
+            <li>Bananas</li>
+            <li>Oranges</li>
+            <li>Grapes
+                <ul>
+                    <li>Red Grapes</li>
+                    <li>Green Grapes</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Ordered List (`<ol>`)</h2>
+        <p>Used for lists where the order of items is important.</p>
+        <ol>
+            <li>First step</li>
+            <li>Second step</li>
+            <li>Third step
+                <ol type="a">
+                    <li>Sub-step A</li>
+                    <li>Sub-step B</li>
+                </ol>
+            </li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Description List (`<dl>`)</h2>
+        <p>Used to list terms and their descriptions.</p>
+        <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language, the standard markup language for documents designed to be displayed in a web browser.</dd>
+
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets, a style sheet language used for describing the presentation of a document written in HTML.</dd>
+
+            <dt>JavaScript</dt>
+            <dd>A programming language that is one of the core technologies of the World Wide Web.</dd>
+        </dl>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

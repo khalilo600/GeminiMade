@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Expense Tracker</h1>
+
+        <div class="add-expense-section">
+            <input type="text" id="descriptionInput" placeholder="Description">
+            <input type="number" id="amountInput" placeholder="Amount">
+            <input type="date" id="dateInput">
+            <button id="addExpenseBtn">Add Expense</button>
+        </div>
+
+        <div class="expenses-list-section">
+            <h2>Your Expenses</h2>
+            <ul id="expensesList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

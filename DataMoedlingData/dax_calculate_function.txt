@@ -1,0 +1,64 @@
+-- DAX CALCULATE Function Examples
+
+-- CALCULATE is the most powerful function in DAX. It evaluates an expression in a context modified by new filters.
+-- Understanding CALCULATE is key to mastering DAX.
+
+-- Syntax: CALCULATE(<expression>, <filter1>, [<filter2>...])
+
+-- 1. Changing Filter Context
+-- Purpose: Calculate total sales for a specific category, overriding any existing filters on Category.
+-- Measure:
+-- Sales for Electronics = CALCULATE(SUM(Sales[TotalSale]), Products[Category] = "Electronics")
+-- Explanation: This measure will always return the total sales for "Electronics" products, regardless of any filters applied to the report (e.g., if you filter by "Books", this measure will still show "Electronics" sales).
+
+-- 2. Removing Filters with ALL()
+-- Purpose: Calculate the percentage of total sales that a specific category represents, relative to the grand total (ignoring category filters).
+-- Measure:
+-- % Sales by Category =
+-- DIVIDE(
+--     SUM(Sales[TotalSale]),
+--     CALCULATE(SUM(Sales[TotalSale]), ALL(Products[Category]))
+-- )
+-- Explanation: ALL(Products[Category]) removes any filters on the Product Category column, allowing the denominator to represent the total sales across all categories.
+
+-- 3. Removing Filters with ALLEXCEPT()
+-- Purpose: Calculate sales for all products except those in the currently filtered category.
+-- Measure:
+-- Sales All Except Current Category =
+-- CALCULATE(
+--     SUM(Sales[TotalSale]),
+--     ALLEXCEPT(Products, Products[Category])
+-- )
+-- Explanation: This removes all filters from the Products table EXCEPT for the filter on the Category column. This example might be more complex to interpret directly, but ALLEXCEPT is useful when you want to keep some filters while removing others.
+
+-- 4. Adding Filters with FILTER()
+-- Purpose: Calculate sales for high-value customers (e.g., those with TotalSale > 1000).
+-- Measure:
+-- High Value Customer Sales =
+-- CALCULATE(
+--     SUM(Sales[TotalSale]),
+--     FILTER(
+--         Customers,
+--         Customers[IsLoyaltyMember] = TRUE() && Customers[City] = "New York"
+--     )
+-- )
+-- Explanation: FILTER creates a table expression that is then used as a filter argument within CALCULATE. This allows for more complex filtering conditions.
+
+-- 5. Using CALCULATE with Time Intelligence
+-- Purpose: Calculate sales for the previous month.
+-- Measure:
+-- Sales Previous Month = CALCULATE(SUM(Sales[TotalSale]), PREVIOUSMONTH(Dates[Date]))
+-- Explanation: Time intelligence functions like PREVIOUSMONTH return a table of dates, which CALCULATE uses as a filter.
+
+-- 6. CALCULATE with Row Context Transition
+-- Purpose: Calculate the total sales for each product within a calculated column in the Products table.
+-- Calculated Column in 'Products' table:
+-- Total Sales for This Product =
+-- CALCULATE(
+--     SUM(Sales[TotalSale]),
+--     FILTER(
+--         Sales,
+--         Sales[ProductID] = Products[ProductID]
+--     )
+-- )
+-- Explanation: When CALCULATE is used in a row context (like a calculated column), it automatically performs a "context transition," converting the current row's values into filters. So, for each row in the Products table, it filters the Sales table for that specific ProductID.

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms and Input</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>HTML Forms and Input Demonstration</h1>
+
+    <section>
+        <h2>Basic Form Elements</h2>
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="textInput">Text Input:</label>
+                <input type="text" id="textInput" name="username" placeholder="Enter your username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="emailInput">Email Input:</label>
+                <input type="email" id="emailInput" name="useremail" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="passwordInput">Password Input:</label>
+                <input type="password" id="passwordInput" name="userpassword" placeholder="Enter your password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="textareaInput">Textarea:</label>
+                <textarea id="textareaInput" name="message" rows="5" placeholder="Your message..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="selectInput">Select Dropdown:</label>
+                <select id="selectInput" name="country">
+                    <option value="usa">United States</option>
+                    <option value="can">Canada</option>
+                    <option value="mex">Mexico</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Radio Buttons:</label>
+                <input type="radio" id="radio1" name="gender" value="male">
+                <label for="radio1">Male</label>
+                <input type="radio" id="radio2" name="gender" value="female">
+                <label for="radio2">Female</label>
+            </div>
+
+            <div class="form-group">
+                <label>Checkboxes:</label>
+                <input type="checkbox" id="checkbox1" name="interests" value="html">
+                <label for="checkbox1">HTML</label>
+                <input type="checkbox" id="checkbox2" name="interests" value="css">
+                <label for="checkbox2">CSS</label>
+            </div>
+
+            <div class="form-group">
+                <label for="fileInput">File Upload:</label>
+                <input type="file" id="fileInput" name="uploadfile">
+            </div>
+
+            <div class="form-group">
+                <label for="dateInput">Date Input:</label>
+                <input type="date" id="dateInput" name="eventdate">
+            </div>
+
+            <div class="form-group">
+                <label for="numberInput">Number Input:</label>
+                <input type="number" id="numberInput" name="quantity" min="1" max="10" value="1">
+            </div>
+
+            <div class="form-group">
+                <label for="rangeInput">Range Input:</label>
+                <input type="range" id="rangeInput" name="volume" min="0" max="100" value="50">
+            </div>
+
+            <div class="form-group">
+                <label for="colorInput">Color Input:</label>
+                <input type="color" id="colorInput" name="favcolor" value="#ff0000">
+            </div>
+
+            <button type="submit">Submit Form</button>
+            <button type="reset">Reset Form</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

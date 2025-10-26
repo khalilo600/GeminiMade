@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tables</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>HTML Tables Demonstration</h1>
+
+    <section>
+        <h2>Basic Table Structure</h2>
+        <p>This table demonstrates the basic structure using `<table>`, `<thead>`, `<tbody>`, `<tr>`, `<th>`, and `<td>`.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Header 1</th>
+                    <th>Header 2</th>
+                    <th>Header 3</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Data 1A</td>
+                    <td>Data 1B</td>
+                    <td>Data 1C</td>
+                </tr>
+                <tr>
+                    <td>Data 2A</td>
+                    <td>Data 2B</td>
+                    <td>Data 2C</td>
+                </tr>
+                <tr>
+                    <td>Data 3A</td>
+                    <td>Data 3B</td>
+                    <td>Data 3C</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Table with `colspan` and `rowspan`</h2>
+        <p>This table shows how to merge cells using `colspan` (merges columns) and `rowspan` (merges rows).</p>
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2">Category</th>
+                    <th colspan="2">Details</th>
+                </tr>
+                <tr>
+                    <th>Item</th>
+                    <th>Value</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Electronics</td>
+                    <td>Laptop</td>
+                    <td>$1200</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>Mouse</td>
+                    <td>$25</td>
+                </tr>
+                <tr>
+                    <td>Books</td>
+                    <td>HTML Basics</td>
+                    <td>$30</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

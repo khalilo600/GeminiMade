@@ -1,0 +1,130 @@
+/* This CSS file represents the compiled output from a CSS preprocessor (like Sass or Less). */
+/* The original Sass/Less files would contain variables, nesting, and mixins. */
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section h2 {
+    color: #3498db;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+section h3 {
+    color: #2ecc71;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 1.4em;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+/* Variables Demonstration (compiled output) */
+.card {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    background-color: #f8f9fa;
+}
+
+.primary-theme {
+    border-left: 5px solid #007bff; /* Would be a variable like $primary-color */
+}
+
+.primary-theme button {
+    background-color: #007bff; /* Would be a variable like $primary-color */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.secondary-theme {
+    border-left: 5px solid #6c757d; /* Would be a variable like $secondary-color */
+}
+
+.secondary-theme button {
+    background-color: #6c757d; /* Would be a variable like $secondary-color */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Nesting Demonstration (compiled output) */
+.nested-example {
+    background-color: #e9ecef;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.nested-example p {
+    font-style: italic;
+    color: #495057;
+}
+
+.nested-example button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Mixins Demonstration (compiled output) */
+.mixin-button {
+    background-color: #17a2b8;
+    color: white;
+    padding: 12px 25px;
+    border: 1px solid #138496;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    text-align: center;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.mixin-button:hover {
+    background-color: #138496;
+}

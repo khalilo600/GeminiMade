@@ -1,0 +1,114 @@
+### 6. Online Store Database
+
+**Main Forms:**
+
+*   **Customers Form:**
+    *   **Purpose:** Primary interface for adding, editing, and viewing customer details.
+    *   **Fields:** `CustomerID`, `FirstName`, `LastName`, `Email`, `PhoneNumber`, `Address`.
+*   **Products Form:**
+    *   **Purpose:** Manage product details.
+    *   **Fields:** `ProductID`, `ProductName`, `Description`, `Price`, `CategoryID`.
+    *   **Controls:** Combo box for `CategoryID`.
+*   **Categories Form:**
+    *   **Purpose:** Manage product categories.
+    *   **Fields:** `CategoryID`, `CategoryName`.
+*   **Orders Form:**
+    *   **Purpose:** Manage customer orders.
+    *   **Fields:** `OrderID`, `CustomerID`, `OrderDate`, `TotalAmount`, `Status`.
+    *   **Controls:** Combo box for `CustomerID`.
+*   **Payments Form:**
+    *   **Purpose:** Manage payment records for orders.
+    *   **Fields:** `PaymentID`, `OrderID`, `PaymentDate`, `Amount`, `PaymentMethod`.
+    *   **Controls:** Combo box for `OrderID`.
+*   **Shipping Form:**
+    *   **Purpose:** Manage shipping details for orders.
+    *   **Fields:** `ShippingID`, `OrderID`, `ShippingAddress`, `ShippingDate`, `DeliveryDate`, `Status`.
+    *   **Controls:** Combo box for `OrderID`.
+*   **Users Form:**
+    *   **Purpose:** Manage store system users (e.g., administrators, customers).
+    *   **Fields:** `UserID`, `Username`, `Email`, `PasswordHash`, `CreatedAt`.
+*   **Roles Form:**
+    *   **Purpose:** Define user roles within the store system.
+    *   **Fields:** `RoleID`, `RoleName`.
+*   **Product Reviews Form:**
+    *   **Purpose:** Manage customer product reviews.
+    *   **Fields:** `ReviewID`, `ProductID`, `CustomerID`, `Rating`, `Comment`, `ReviewDate`.
+    *   **Controls:** Combo boxes for `ProductID` and `CustomerID`.
+*   **Discounts Form:**
+    *   **Purpose:** Manage promotional discounts.
+    *   **Fields:** `DiscountID`, `DiscountName`, `DiscountType`, `Value`, `StartDate`, `EndDate`.
+*   **Coupons Form:**
+    *   **Purpose:** Manage coupon codes.
+    *   **Fields:** `CouponID`, `CouponCode`, `DiscountID`, `UsageLimit`, `TimesUsed`, `ExpiryDate`.
+    *   **Controls:** Combo box for `DiscountID`.
+*   **Wishlists Form:**
+    *   **Purpose:** Manage customer wishlists.
+    *   **Fields:** `WishlistID`, `CustomerID`, `ProductID`, `AddedDate`.
+    *   **Controls:** Combo boxes for `CustomerID` and `ProductID`.
+
+**Nested Forms (Subforms):**
+
+*   **Customer Details Form (Main Form: Customers):**
+    *   **Subform 1: Orders Subform:**
+        *   **Purpose:** Display all orders placed by the customer.
+        *   **Fields:** `OrderID`, `OrderDate`, `TotalAmount`, `Status`.
+        *   **Link:** `CustomerID` (Main) to `CustomerID` (Subform).
+    *   **Subform 2: Product Reviews Subform:**
+        *   **Purpose:** Show all product reviews submitted by the customer.
+        *   **Fields:** `ProductName` (from Products), `Rating`, `Comment`, `ReviewDate`.
+        *   **Link:** `CustomerID` (Main) to `CustomerID` (Subform).
+    *   **Subform 3: Wishlist Subform:**
+        *   **Purpose:** Display products in the customer's wishlist.
+        *   **Fields:** `ProductName` (from Products), `AddedDate`.
+        *   **Link:** `CustomerID` (Main) to `CustomerID` (Subform).
+*   **Product Details Form (Main Form: Products):**
+    *   **Subform 1: Order Items Subform:**
+        *   **Purpose:** Show where this product has been included in orders.
+        *   **Fields:** `OrderID`, `Quantity`, `UnitPrice`.
+        *   **Link:** `ProductID` (Main) to `ProductID` (Subform).
+    *   **Subform 2: Product Reviews Subform:**
+        *   **Purpose:** Display all reviews for this product.
+        *   **Fields:** `CustomerName` (from Customers), `Rating`, `Comment`, `ReviewDate`.
+        *   **Link:** `ProductID` (Main) to `ProductID` (Subform).
+*   **Order Details Form (Main Form: Orders):**
+    *   **Subform 1: Order Items Subform:**
+        *   **Purpose:** Display all products included in the selected order.
+        *   **Fields:** `ProductName` (from Products), `Quantity`, `UnitPrice`.
+        *   **Link:** `OrderID` (Main) to `OrderID` (Subform).
+    *   **Subform 2: Payment Subform:**
+        *   **Purpose:** Display payment details for the order.
+        *   **Fields:** `PaymentDate`, `Amount`, `PaymentMethod`.
+        *   **Link:** `OrderID` (Main) to `OrderID` (Subform).
+    *   **Subform 3: Shipping Subform:**
+        *   **Purpose:** Display shipping details for the order.
+        *   **Fields:** `ShippingAddress`, `ShippingDate`, `DeliveryDate`, `Status`.
+        *   **Link:** `OrderID` (Main) to `OrderID` (Subform).
+*   **User Details Form (Main Form: Users):**
+    *   **Subform: User Roles Subform:**
+        *   **Purpose:** Show all roles assigned to the user.
+        *   **Fields:** `RoleName` (from Roles).
+        *   **Link:** `UserID` (Main) to `UserID` (Subform).
+*   **Discount Details Form (Main Form: Discounts):**
+    *   **Subform: Coupons Subform:**
+        *   **Purpose:** List all coupon codes associated with this discount.
+        *   **Fields:** `CouponCode`, `UsageLimit`, `TimesUsed`, `ExpiryDate`.
+        *   **Link:** `DiscountID` (Main) to `DiscountID` (Subform).
+
+**Other Access Features:**
+
+*   **Navigation Form:**
+    *   A central "Dashboard" with buttons to open main forms (Customers, Products, Orders, etc.) and key reports.
+*   **Reports:**
+    *   **Sales Report by Product:** Summarize the total quantity and revenue for each product.
+    *   **Customer Order History:** A detailed report of all orders for a selected customer.
+    *   **Product Review Summary:** A report showing average ratings and comments for each product.
+    *   **Discount/Coupon Usage Report:** Track the effectiveness of promotions.
+*   **Queries:**
+    *   **Orders_PendingShipment:** Find orders that are paid but not yet shipped.
+    *   **TopSellingProducts:** Identify products with the highest sales volume.
+    *   **Customers_WithWishlistItems:** List customers who have items in their wishlist.
+    *   **Products_ByRating:** Sort products by their average customer rating.
+*   **Macros/VBA:**
+    *   **Automate Order Status Update:** A macro to update order status based on shipping status.
+    *   **Calculate Order Total:** A VBA function to calculate `TotalAmount` for an order.
+    *   **Apply Discount/Coupon:** A button on the Order form to apply a discount or coupon code, adjusting the total.

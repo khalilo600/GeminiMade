@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>11 ES6 Features</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>11 ES6 Features</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to ES6 Features</h2>
+            <p>ECMAScript 2015, also known as ES6 or ES2015, was a significant update to JavaScript that introduced many new features and syntax improvements. These features have become standard in modern JavaScript development, making the language more powerful, readable, and easier to work with.</p>
+        </section>
+
+        <section>
+            <h2>Key ES6 Features:</h2>
+
+            <h3>1. <code>let</code> and <code>const</code> (Block Scoping)</h3>
+            <p>Block-scoped variable declarations, replacing <code>var</code> for better control over variable scope. (Covered in Variables and Data Types module).</p>
+
+            <h3>2. Arrow Functions (<code>=&gt;</code>)</h3>
+            <p>A more concise syntax for writing function expressions. (Covered in Functions module).</p>
+
+            <h3>3. Template Literals (Template Strings)</h3>
+            <p>Allow for easier string interpolation and multi-line strings using backticks (<code>`</code>).</p>
+            <pre><code>const name = "Alice";
+const age = 30;
+const greeting = `Hello, my name is ${name} and I am ${age} years old.`;
+console.log(greeting);
+
+const multiLine = `This is a
+multi-line string.`;
+console.log(multiLine);</code></pre>
+
+            <h3>4. Destructuring Assignment</h3>
+            <p>Allows you to unpack values from arrays or properties from objects into distinct variables.</p>
+            <pre><code>// Array destructuring
+const colors = ["red", "green", "blue"];
+const [firstColor, secondColor] = colors;
+console.log(firstColor); // "red"
+
+// Object destructuring
+const person = { firstName: "John", lastName: "Doe" };
+const { firstName, lastName } = person;
+console.log(firstName); // "John"</code></pre>
+
+            <h3>5. Spread and Rest Operators (<code>...</code>)</h3>
+            <p><strong>Spread operator:</strong> Expands an iterable (like an array) into individual elements.</p>
+            <pre><code>const arr1 = [1, 2, 3];
+const arr2 = [...arr1, 4, 5]; // [1, 2, 3, 4, 5]
+const obj1 = { a: 1, b: 2 };
+const obj2 = { ...obj1, c: 3 }; // { a: 1, b: 2, c: 3 }</code></pre>
+            <p><strong>Rest parameter:</strong> Collects an indefinite number of arguments into an array.</p>
+            <pre><code>function sum(...numbers) {
+  return numbers.reduce((acc, curr) => acc + curr, 0);
+}
+console.log(sum(1, 2, 3, 4)); // 10</code></pre>
+
+            <h3>6. Classes</h3>
+            <p>Syntactic sugar over JavaScript's prototype-based inheritance, providing a cleaner way to create objects and handle inheritance.</p>
+            <pre><code>class Person {
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
+  }
+
+  greet() {
+    return `Hello, my name is ${this.name}.`;
+  }
+}
+
+const p1 = new Person("Charlie", 25);
+console.log(p1.greet());</code></pre>
+
+            <h3>7. Modules (<code>import</code> and <code>export</code>)</h3>
+            <p>Native support for modularizing JavaScript code, allowing you to organize code into separate files and import/export functionality. (Requires a server environment or specific browser settings to run directly).</p>
+            <pre><code>// math.js
+export const add = (a, b) => a + b;
+
+// main.js
+import { add } from './math.js';
+console.log(add(10, 5));</code></pre>
+
+            <h3>8. Default Parameters</h3>
+            <p>Allows function parameters to be initialized with default values if no value or <code>undefined</code> is passed.</p>
+            <pre><code>function sayHello(name = "Guest") {
+  console.log(`Hello, ${name}!`);
+}
+sayHello();        // Hello, Guest!
+sayHello("David"); // Hello, David!</code></pre>
+        </section>
+
+        <section>
+            <h2>Interactive Example:</h2>
+            <button id="demonstrateButton">Demonstrate ES6 Features</button>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 ES6 Features</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

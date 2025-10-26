@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01 Introduction to JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>01 Introduction to JavaScript</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>What is JavaScript?</h2>
+            <p>JavaScript is a lightweight, interpreted, or just-in-time compiled programming language with first-class functions. It's primarily known as the scripting language for Web pages, but it's also used in many non-browser environments like Node.js. It's a multi-paradigm language, supporting event-driven, functional, and imperative programming styles.</p>
+            <ul>
+                <li><strong>The Language of the Web:</strong> Along with HTML and CSS, JavaScript is one of the three core technologies of the World Wide Web. HTML structures content, CSS styles it, and JavaScript makes it interactive.</li>
+                <li><strong>Client-Side Scripting:</strong> Traditionally, JavaScript runs in the user's web browser (client-side), enabling dynamic and interactive web pages.</li>
+                <li><strong>Server-Side Scripting:</strong> With Node.js, JavaScript can also run on the server (server-side), allowing for full-stack JavaScript development.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>What JavaScript Can Do:</h2>
+            <ul>
+                <li><strong>Dynamic Content:</strong> Update HTML and CSS, react to user actions, and manipulate the DOM (Document Object Model).</li>
+                <li><strong>Data Validation:</strong> Validate user input before sending it to the server.</li>
+                <li><strong>Animations and Effects:</strong> Create interactive maps, animated graphics, and other visual effects.</li>
+                <li><strong>Load Data:</strong> Fetch data from remote servers (APIs) without reloading the page.</li>
+                <li><strong>Games:</strong> Develop browser-based games.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>How to Include JavaScript:</h2>
+            <p>There are several ways to include JavaScript in an HTML document. The recommended approach for maintainability and separation of concerns is external JavaScript.</p>
+
+            <h3>1. Inline JavaScript (Generally Discouraged)</h3>
+            <p>Directly within HTML tags. Click the button below to see an example:</p>
+            <button onclick="alert('Hello from inline JavaScript!')">Click Me (Inline)</button>
+
+            <h3>2. Internal JavaScript</h3>
+            <p>Within <code>&lt;script&gt;</code> tags directly in the HTML document. Check your browser's developer console for output from an internal script.</p>
+            <script>
+                console.log("Hello from internal JavaScript!");
+            </script>
+
+            <h3>3. External JavaScript (Recommended)</h3>
+            <p>In a separate <code>.js</code> file, linked using the <code>&lt;script src="..."&gt;&lt;/script&gt;</code> tag. This page uses an external script. Click the button below to see it in action:</p>
+            <button id="externalJsButton">Click Me (External JS)</button>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 JavaScript Introduction</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

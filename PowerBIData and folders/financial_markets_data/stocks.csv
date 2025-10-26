@@ -1,0 +1,101 @@
+StockID,Ticker,CompanyName,Industry,Exchange
+1,IJWS,Henry LLC,Energy,TSE
+2,TQKJ,"Chase, Pearson and Rodriguez",Healthcare,NASDAQ
+3,JLS,Rodriguez and Sons,Automotive,NYSE
+4,TPBXV,Newman Ltd,Healthcare,LSE
+5,WST,Brown-Coleman,Automotive,NYSE
+6,KEVO,"Jimenez, Clark and Wong",Finance,LSE
+7,NMTU,Stewart and Sons,Healthcare,NASDAQ
+8,HVJ,Moreno Ltd,Finance,NASDAQ
+9,AXFV,"Quinn, Massey and Carter",Automotive,TSE
+10,LTI,Hill-Bennett,Finance,TSE
+11,KRR,"Rogers, Brown and Barton",Technology,LSE
+12,LPZ,Peck Inc,Technology,NASDAQ
+13,HMJOY,Macias LLC,Technology,LSE
+14,ALU,Wells-Munoz,Technology,NASDAQ
+15,WXHOV,Smith-Powers,Consumer Goods,NASDAQ
+16,DRR,"Moore, Thompson and Kim",Finance,NYSE
+17,ADM,Alvarez-Beltran,Consumer Goods,NASDAQ
+18,RYZ,Campbell-Blake,Energy,TSE
+19,YUW,"Rodriguez, Carter and Santos",Technology,TSE
+20,REXJQ,Robinson-Cox,Technology,TSE
+21,VGDF,Horn Group,Energy,NYSE
+22,LDKTI,Arnold and Sons,Telecommunications,NYSE
+23,CLVUF,Mitchell-Lee,Finance,LSE
+24,MLWMD,Bradley Group,Consumer Goods,NYSE
+25,BQXQN,Ward-Bowen,Energy,LSE
+26,ZYB,Tate-Miller,Healthcare,NASDAQ
+27,SCVL,Kent-Johnson,Telecommunications,NASDAQ
+28,PRCCY,Nichols PLC,Consumer Goods,LSE
+29,ZITLX,Chapman and Sons,Technology,NASDAQ
+30,EJS,Evans Ltd,Healthcare,LSE
+31,VCS,Arnold PLC,Consumer Goods,TSE
+32,QHCS,Ayala LLC,Telecommunications,LSE
+33,NKFX,Jackson Group,Technology,NYSE
+34,BJVY,Molina LLC,Technology,TSE
+35,HQLO,"Lopez, Hoover and Turner",Telecommunications,NYSE
+36,TBBP,Harris-Hawkins,Automotive,NASDAQ
+37,ZFO,"Hayes, Cook and Gross",Consumer Goods,NYSE
+38,RQL,"Hudson, Thornton and Jones",Telecommunications,TSE
+39,ACI,Meyers-White,Automotive,NASDAQ
+40,RSTU,Fischer-Phillips,Automotive,NYSE
+41,NQK,Sanford Ltd,Energy,TSE
+42,WJEDI,"Bennett, Brown and Diaz",Technology,NYSE
+43,BOY,Davis-Navarro,Finance,LSE
+44,STR,"Bauer, Scott and Short",Automotive,NASDAQ
+45,OGGDG,Mcguire-Lucas,Technology,NYSE
+46,RDR,Frazier-Kelly,Healthcare,NASDAQ
+47,GZDLH,Fitzgerald PLC,Consumer Goods,TSE
+48,AESXB,Smith LLC,Healthcare,NYSE
+49,RRCS,"Cox, Schmidt and Horton",Finance,TSE
+50,TCWXI,"Young, Jackson and Morales",Finance,NASDAQ
+51,RWGOF,Henderson-Wright,Telecommunications,TSE
+52,OBGL,Park-Sanders,Energy,NASDAQ
+53,PTJ,Armstrong and Sons,Consumer Goods,TSE
+54,HYI,Morgan-Bell,Automotive,LSE
+55,XEKOJ,"Cox, Smith and Foley",Telecommunications,LSE
+56,EKP,Munoz Group,Finance,NASDAQ
+57,IUMV,Berry-Russell,Automotive,TSE
+58,KXXB,Brown-Carlson,Finance,NASDAQ
+59,IQZM,"Elliott, Carroll and Sharp",Technology,NASDAQ
+60,YBCIP,Williams-Cunningham,Energy,TSE
+61,FJAJ,Mays-Escobar,Healthcare,LSE
+62,ZHH,Oconnell-Thompson,Consumer Goods,TSE
+63,HGSSA,Harris LLC,Energy,NYSE
+64,XIS,"Wallace, Peters and Garrison",Finance,LSE
+65,MPOV,"Taylor, Larson and Sanchez",Consumer Goods,TSE
+66,JGHQ,Clay-Singleton,Technology,LSE
+67,MJFK,English-Lee,Telecommunications,NASDAQ
+68,XNI,Lynch-Lopez,Consumer Goods,NYSE
+69,LFXLX,Lawson Inc,Healthcare,NYSE
+70,ANNVU,Walker Inc,Energy,NASDAQ
+71,DEXY,Sawyer-Foster,Energy,TSE
+72,HJC,"Johnston, Delacruz and Castillo",Healthcare,NYSE
+73,RPFJC,Webster Group,Finance,LSE
+74,LAM,Booth Ltd,Telecommunications,LSE
+75,NNY,Lewis-Miller,Finance,NASDAQ
+76,HASUJ,"Miranda, Green and Rogers",Automotive,TSE
+77,AEB,Bell and Sons,Energy,NASDAQ
+78,TUD,Williams-Hurley,Consumer Goods,NYSE
+79,SXN,Clark LLC,Telecommunications,NYSE
+80,NEGZO,Cooke-Davis,Technology,NYSE
+81,ENNB,Cruz LLC,Energy,LSE
+82,KZNBE,Gonzalez Group,Automotive,TSE
+83,ILUZR,Arroyo-Hall,Energy,NYSE
+84,ZCF,"Hernandez, Bowers and Bentley",Energy,LSE
+85,EAK,"Clayton, Smith and Wheeler",Technology,NASDAQ
+86,XNQS,Ramos-Santiago,Automotive,NYSE
+87,FVLS,Hawkins-Young,Technology,TSE
+88,WBYU,Smith and Sons,Consumer Goods,NASDAQ
+89,SFRC,"Paul, Khan and Flowers",Consumer Goods,LSE
+90,OACDV,Peterson and Sons,Finance,NYSE
+91,SXACI,Mckinney-Woodard,Energy,LSE
+92,VJDCV,Henry-Kline,Energy,TSE
+93,YZMZM,"Hernandez, Lyons and Pacheco",Energy,NYSE
+94,PCTN,Summers PLC,Consumer Goods,LSE
+95,ZFPN,Lee and Sons,Finance,TSE
+96,YRQRA,"Ferguson, Alvarez and Hall",Automotive,TSE
+97,CIQ,Bird-Thompson,Telecommunications,NYSE
+98,CDD,"Jefferson, Johnson and Lang",Technology,LSE
+99,FUB,"Hunt, Pena and Owens",Consumer Goods,LSE
+100,NKYOF,Ponce-Phillips,Healthcare,TSE

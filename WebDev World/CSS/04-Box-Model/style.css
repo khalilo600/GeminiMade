@@ -1,0 +1,109 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section h2 {
+    color: #3498db;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+.box {
+    width: 200px;
+    height: 100px;
+    background-color: #a2d2ff;
+    color: #0056b3;
+    text-align: center;
+    margin: 20px auto;
+    padding: 10px;
+    border: 2px solid #007bff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 5px;
+}
+
+.content-box {
+    /* box-sizing: content-box; is default */
+    padding: 20px; /* Adds to width/height */
+    border: 5px solid #28a745; /* Adds to width/height */
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.border-box {
+    box-sizing: border-box; /* Padding and border included in width/height */
+    padding: 20px;
+    border: 5px solid #dc3545;
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.individual-properties {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.margin-example {
+    background-color: #ffc107;
+    padding: 10px;
+    margin: 30px; /* Outer space */
+    border: 2px dashed #e0a800;
+    color: #856404;
+}
+
+.border-example {
+    background-color: #17a2b8;
+    padding: 10px;
+    border: 5px solid #138496; /* Border */
+    color: white;
+}
+
+.padding-example {
+    background-color: #6f42c1;
+    padding: 20px; /* Inner space */
+    border: 2px solid #5a2d9e;
+    color: white;
+}
+
+.content-example {
+    background-color: #e83e8c;
+    padding: 15px;
+    color: white;
+    border: 2px solid #d63384;
+}

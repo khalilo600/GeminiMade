@@ -1,0 +1,140 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+h1 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section h2 {
+    color: #0056b3;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+/* Element Selector */
+p {
+    background-color: #e9ecef;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left: 5px solid #007bff;
+}
+
+/* Class Selector */
+.my-class {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left: 5px solid #28a745;
+}
+
+/* ID Selector */
+#my-id {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left: 5px solid #ffc107;
+    display: block; /* Span is inline by default, make it block to see padding/margin */
+}
+
+/* Attribute Selectors */
+input[type="text"] {
+    border: 2px solid #17a2b8;
+    padding: 8px;
+    margin-right: 10px;
+}
+
+input[type="email"] {
+    border: 2px solid #dc3545;
+    padding: 8px;
+}
+
+a[target="_blank"] {
+    color: #6f42c1;
+    font-weight: bold;
+}
+
+/* Descendant Combinator (space) */
+.parent p {
+    background-color: #e0f7fa;
+    color: #006064;
+    border-left-color: #00bcd4;
+}
+
+.parent span {
+    font-style: italic;
+    color: #00838f;
+}
+
+/* Child Combinator (>) */
+.parent-child > p {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border-left-color: #4caf50;
+}
+
+.parent-child > span {
+    font-weight: bold;
+    color: #388e3c;
+}
+
+/* Adjacent Sibling Combinator (+) */
+.sibling-example h3 + p {
+    background-color: #ffe0b2;
+    color: #e65100;
+    border-left-color: #ff9800;
+}
+
+/* General Sibling Combinator (~) */
+.sibling-example p ~ p {
+    background-color: #fce4ec;
+    color: #ad1457;
+    border-left-color: #e91e63;
+}
+
+.sibling-example p ~ span {
+    background-color: #e3f2fd;
+    color: #1565c0;
+    border-left-color: #2196f3;
+    display: inline-block;
+    padding: 5px;
+    margin: 5px 0;
+}
+
+.sibling-example div {
+    background-color: #f3e5f5;
+    color: #6a1b9a;
+    border-left-color: #9c27b0;
+    padding: 10px;
+    margin-top: 10px;
+}

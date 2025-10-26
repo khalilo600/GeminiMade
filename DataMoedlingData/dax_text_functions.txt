@@ -1,0 +1,78 @@
+-- DAX Text Functions Examples
+
+-- 1. LEN(<text>)
+-- Purpose: Returns the number of characters in a text string.
+-- Example: Get the length of product names.
+-- Calculated Column in 'Products' table:
+-- Product Name Length = LEN(Products[ProductName])
+
+-- 2. LEFT(<text>, <num_chars>)
+-- Purpose: Returns the specified number of characters from the beginning of a text string.
+-- Example: Get the first 3 characters of product names.
+-- Calculated Column in 'Products' table:
+-- Product Name Prefix = LEFT(Products[ProductName], 3)
+
+-- 3. RIGHT(<text>, <num_chars>)
+-- Purpose: Returns the specified number of characters from the end of a text string.
+-- Example: Get the last 4 characters of customer emails.
+-- Calculated Column in 'Customers' table:
+-- Email Suffix = RIGHT(Customers[Email], 4)
+
+-- 4. MID(<text>, <start_position>, <num_chars>)
+-- Purpose: Returns a string of characters from the middle of a text string, given a starting position and length.
+-- Example: Get the first initial of the customer's first name.
+-- Calculated Column in 'Customers' table:
+-- First Initial = MID(Customers[FirstName], 1, 1)
+
+-- 5. CONCATENATE(<text1>, <text2>) or using '&' operator
+-- Purpose: Joins two text strings into one. The '&' operator is generally preferred for readability and chaining multiple strings.
+-- Example: Create a full name for customers.
+-- Calculated Column in 'Customers' table:
+-- Full Name = Customers[FirstName] & " " & Customers[LastName]
+
+-- 6. REPLACE(<text>, <start_num>, <num_chars>, <new_text>)
+-- Purpose: Replaces part of a text string, specified by the number of characters, with a different text string.
+-- Example: Mask part of the Email address for privacy.
+-- Calculated Column in 'Customers' table:
+-- Masked Email =
+-- VAR AtPos = FIND("@", Customers[Email], 1, 0)
+-- RETURN
+--     IF(
+--         AtPos > 0,
+--         REPLACE(Customers[Email], AtPos + 1, LEN(Customers[Email]) - AtPos, "***.com"),
+--         Customers[Email]
+--     )
+
+-- 7. SEARCH(<find_text>, <within_text>, [<start_position>], [<not_found_value>])
+-- Purpose: Returns the starting position of one text string within another text string. It is case-insensitive and returns a blank if the text is not found.
+-- Example: Identify products whose names contain "Book" (regardless of case).
+-- Calculated Column in 'Products' table:
+-- Contains "Book" =
+-- IF(
+--     SEARCH("book", Products[ProductName], 1, 0) > 0,
+--     "Yes",
+--     "No"
+-- )
+
+-- 8. FIND(<find_text>, <within_text>, [<start_position>], [<not_found_value>])
+-- Purpose: Similar to SEARCH, but FIND is case-sensitive. It returns the starting position of one text string within another.
+-- Example: Find products with "Electronics" (exact case) in their category.
+-- Calculated Column in 'Products' table:
+-- Category is "Electronics" =
+-- IF(
+--     FIND("Electronics", Products[Category], 1, 0) > 0,
+--     "Yes",
+--     "No"
+-- )
+
+-- 9. TRIM(<text>)
+-- Purpose: Removes all spaces from a text string except for single spaces between words. Useful for cleaning up data entry errors.
+-- Example: Clean up product names from extraneous spaces.
+-- Calculated Column in 'Products' table:
+-- Cleaned Product Name = TRIM(Products[ProductName])
+
+-- 10. UPPER(<text>) / LOWER(<text>)
+-- Purpose: Converts a text string to all uppercase or all lowercase letters.
+-- Example: Convert product names to uppercase.
+-- Calculated Column in 'Products' table:
+-- Product Name Upper = UPPER(Products[ProductName])

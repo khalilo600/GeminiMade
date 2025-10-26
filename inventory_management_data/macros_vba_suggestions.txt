@@ -1,0 +1,128 @@
+### Inventory Management System - Macros/VBA Suggestions
+
+1.  **Update Inventory (Example: After Order is Shipped)**
+    *   **Location:** `Orders` Form.
+    *   **Method:** On `AfterUpdate` event of the `Status` field (when it changes to "Shipped").
+    *   **VBA Code:**
+        ```vba
+        Private Sub Status_AfterUpdate()
+            If Me.Status = "Shipped" Then
+                Dim db As DAO.Database
+                Dim rsOrderItems As DAO.Recordset
+                Dim rsInventory As DAO.Recordset
+                Dim lngProductID As Long
+                Dim intQuantityOrdered As Integer
+                Dim lngWarehouseID As Long ' Assuming a default warehouse for outgoing shipments or determined by logic
+
+                Set db = CurrentDb
+                ' Get all items for the current order
+                Set rsOrderItems = db.OpenRecordset("SELECT ProductID, Quantity FROM OrderItems WHERE OrderID = " & Me.OrderID, dbOpenDynaset)
+
+                If Not rsOrderItems.EOF Then
+                    rsOrderItems.MoveFirst
+                    Do While Not rsOrderItems.EOF
+                        lngProductID = rsOrderItems!ProductID
+                        intQuantityOrdered = rsOrderItems!Quantity
+
+                        ' Assuming a single warehouse for simplicity, or add logic to select warehouse
+                        ' For a real system, you'd need to determine which warehouse the stock came from.
+                        ' For this example, let's assume WarehouseID 1 for outgoing.
+                        lngWarehouseID = 1 ' Placeholder: Replace with actual logic to determine warehouse
+
+                        ' Update inventory for the product in the specified warehouse
+                        Set rsInventory = db.OpenRecordset("SELECT Quantity FROM Inventory WHERE ProductID = " & lngProductID & " AND WarehouseID = " & lngWarehouseID, dbOpenDynaset)
+                        If Not rsInventory.EOF Then
+                            rsInventory.Edit
+                            rsInventory!Quantity = rsInventory!Quantity - intQuantityOrdered
+                            rsInventory.Update
+                        Else
+                            MsgBox "Inventory record not found for ProductID " & lngProductID & " in WarehouseID " & lngWarehouseID, vbExclamation
+                        End If
+                        rsInventory.Close
+                        rsOrderItems.MoveNext
+                    Loop
+                End If
+
+                rsOrderItems.Close
+                Set rsOrderItems = Nothing
+                Set rsInventory = Nothing
+                Set db = Nothing
+                MsgBox "Inventory updated for OrderID " & Me.OrderID, vbInformation
+            End If
+        End Sub
+        ```
+    *   **Note:** A similar logic would be applied for "New Stock Received" (e.g., via a `PurchaseOrders` form, updating `Inventory!Quantity` by adding).
+
+2.  **Calculate Order Total (Example: Orders Form)**
+    *   **Location:** `Orders` Form.
+    *   **Method:** Add a Command Button named `cmdCalculateTotal` or use `AfterUpdate` events of the `OrderItems` subform.
+    *   **VBA Code (Function to be called):**
+        ```vba
+        Public Function CalculateOrderTotal(OrderID As Long) As Currency
+            Dim db As DAO.Database
+            Dim rs As DAO.Recordset
+            Dim curTotal As Currency
+
+            Set db = CurrentDb
+            Set rs = db.OpenRecordset("SELECT Quantity, UnitPrice FROM OrderItems WHERE OrderID = " & OrderID, dbOpenSnapshot)
+
+            curTotal = 0
+            If Not rs.EOF Then
+                rs.MoveFirst
+                Do While Not rs.EOF
+                    curTotal = curTotal + (rs!Quantity * rs!UnitPrice)
+                    rs.MoveNext
+                Loop
+            End If
+
+            rs.Close
+            Set rs = Nothing
+            Set db = Nothing
+
+            CalculateOrderTotal = curTotal
+        End Function
+        ```
+    *   **On Click Event of `cmdCalculateTotal` on `Orders` Form:**
+        ```vba
+        Private Sub cmdCalculateTotal_Click()
+            Me.TotalAmount = CalculateOrderTotal(Me.OrderID)
+            Me.Dirty = False ' Save changes
+        End Sub
+        ```
+    *   **On AfterUpdate Event of `OrderItems` Subform (to update total dynamically):**
+        ```vba
+        ' In the code module of the Orders form
+        Private Sub OrderItems_AfterUpdate() ' Assuming OrderItems is the name of your subform control
+            Me.TotalAmount = CalculateOrderTotal(Me.OrderID)
+            Me.Dirty = False
+        End Sub
+        ```
+
+3.  **Search Functionality (Example: Products Form - Search by ProductName)**
+    *   **Location:** `Products` Form.
+    *   **Method:** Add a Text Box named `txtSearchProduct` and a Command Button named `cmdSearch`.
+    *   **On Click Event of `cmdSearch` (VBA):**
+        ```vba
+        Private Sub cmdSearch_Click()
+            Dim strSearch As String
+            strSearch = Me.txtSearchProduct.Value
+
+            If Not IsNull(strSearch) And strSearch <> "" Then
+                Me.Filter = "ProductName Like '*" & strSearch & "*'"
+                Me.FilterOn = True
+            Else
+                Me.FilterOn = False ' Clear filter if search box is empty
+            End If
+        End Sub
+        ```
+    *   **On Change Event of `txtSearchProduct` (Optional, for dynamic search):**
+        ```vba
+        Private Sub txtSearchProduct_Change()
+            If Not IsNull(Me.txtSearchProduct.Value) And Me.txtSearchProduct.Value <> "" Then
+                Me.Filter = "ProductName Like '*" & Me.txtSearchProduct.Value & "*'"
+                Me.FilterOn = True
+            Else
+                Me.FilterOn = False
+            End If
+        End Sub
+        ```

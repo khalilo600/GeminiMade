@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>06 Scope and Closures</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>06 Scope and Closures</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to Scope and Closures</h2>
+            <p>Scope in JavaScript determines the accessibility of variables, objects, and functions from different parts of the code. Closures are a powerful feature that allows a function to remember and access its lexical scope even when that function is executed outside its lexical scope.</p>
+        </section>
+
+        <section>
+            <h2>Scope:</h2>
+            <p>JavaScript has different types of scope:</p>
+
+            <h3>1. Global Scope</h3>
+            <p>Variables declared outside any function or block have global scope. They can be accessed from anywhere in the code.</p>
+            <pre><code>const globalVar = "I am global";
+
+function accessGlobal() {
+  console.log(globalVar); // Accessible here
+}
+accessGlobal();
+console.log(globalVar); // Accessible here</code></pre>
+
+            <h3>2. Function/Local Scope</h3>
+            <p>Variables declared inside a function are locally scoped and can only be accessed within that function.</p>
+            <pre><code>function localScopeExample() {
+  const localVar = "I am local to the function";
+  console.log(localVar);
+}
+localScopeExample();
+// console.log(localVar); // Error: localVar is not defined</code></pre>
+
+            <h3>3. Block Scope (with <code>let</code> and <code>const</code> - ES6+)</h3>
+            <p>Variables declared with <code>let</code> and <code>const</code> inside a block <code>{}</code> (like an <code>if</code> statement or <code>for</code> loop) are block-scoped. They are not accessible outside that block.</p>
+            <pre><code>if (true) {
+  let blockVar = "I am block-scoped";
+  console.log(blockVar);
+}
+// console.log(blockVar); // Error: blockVar is not defined</code></pre>
+
+            <h3>4. Lexical Scope</h3>
+            <p>The ability of a function scope to access variables from the parent scope (where the function was defined). This is also known as Static Scope.</p>
+        </section>
+
+        <section>
+            <h2>Closures:</h2>
+            <p>A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In simpler terms, a closure gives you access to an outer function's scope from an inner function.</p>
+
+            <h3>How Closures Work:</h3>
+            <pre><code>function makeAdder(x) {
+  return function(y) {
+    return x + y;
+  };
+}
+
+const add5 = makeAdder(5);
+const add10 = makeAdder(10);
+
+console.log(add5(2));  // Output: 7 (5 + 2)
+console.log(add10(2)); // Output: 12 (10 + 2)</code></pre>
+
+            <h3>Practical Applications of Closures:</h3>
+            <pre><code>function createCounter() {
+  let count = 0; // This 'count' is captured by the closure
+  return {
+    increment: function() {
+      count++;
+      return count;
+    },
+    decrement: function() {
+      count--;
+      return count;
+    },
+    getCount: function() {
+      return count;
+    }
+  };
+}
+
+const counter = createCounter();
+console.log(counter.increment()); // 1
+console.log(counter.increment()); // 2
+console.log(counter.getCount());  // 2
+console.log(counter.decrement()); // 1
+// console.log(count); // Error: count is not defined outside the closure</code></pre>
+        </section>
+
+        <section>
+            <h2>Interactive Example:</h2>
+            <button id="demonstrateButton">Demonstrate Scope & Closures</button>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Scope and Closures</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1673 @@
+What is DAX?
+
+DAX stands for Data Analysis Expressions.
+
+Think of it like the formulas you use in Excel, but on steroids, specifically for analyzing data in Power BI.
+
+In simple terms, DAX is a language that lets you:
+
+1.  **Create New Data from Your Existing Data:** You can add new calculated columns to your tables.
+    *   **Example:** Imagine you have a "Sales" table with "Quantity" and "Price" columns. You can create a new column called "Total Sale" by writing a DAX formula like `[Quantity] * [Price]`.
+
+2.  **Perform Calculations (Measures):** You can create calculations that summarize your data. These are called measures.
+    *   **Example:** You could create a measure called "Total Revenue" with the DAX formula `SUM(Sales[Total Sale])`. You can then use this "Total Revenue" measure in your charts and reports to show the overall revenue.
+
+So, DAX is the tool you use in Power BI to ask complex questions about your data and create more insightful analysis. It's what turns your raw data into business intelligence.
+
+---
+
+## DAX Operators with Examples
+
+DAX operators are symbols used to perform calculations, comparisons, and logical operations. Here are the main types:
+
+### 1. Arithmetic Operators
+Used for mathematical calculations.
+
+| Operator | Name           | Example                      | Description                               |
+| :------- | :------------- | :--------------------------- | :---------------------------------------- |
+| `+`      | Addition       | `[Sales] + [Tax]`            | Adds two numbers.                         |
+| `-`      | Subtraction    | `[Revenue] - [Cost]`         | Subtracts one number from another.        |
+| `*`      | Multiplication | `[Quantity] * [Unit Price]`  | Multiplies two numbers.                   |
+| `/`      | Division       | `[Profit] / [Sales]`         | Divides one number by another.            |
+| `^`      | Exponentiation | `[Side] ^ 2`                 | Raises a number to the power of another.  |
+
+### 2. Comparison Operators
+Used to compare two values. They return a TRUE or FALSE result.
+
+| Operator | Name                     | Example                       | Description                                  |
+| :------- | :----------------------- | :---------------------------- | :------------------------------------------- |
+| `=`      | Equal to                 | `[Country] = "Canada"`        | Checks if two values are equal.              |
+| `>`      | Greater than             | `[SalesAmount] > 1000`        | Checks if the first value is greater.        |
+| `<`      | Less than                | `[Inventory] < 100`           | Checks if the first value is smaller.        |
+| `>=`     | Greater than or equal to | `[Age] >= 18`                 | Checks if the first value is greater or equal. |
+| `<=`     | Less than or equal to    | `[Discount] <= 0.2`           | Checks if the first value is smaller or equal. |
+| `<>`     | Not equal to             | `[Status] <> "Completed"`     | Checks if two values are not equal.          |
+
+### 3. Text Concatenation Operator
+Used to join strings of text.
+
+| Operator | Name           | Example                         | Description                               |
+| :------- | :------------- | :------------------------------ | :---------------------------------------- |
+| `&`      | Concatenate    | `[FirstName] & " " & [LastName]`| Joins two or more text strings into one.  |
+
+### 4. Logical Operators
+Used to combine multiple conditions.
+
+| Operator | Name      | Example                                          | Description                                                                        |
+| :------- | :-------- | :----------------------------------------------- | :--------------------------------------------------------------------------------- |
+| `&&`     | AND       | `[SalesAmount] > 1000 && [Region] = "West"`      | Returns TRUE if **both** conditions are true.                                      |
+| `||`     | OR        | `[City] = "Seattle" || [City] = "Portland"`      | Returns TRUE if **either** condition is true.                                      |
+| `NOT()`  | NOT       | `NOT([IsOnSale])`                                | Reverses the logical value (TRUE becomes FALSE, FALSE becomes TRUE).               |
+| `IN`     | IN        | `[ProductColor] IN {"Red", "Green", "Blue"}`     | Returns TRUE if the value exists in the provided list.                             |
+
+---
+
+## Applying DAX Operators to Your `sales_data.csv` Data
+
+Here’s how you can use DAX to add valuable insights to your sales data in Power BI.
+
+First, import `sales_data.csv` into Power BI. Then, you can create the following **Calculated Columns** and **Measures**.
+
+### 1. Create Calculated Columns
+
+A calculated column adds a new column to your table. You can create one by going to the **Data view** in Power BI, selecting your `sales_data` table, and clicking **New Column**.
+
+#### **Example 1: Total Sale Amount (Arithmetic Operator `*`)**
+
+This column will calculate the total for each order.
+
+*   **DAX Formula:**
+    ```dax
+    Total Sale = [Quantity] * [Price]
+    ```
+*   **Operator Used:** `*` (Multiplication) to multiply the quantity of items by their price.
+
+#### **Example 2: Sale Priority (Comparison `>` and Logical `IF`)**
+
+This column will categorize each sale as "High Priority" if the total sale amount is over $500.
+
+*   **DAX Formula:**
+    ```dax
+    Sale Priority = IF([Total Sale] > 500, "High Priority", "Standard")
+    ```
+*   **Operators Used:**
+    *   `>` (Greater Than) to check if the `Total Sale` is more than 500.
+    *   The `IF` function uses this logical comparison to return a text result.
+
+### 2. Create Measures
+
+A measure is a calculation that is used for aggregation in your reports (like in charts and cards). You can create one by going to the **Report view**, selecting your table, and clicking **New Measure**.
+
+#### **Example 3: Total Revenue (Aggregation)**
+
+This measure calculates the sum of all sales.
+
+*   **DAX Formula:**
+    ```dax
+    Total Revenue = SUM(sales_data[Total Sale])
+    ```
+*   **Function Used:** `SUM` to add up all the values in our new `Total Sale` column.
+
+#### **Example 4: Electronics Revenue (Comparison `=` and Logical `&&`)**
+
+This measure calculates the total revenue for only the "Electronics" category.
+
+*   **DAX Formula:**
+    ```dax
+    Electronics Revenue = CALCULATE(
+        [Total Revenue],
+        sales_data[Category] = "Electronics"
+    )
+    ```
+*   **Operators Used:**
+    *   `=` (Equal To) to filter for the "Electronics" category.
+    *   The `CALCULATE` function modifies the context of the calculation.
+
+#### **Example 5: Non-Accessory Revenue (Comparison `<>`)**
+
+This measure calculates revenue from all categories that are not "Accessories".
+
+*   **DAX Formula:**
+    ```dax
+    Non-Accessory Revenue = CALCULATE(
+        [Total Revenue],
+        sales_data[Category] <> "Accessories"
+    )
+    ```
+*   **Operator Used:** `<>` (Not Equal To) to exclude the "Accessories" category.
+
+#### **Example 6: Furniture & Accessories Revenue (Logical `||` or `IN`)**
+
+This measure calculates the total revenue from both the "Furniture" and "Accessories" categories.
+
+*   **DAX Formula (using OR):**
+    ```dax
+    Furniture & Accessories Revenue = CALCULATE(
+        [Total Revenue],
+        sales_data[Category] = "Furniture" || sales_data[Category] = "Accessories"
+    )
+    ```
+*   **DAX Formula (using IN):**
+    ```dax
+    Furniture & Accessories Revenue (using IN) = CALCULATE(
+        [Total Revenue],
+        sales_data[Category] IN {"Furniture", "Accessories"}
+    )
+    ```
+*   **Operators Used:**
+    *   `||` (OR) to check for either category.
+    *   `IN` to check if the category is within the specified list.
+
+---
+
+## A Deeper Look at the `IN` Operator
+
+The `IN` operator simplifies your formulas by checking if a value is present within a specified list of values. It's a more readable and efficient alternative to using multiple `OR` (`||`) conditions.
+
+**Syntax:**
+`<column> IN {<value1>, <value2>, ...}`
+
+### Example: Calculating Revenue from Specific Products
+
+Let's say you want to create a measure that calculates the total revenue from sales of "Laptops" and "Standing Desks".
+
+#### The Long Way (using `||` OR)
+
+You could write the formula like this:
+
+```dax
+Revenue (Laptops & Desks) =
+CALCULATE(
+    [Total Revenue],
+    sales_data[Product] = "Laptop" || sales_data[Product] = "Standing Desk"
+)
+```
+
+This works, but it can get very long if you have more products to check.
+
+#### The Clean Way (using `IN`)
+
+Using the `IN` operator makes the formula much more concise:
+
+```dax
+Revenue (Laptops & Desks) =
+CALCULATE(
+    [Total Revenue],
+    sales_data[Product] IN {"Laptop", "Standing Desk"}
+)
+```
+
+Both formulas achieve the exact same result, but the version with `IN` is easier to read, write, and maintain, especially when your list of values is long.
+
+---
+
+## What is a Measure?
+
+A **measure** is a formula specifically for creating aggregations in your reports. The key thing to remember is that a measure is **dynamic** and calculates a value based on the context of where it is used (like in a chart or a slicer). It does not add any data to your underlying table.
+
+### Key Characteristics of a Measure:
+
+*   **It's a calculation, not a column.** It doesn't live in a table row-by-row. It's a standalone formula you can use anywhere in your report.
+*   **It's dynamic.** The result changes depending on the filters applied to it. For example, a `Total Revenue` measure will show a different value if you're looking at all sales vs. sales for a single product.
+*   **It aggregates data.** Measures are used to summarize many rows into a single value (e.g., `SUM`, `AVERAGE`, `COUNT`).
+*   **It's efficient.** Because measures are calculated on the fly and don't store data, they don't increase the size of your Power BI file.
+
+### Analogy: A Saved Calculator Formula
+
+Think of a measure as a formula you save in a calculator. For example, you could save a formula called `Calculate Average`. You can then use that saved formula on any set of numbers you want, and it will give you the correct average for that specific set. The formula itself doesn't change, but the result does depending on the numbers you use.
+
+### Example: Creating and Using a Measure
+
+Let's create a simple measure to count the number of orders.
+
+1.  **Create the Measure:** In Power BI, click **New Measure** and enter this formula:
+    ```dax
+    Number of Orders = COUNT(sales_data[OrderID])
+    ```
+
+2.  **Use the Measure:** Now you can drag this `Number of Orders` measure into different visuals:
+    *   **In a Card visual:** It will show the total number of orders in your entire dataset (e.g., `1000`).
+    *   **In a Table visual with "Category":** It will show the number of orders *for each category*.
+        | Category    | Number of Orders |
+        |-------------|------------------|
+        | Electronics | 250              |
+        | Accessories | 500              |
+        | Furniture   | 250              |
+    *   **With a Slicer:** If you add a slicer for "Product" and select "Laptop", the card and table will automatically update to show the number of orders for laptops only.
+
+### Measure vs. Calculated Column: The Core Difference
+
+| Feature             | Measure                                       | Calculated Column                               |
+|---------------------|-----------------------------------------------|-------------------------------------------------|
+| **Purpose**         | To aggregate data for reporting (e.g., `SUM`) | To create a new, static value for each row      |
+| **Evaluation**      | Calculated on the fly (in the report)         | Calculated when the data is loaded or refreshed |
+| **Storage**         | Not stored in the table                       | Stored in the table, increasing file size       |
+| **Row Context**     | Operates on many rows (a filter context)      | Operates on the current row only                |
+| **When to Use**     | For percentages, ratios, and aggregations     | For creating fixed categories or values per row |
+
+**Rule of Thumb:** If you want to see a value in a slicer, or on the axis of a chart, or as a label for a row, you need a **column**. If you want to calculate a summary value to display in the main area of a chart or in a card, you need a **measure**.
+
+---
+
+## What is a Calculated Table?
+
+A **calculated table** is a table that you create with a DAX formula. Unlike imported tables that come from an external source, a calculated table is generated and stored directly within your Power BI model.
+
+You can create one by going to the **Data view** in Power BI and clicking **New Table**.
+
+### When to Use a Calculated Table:
+
+1.  **To Create a Date Table (Most Common Use):** This is essential for time intelligence analysis. A good data model always has a dedicated date table.
+2.  **To Summarize Data:** You can create a new table that is a summarized version of another table. For example, a table showing unique customers and their first purchase date.
+3.  **To Create "Scaffolding" or Helper Tables:** For advanced scenarios, you might need a table of unique values to use as a slicer or filter that isn't directly available in your data.
+
+### Example: Creating a Dynamic Date Table
+
+This is the most important example. A date table allows you to analyze your data by year, quarter, month, etc., and use special time intelligence DAX functions.
+
+Here’s how to create a date table that automatically covers the full range of dates in your `sales_data` table.
+
+1.  **Create the Table:** Click **New Table** and enter the following DAX formula.
+
+    ```dax
+    Dates =
+    ADDCOLUMNS (
+        CALENDAR ( MIN ( sales_data[OrderDate] ), MAX ( sales_data[OrderDate] ) ),
+        "Year", YEAR ( [Date] ),
+        "Quarter", "Q" & FORMAT ( [Date], "q" ),
+        "Month Number", MONTH ( [Date] ),
+        "Month Name", FORMAT ( [Date], "mmmm" )
+    )
+    ```
+
+2.  **Understanding the Formula:**
+    *   `CALENDAR ( MIN ( sales_data[OrderDate] ), MAX ( sales_data[OrderDate] ) )`: This is the core of the formula. It finds the earliest and latest `OrderDate` in your sales table and creates a new, single-column table named `[Date]` containing every single day between them.
+    *   `ADDCOLUMNS(...)`: This function then adds new columns to that base table.
+    *   `"Year", YEAR ( [Date] )`: Creates a column named "Year" by extracting the year from the `[Date]` column.
+    *   `"Month Name", FORMAT ( [Date], "mmmm" )`: Creates a column with the full month name (e.g., "January").
+
+3.  **Mark as Date Table:** After creating the table, right-click on it in the **Fields** pane, select **Mark as date table**, and choose the `[Date]` column. This tells Power BI that this is your official date table.
+
+4.  **Create a Relationship:** Go to the **Model view** and drag the `OrderDate` column from your `sales_data` table onto the `Date` column in your new `Dates` table. This creates a relationship that allows you to filter and analyze your sales data using your new, clean date table.
+
+Now you can use the columns from your `Dates` table (like "Year" or "Month Name") in your charts and slicers to analyze your sales data over time.
+
+---
+
+## The Most Important DAX Function: CALCULATE
+
+`CALCULATE` is the most powerful and flexible function in DAX. It allows you to modify the **filter context** of a measure or expression. In simple terms, it lets you change or override the filters that are being applied to your calculation.
+
+If you have a chart or table, it's already being filtered by the rows, columns, slicers, etc. `CALCULATE` gives you the power to change those filters for a specific measure.
+
+**Syntax:**
+`CALCULATE(<expression>, <filter1>, <filter2>, ...)`
+
+*   **`<expression>`:** The calculation you want to perform. This is usually a measure, like `[Total Revenue]`.
+*   **`<filter>`:** One or more boolean (True/False) expressions that define the new filter context.
+
+### Example 1: Calculating Revenue for a Specific Category
+
+Let's say you have your `[Total Revenue]` measure, but you want to create a new measure that *only* shows the revenue for the "Electronics" category, regardless of any other filters.
+
+*   **DAX Formula:**
+    ```dax
+    Electronics Revenue = CALCULATE(
+        [Total Revenue],
+        sales_data[Category] = "Electronics"
+    )
+    ```
+*   **How it works:** `CALCULATE` takes your base `[Total Revenue]` measure and applies a new filter to it: the `Category` must be "Electronics". This new measure will always show the revenue for electronics, even in a table that is showing all categories.
+
+### Example 2: Overriding Report Filters with `ALL`
+
+This is where `CALCULATE` becomes truly powerful. What if you want to calculate the percentage of total sales for each product? To do that, you need to divide the product's revenue by the *grand total revenue*..
+
+If you put `[Total Revenue]` in a table of products, the filter context for each row is that specific product. So how do you get the grand total for all products on every row? You need to **remove** the product filter. The `ALL` function does exactly that.
+
+1.  **Create a measure for Grand Total Revenue:**
+    ```dax
+    Grand Total Revenue = CALCULATE(
+        [Total Revenue],
+        ALL(sales_data)
+    )
+    ```
+    *   **How it works:** `ALL(sales_data)` creates a filter modifier that removes all filters from the `sales_data` table, allowing your `[Total Revenue]` measure to see the entire table and calculate the grand total.
+
+2.  **Create the Percentage of Total measure:**
+    ```dax
+    % of Grand Total = DIVIDE(
+        [Total Revenue],
+        [Grand Total Revenue]
+    )
+    ```
+    *   **How it works:** The `DIVIDE` function is a safe way to perform division. For each row in your visual (e.g., for each product), this formula divides that product's revenue by the grand total revenue (which is the same for every row), giving you the percentage.
+
+### Example 3: Time Intelligence Calculations
+
+`CALCULATE` is the engine behind all time intelligence functions in DAX. These functions (like `SAMEPERIODLASTYEAR`, `DATESYTD`, etc.) are special filter modifiers that only work inside `CALCULATE`.
+
+Let's say you want to compare the revenue from this year to the revenue from last year. You need the `Dates` table we created earlier for this to work.
+
+*   **DAX Formula:**
+    ```dax
+    Revenue Last Year = CALCULATE(
+        [Total Revenue],
+        SAMEPERIODLASTYEAR(Dates[Date])
+    )
+    ```
+*   **How it works:** `SAMEPERIODLASTYEAR(Dates[Date])` is a function that returns a table of dates shifted back one year. `CALCULATE` uses this table as a filter, telling the `[Total Revenue]` measure to calculate itself for the same period, but in the previous year.
+
+Mastering `CALCULATE` is the key to moving from basic reporting to advanced business analytics in Power BI.
+
+---
+
+## Row Context vs. Filter Context: The Two Worlds of DAX
+
+Understanding **Row Context** and **Filter Context** is fundamental to mastering DAX. These two concepts explain how DAX formulas evaluate and produce results, especially when dealing with measures and calculated columns.
+
+### 1. Row Context
+
+**What it is:** Row context refers to the "current row" being evaluated in a table. When a DAX formula is being calculated for a specific row, that row's values are available to the formula.
+
+**When it applies:**
+*   **Calculated Columns:** When you create a calculated column, the formula is evaluated for *each row* in the table. The row context for that calculation is the current row being processed.
+    *   **Example:** `Total Sale = [Quantity] * [Price]`
+        *   For the first row, `[Quantity]` and `[Price]` refer to the values in the first row.
+        *   For the second row, `[Quantity]` and `[Price]` refer to the values in the second row, and so on.
+*   **Iterator Functions (X-functions):** Functions like `SUMX`, `AVERAGEX`, `MAXX`, `MINX`, `COUNTX`, `FILTER`, `ADDCOLUMNS` explicitly create a row context. They iterate through a table, row by row, evaluating an expression for each row.
+
+**Analogy:** Think of a spreadsheet. When you write a formula in cell `C2` like `=A2*B2` and then drag it down to `C3`, `C4`, etc., each cell's formula is aware of its own row. That's row context.
+
+### 2. Filter Context
+
+**What it is:** Filter context refers to the set of filters being applied to a calculation. These filters come from various sources in your report:
+*   **Slicers:** If you select "Electronics" in a category slicer, that's a filter context.
+*   **Visuals:** If you have a bar chart showing sales by product, each bar represents a filter context for that specific product.
+*   **Rows/Columns in a Table/Matrix:** Each row or column header in a table or matrix visual applies a filter context to the values displayed within it.
+*   **Filters Pane:** Any filters applied here contribute to the filter context.
+*   **DAX Functions:** Functions like `CALCULATE` (which we just discussed) can explicitly modify the filter context.
+
+**When it applies:**
+*   **Measures:** Measures are always evaluated within a filter context. Their result changes dynamically based on the filters applied to the visual or report.
+    *   **Example:** Your `[Total Revenue]` measure (`SUM(sales_data[Total Sale])`) will show a different value if you filter your report by "Laptop" vs. "Monitor". The filter context changes, and the measure recalculates.
+
+**Analogy:** Think of a PivotTable. The values in the PivotTable change based on what you put in the "Rows", "Columns", and "Filters" areas. Those selections define the filter context for the aggregated values.
+
+### The Bridge: Iterator Functions (X-Functions)
+
+Iterator functions (like `SUMX`, `AVERAGEX`, `COUNTX`, `MAXX`, `MINX`) are special because they introduce a **row context** *within* a **filter context**.
+
+They work in two steps:
+1.  **Iteration (Row Context):** They iterate through each row of a specified table. For each row, they evaluate an expression (which operates in row context).
+2.  **Aggregation (Filter Context):** After evaluating the expression for all relevant rows, they perform an aggregation (like summing or averaging) on those results. This final aggregation is then subject to the overall filter context of the visual.
+
+#### Example: `SUMX` to Calculate Total Revenue
+
+Let's revisit calculating `Total Revenue`. Previously, we created a calculated column `[Total Sale] = [Quantity] * [Price]` and then a measure `[Total Revenue] = SUM(sales_data[Total Sale])`.
+
+With `SUMX`, you can do this in a single measure, without needing the calculated column:
+
+*   **DAX Formula:**
+    ```dax
+    Total Revenue (SUMX) = SUMX(
+        sales_data,
+        sales_data[Quantity] * sales_data[Price]
+    )
+    ```
+*   **How it works:**
+    1.  `SUMX` tells DAX to iterate through every row of the `sales_data` table.
+    2.  For *each row* (this is the **row context**), it calculates `sales_data[Quantity] * sales_data[Price]`.
+    3.  After calculating this product for all rows, `SUMX` then sums up all these individual products.
+    4.  This final sum is then displayed, and it will respond to any **filter context** applied to your report (e.g., if you filter by "Electronics", `SUMX` will only iterate through the "Electronics" rows).
+
+#### `SUM` vs. `SUMX`
+
+*   `SUM(Column)`: Aggregates an *existing* column. It operates directly on the values already present in the column, within the current filter context.
+*   `SUMX(Table, Expression)`: Iterates over a *table*, evaluates an *expression* for each row (creating a row context for that expression), and then aggregates the results. This is crucial when you need to perform a calculation *per row* before aggregating.
+
+Understanding these contexts is vital for writing correct and efficient DAX, especially as your models become more complex.
+
+---
+
+## Time Intelligence Functions: Analyzing Data Over Time
+
+Time intelligence functions are a powerful set of DAX functions that allow you to manipulate and compare data across different time periods. They are crucial for common business analysis scenarios like year-over-year growth, month-to-date totals, and moving averages.
+
+**Crucial Prerequisite:** For time intelligence functions to work correctly, you **must** have a properly marked Date Table in your model (like the `Dates` table we created earlier) and an active relationship between your fact table (e.g., `sales_data`) and your Date Table.
+
+All time intelligence functions are essentially filter modifiers that work within the `CALCULATE` function.
+
+Let's use our `[Total Revenue]` measure (`SUM(sales_data[Total Sale])`) as the base for these examples.
+
+### 1. Year-to-Date (YTD), Quarter-to-Date (QTD), Month-to-Date (MTD)
+
+These functions calculate the cumulative total from the beginning of the respective period up to the current date in the filter context.
+
+#### **Example: Total Revenue Year-to-Date (YTD)**
+
+```dax
+Total Revenue YTD = TOTALYTD(
+    [Total Revenue],
+    Dates[Date]
+)
+```
+*   **How it works:** `TOTALYTD` calculates the sum of `[Total Revenue]` from the beginning of the year up to the last date visible in the current filter context.
+
+#### **Example: Total Revenue Quarter-to-Date (QTD)**
+
+```dax
+Total Revenue QTD = TOTALQTD(
+    [Total Revenue],
+    Dates[Date]
+)
+```
+
+#### **Example: Total Revenue Month-to-Date (MTD)**
+
+```dax
+Total Revenue MTD = TOTALMTD(
+    [Total Revenue],
+    Dates[Date]
+)
+```
+
+### 2. Comparing to Previous Periods
+
+These functions allow you to compare the current period's performance with a corresponding previous period.
+
+#### **Example: Total Revenue Same Period Last Year**
+
+```dax
+Total Revenue SPLY = CALCULATE(
+    [Total Revenue],
+    SAMEPERIODLASTYEAR(Dates[Date])
+)
+```
+*   **How it works:** `SAMEPERIODLASTYEAR` shifts the current date context back by exactly one year, allowing `CALCULATE` to compute `[Total Revenue]` for that shifted period.
+
+#### **Example: Total Revenue Previous Month**
+
+```dax
+Total Revenue Previous Month = CALCULATE(
+    [Total Revenue],
+    DATEADD(Dates[Date], -1, MONTH)
+)
+```
+*   **How it works:** `DATEADD` shifts the date context by a specified number of intervals (here, -1 month). This is very flexible for shifting by days, months, quarters, or years.
+
+### 3. Calculating Growth
+
+Once you have current and previous period measures, you can easily calculate growth.
+
+#### **Example: Year-over-Year (YoY) Growth**
+
+```dax
+YoY Revenue Growth = [Total Revenue] - [Total Revenue SPLY]
+```
+
+#### **Example: Year-over-Year (YoY) Growth %**
+
+```dax
+YoY Revenue Growth % = DIVIDE(
+    [YoY Revenue Growth],
+    [Total Revenue SPLY]
+)
+```
+
+### 4. Custom Date Ranges
+
+Sometimes you need to calculate over a specific, custom date range.
+
+#### **Example: Total Revenue for Last 30 Days**
+
+```dax
+Total Revenue Last 30 Days = CALCULATE(
+    [Total Revenue],
+    DATESBETWEEN(
+        Dates[Date],
+        MAX(Dates[Date]) - 30,
+        MAX(Dates[Date])
+    )
+)
+```
+*   **How it works:** `DATESBETWEEN` returns a table of dates between a start and end date. `MAX(Dates[Date])` gets the latest date in the current filter context, and then we subtract 30 days to get the start of our range.
+
+Mastering these time intelligence functions will significantly enhance your ability to create insightful and dynamic reports in Power BI.
+
+---
+
+## Text Functions: Manipulating and Formatting Text Data
+
+Text functions in DAX are used to work with string values. They allow you to extract parts of text, change its case, find specific characters, replace text, and combine strings. These are often used in calculated columns to clean or prepare data for reporting.
+
+Let's look at some common text functions:
+
+### 1. Extracting Substrings
+
+*   **`LEFT(<text>, <num_chars>)`**: Returns the specified number of characters from the beginning of a text string.
+    *   **Example (Calculated Column):** `Product Code = LEFT(sales_data[Product], 3)`
+        *   If `Product` is "Laptop", `Product Code` will be "Lap".
+
+*   **`RIGHT(<text>, <num_chars>)`**: Returns the specified number of characters from the end of a text string.
+    *   **Example (Calculated Column):** `Last 2 Chars = RIGHT(sales_data[Product], 2)`
+        *   If `Product` is "Laptop", `Last 2 Chars` will be "op".
+
+*   **`MID(<text>, <start_position>, <num_chars>)`**: Returns a specified number of characters from a text string, starting at the position you specify.
+    *   **Example (Calculated Column):** `Middle Part = MID(sales_data[Product], 2, 3)`
+        *   If `Product` is "Laptop", `Middle Part` will be "apt".
+
+### 2. Length of Text
+
+*   **`LEN(<text>)`**: Returns the number of characters in a text string.
+    *   **Example (Calculated Column):** `Product Name Length = LEN(sales_data[Product])`
+        *   If `Product` is "Laptop", `Product Name Length` will be 6.
+
+### 3. Changing Case
+
+*   **`UPPER(<text>)`**: Converts a text string to all uppercase letters.
+    *   **Example (Calculated Column):** `Product Upper = UPPER(sales_data[Product])`
+        *   If `Product` is "Laptop", `Product Upper` will be "LAPTOP".
+
+*   **`LOWER(<text>)`**: Converts a text string to all lowercase letters.
+    *   **Example (Calculated Column):** `Product Lower = LOWER(sales_data[Product])`
+        *   If `Product` is "Laptop", `Product Lower` will be "laptop".
+
+*   **`PROPER(<text>)`**: Converts the first letter of each word in a text string to uppercase and the remaining letters to lowercase.
+    *   **Example (Calculated Column):** `Category Proper = PROPER(sales_data[Category])`
+        *   If `Category` is "electronics", `Category Proper` will be "Electronics".
+
+### 4. Finding and Replacing Text
+
+*   **`FIND(<find_text>, <within_text>, [<start_num>], [<not_found_value>])`**: Returns the starting position of one text string within another text string. It is case-sensitive.
+    *   **Example (Calculated Column):** `Position of 'o' = FIND("o", sales_data[Product])`
+        *   If `Product` is "Laptop", `Position of 'o'` will be 4.
+
+*   **`SEARCH(<find_text>, <within_text>, [<start_num>], [<not_found_value>])`**: Similar to `FIND`, but it is not case-sensitive.
+    *   **Example (Calculated Column):** `Position of 'a' (case-insensitive) = SEARCH("a", sales_data[Product])`
+        *   If `Product` is "Laptop", `Position of 'a' (case-insensitive)` will be 2.
+
+*   **`REPLACE(<old_text>, <start_num>, <num_chars>, <new_text>)`**: Replaces part of a text string, based on the number of characters you specify.
+    *   **Example (Calculated Column):** `Replaced Product = REPLACE(sales_data[Product], 1, 3, "XYZ")`
+        *   If `Product` is "Laptop", `Replaced Product` will be "XYZtop".
+
+*   **`SUBSTITUTE(<text>, <old_text>, <new_text>, [<instance_num>])`**: Replaces existing text with new text in a string. It's useful when you want to replace specific text, not just characters at a certain position.
+    *   **Example (Calculated Column):** `Substituted Product = SUBSTITUTE(sales_data[Product], "top", "bottom")`
+        *   If `Product` is "Laptop", `Substituted Product` will be "Labottom".
+
+### 5. Combining Text
+
+*   **`CONCATENATE(<text1>, <text2>)`**: Joins two text strings into one. You can only concatenate two strings at a time. The `&` operator is generally preferred for combining multiple strings.
+    *   **Example (Calculated Column):** `Full Order ID = CONCATENATE("Order-", sales_data[OrderID])`
+        *   If `OrderID` is 1, `Full Order ID` will be "Order-1".
+
+*   **`CONCATENATEX(<table_name>, <expression>, [<delimiter>], [<order_by_expression>], [<order>])`**: Concatenates the result of an expression evaluated for each row in a table. This is an iterator function and is very powerful for creating lists of items.
+    *   **Example (Measure - requires a visual context like Product):**
+        ```dax
+        Products Sold in Order = CONCATENATEX(
+            FILTER(sales_data, sales_data[OrderID] = MAX(sales_data[OrderID])),
+            sales_data[Product],
+            ", "
+        )
+        ```
+        *   This measure would list all products within a given order, separated by a comma.
+
+### 6. Cleaning Text
+
+*   **`TRIM(<text>)`**: Removes all spaces from a text string except for single spaces between words.
+    *   **Example (Calculated Column):** `Cleaned Product = TRIM("  Laptop  ")`
+        *   `Cleaned Product` will be "Laptop".
+
+These text functions provide robust capabilities for data preparation and presentation within your Power BI models.
+
+---
+
+## Logical Functions: Controlling Flow and Conditions
+
+Logical functions in DAX allow you to evaluate conditions and return different results based on whether those conditions are true or false. They are fundamental for creating dynamic and conditional calculations.
+
+### 1. IF Function
+
+The `IF` function checks a condition and returns one value if the condition is true, and another value if the condition is false.
+
+*   **Syntax:** `IF(<logical_test>, <value_if_true>, <value_if_false>)`
+*   **Example (Calculated Column):** `Order Status = IF(sales_data[Quantity] > 10, "Large Order", "Small Order")`
+    *   If `Quantity` is 12, `Order Status` will be "Large Order".
+    *   If `Quantity` is 5, `Order Status` will be "Small Order".
+
+### 2. AND Function
+
+The `AND` function (or `&&` operator) returns TRUE if all conditions are true; otherwise, it returns FALSE.
+
+*   **Syntax:** `AND(<logical1>, <logical2>, ...)` or `<condition1> && <condition2>`
+*   **Example (Calculated Column):** `High Value Customer = IF(AND(sales_data[Total Sale] > 1000, sales_data[Region] = "East"), "Yes", "No")`
+    *   This will mark a customer as "Yes" only if their `Total Sale` is over 1000 AND they are in the "East" region.
+
+### 3. OR Function
+
+The `OR` function (or `||` operator) returns TRUE if any condition is true; otherwise, it returns FALSE.
+
+*   **Syntax:** `OR(<logical1>, <logical2>, ...)` or `<condition1> || <condition2>`
+*   **Example (Calculated Column):** `Priority Region = IF(OR(sales_data[Region] = "North", sales_data[Region] = "West"), "High Priority", "Normal")`
+    *   This will mark a region as "High Priority" if it's either "North" OR "West".
+
+### 4. NOT Function
+
+The `NOT` function reverses the logical value of its argument. If the argument is TRUE, `NOT` returns FALSE; if the argument is FALSE, `NOT` returns TRUE.
+
+*   **Syntax:** `NOT(<logical>)`
+*   **Example (Calculated Column):** `Not Electronics = IF(NOT(sales_data[Category] = "Electronics"), "Other Category", "Electronics")`
+    *   This will return "Other Category" for any product that is NOT "Electronics".
+
+### 5. IFERROR Function
+
+The `IFERROR` function evaluates an expression and returns a specified value if the expression returns an error; otherwise, it returns the expression's value. This is very useful for handling division by zero or other potential errors gracefully.
+
+*   **Syntax:** `IFERROR(<value>, <value_if_error>)`
+*   **Example (Measure):** `Safe Division = IFERROR(DIVIDE([Total Sales], [Total Quantity]), 0)`
+    *   If `[Total Quantity]` is zero, this measure will return 0 instead of an error.
+
+### 6. SWITCH Function
+
+The `SWITCH` function evaluates an expression against a list of values and returns a result corresponding to the first match. It's a more concise way to write multiple nested `IF` statements.
+
+*   **Syntax:** `SWITCH(<expression>, <value1>, <result1>, [<value2>, <result2>], ..., [<else>])`
+*   **Example (Calculated Column):** `Sales Tier = SWITCH(TRUE(),
+    sales_data[Total Sale] >= 1000, "Tier A",
+    sales_data[Total Sale] >= 500, "Tier B",
+    "Tier C"
+)`
+    *   This categorizes sales into tiers based on their `Total Sale` amount. The `TRUE()` as the first argument makes it evaluate each condition sequentially.
+
+Logical functions are essential for building sophisticated conditional logic into your DAX calculations, allowing your reports to respond intelligently to your data.
+
+---
+
+## Arithmetic Functions: Performing Numerical Calculations
+
+Arithmetic functions in DAX are used to perform mathematical operations on numerical values. While basic arithmetic operators (`+`, `-`, `*`, `/`) are commonly used, DAX also provides built-in functions for more specific or robust numerical calculations.
+
+### 1. Basic Aggregation Functions
+
+These are some of the most frequently used functions for summarizing data.
+
+*   **`SUM(<column>)`**: Adds all the numbers in a column.
+    *   **Example (Measure):** `Total Quantity Sold = SUM(sales_data[Quantity])`
+
+*   **`AVERAGE(<column>)`**: Calculates the arithmetic mean of the numbers in a column.
+    *   **Example (Measure):** `Average Price = AVERAGE(sales_data[Price])`
+
+*   **`MIN(<column>)`**: Returns the smallest number in a column.
+    *   **Example (Measure):** `Lowest Sale = MIN(sales_data[Total Sale])`
+
+*   **`MAX(<column>)`**: Returns the largest number in a column.
+    *   **Example (Measure):** `Highest Sale = MAX(sales_data[Total Sale])`
+
+*   **`COUNT(<column>)`**: Counts the number of non-blank cells in a column.
+    *   **Example (Measure):** `Number of Products = COUNT(sales_data[Product])`
+
+*   **`COUNTROWS(<table>)`**: Counts the number of rows in the specified table.
+    *   **Example (Measure):** `Total Orders = COUNTROWS(sales_data)`
+
+### 2. Division Function
+
+*   **`DIVIDE(<numerator>, <denominator>, [<alternateresult>])`**: Performs division and allows you to specify an alternate result for division by zero cases, preventing errors. It's highly recommended over the `/` operator for robustness.
+    *   **Example (Measure):** `Profit Margin = DIVIDE([Total Profit], [Total Revenue], 0)`
+        *   If `[Total Revenue]` is 0, it will return 0 instead of an error.
+
+### 3. Rounding Functions
+
+*   **`ROUND(<value>, <num_digits>)`**: Rounds a number to the specified number of digits.
+    *   **Example (Calculated Column):** `Rounded Price = ROUND(sales_data[Price], 2)`
+
+*   **`ROUNDUP(<value>, <num_digits>)`**: Rounds a number up, away from zero.
+    *   **Example (Calculated Column):** `Price Rounded Up = ROUNDUP(sales_data[Price], 0)`
+
+*   **`ROUNDDOWN(<value>, <num_digits>)`**: Rounds a number down, towards zero.
+    *   **Example (Calculated Column):** `Price Rounded Down = ROUNDDOWN(sales_data[Price], 0)`
+
+*   **`INT(<value>)`**: Truncates a number to an integer by removing the decimal, without rounding.
+    *   **Example (Calculated Column):** `Integer Quantity = INT(sales_data[Quantity])`
+
+### 4. Sign and Absolute Value
+
+*   **`ABS(<number>)`**: Returns the absolute value of a number (the number without its sign).
+    *   **Example (Calculated Column):** `Absolute Difference = ABS([Sales Target] - [Actual Sales])`
+
+*   **`SIGN(<number>)`**: Returns the sign of a number: 1 if positive, -1 if negative, and 0 if zero.
+    *   **Example (Calculated Column):** `Sales Trend = SIGN([Current Sales] - [Previous Sales])`
+
+### 5. Power and Square Root
+
+*   **`POWER(<number>, <power>)`**: Returns the result of a number raised to a power.
+    *   **Example (Calculated Column):** `Volume Squared = POWER(sales_data[Volume], 2)`
+
+*   **`SQRT(<number>)`**: Returns the square root of a number.
+    *   **Example (Calculated Column):** `Distance = SQRT([X_Coord]^2 + [Y_Coord]^2)`
+
+These arithmetic functions, combined with operators, provide a comprehensive toolkit for all your numerical data manipulation and aggregation needs in Power BI.
+
+---
+
+## Date and Time Functions: Working with Temporal Data
+
+Date and Time functions in DAX are crucial for performing calculations and analyses based on dates and times. They allow you to extract parts of dates, create new dates, and perform calculations across different time periods. These functions are often used in conjunction with a dedicated Date Table for robust time intelligence.
+
+### 1. Date and Time Creation
+
+*   **`DATE(<year>, <month>, <day>)`**: Returns a date in datetime format.
+    *   **Example (Calculated Column):** `Order Date New = DATE(2023, 1, 15)`
+
+*   **`TIME(<hour>, <minute>, <second>)`**: Returns a time in datetime format.
+    *   **Example (Calculated Column):** `Order Time New = TIME(14, 30, 0)`
+
+*   **`DATETIME(<date>, <time>)`**: Combines a date and time into a single datetime value.
+    *   **Example (Calculated Column):** `Order DateTime = DATETIME(sales_data[Order Date], sales_data[Order Time])`
+
+*   **`TODAY()`**: Returns the current date.
+    *   **Example (Measure):** `Current Date = TODAY()`
+
+*   **`NOW()`**: Returns the current date and time.
+    *   **Example (Measure):** `Current DateTime = NOW()`
+
+### 2. Date and Time Part Extraction
+
+*   **`YEAR(<date>)`**: Returns the year of a given date.
+    *   **Example (Calculated Column):** `Order Year = YEAR(sales_data[OrderDate])`
+
+*   **`MONTH(<date>)`**: Returns the month number (1-12) of a given date.
+    *   **Example (Calculated Column):** `Order Month Number = MONTH(sales_data[OrderDate])`
+
+*   **`DAY(<date>)`**: Returns the day of the month (1-31) of a given date.
+    *   **Example (Calculated Column):** `Order Day = DAY(sales_data[OrderDate])`
+
+*   **`HOUR(<datetime>)`**: Returns the hour (0-23) of a given datetime.
+    *   **Example (Calculated Column):** `Order Hour = HOUR(sales_data[OrderDateTime])`
+
+*   **`MINUTE(<datetime>)`**: Returns the minute (0-59) of a given datetime.
+    *   **Example (Calculated Column):** `Order Minute = MINUTE(sales_data[OrderDateTime])`
+
+*   **`SECOND(<datetime>)`**: Returns the second (0-59) of a given datetime.
+    *   **Example (Calculated Column):** `Order Second = SECOND(sales_data[OrderDateTime])`
+
+*   **`WEEKDAY(<date>, [<return_type>])`**: Returns a number representing the day of the week (1-7 or 0-6 depending on `return_type`).
+    *   **Example (Calculated Column):** `Order Weekday = WEEKDAY(sales_data[OrderDate], 2)` (Returns 1 for Monday, 7 for Sunday)
+
+*   **`WEEKNUM(<date>, [<return_type>])`**: Returns the week number of the year for a given date.
+    *   **Example (Calculated Column):** `Order Week Number = WEEKNUM(sales_data[OrderDate], 21)`
+
+### 3. Date Calculations
+
+*   **`DATEDIFF(<start_date>, <end_date>, <interval>)`**: Returns the count of the specified datepart boundaries crossed between two dates.
+    *   **Example (Calculated Column):** `Days to Ship = DATEDIFF(sales_data[OrderDate], sales_data[ShipDate], DAY)`
+
+*   **`EDATE(<start_date>, <months>)`**: Returns the date that is the indicated number of months before or after the start date.
+    *   **Example (Calculated Column):** `Due Date = EDATE(sales_data[OrderDate], 1)` (Adds one month to the order date)
+
+*   **`EOMONTH(<start_date>, <months>)`**: Returns the date for the last day of the month that is the indicated number of months before or after the start date.
+    *   **Example (Calculated Column):** `End of Next Month = EOMONTH(sales_data[OrderDate], 1)`
+
+### 4. Time Intelligence (Requires a Date Table)
+
+These functions are typically used within `CALCULATE` and require a properly marked Date Table.
+
+*   **`TOTALYTD(<expression>, <dates>, [<filter>], [<year_end_date>])`**: Calculates the year-to-date total.
+    *   **Example (Measure):** `Total Sales YTD = TOTALYTD([Total Revenue], 'Date'[Date])`
+
+*   **`SAMEPERIODLASTYEAR(<dates>)`**: Returns a set of dates in the same period as the previous year.
+    *   **Example (Measure):** `Sales Last Year = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR('Date'[Date]))`
+
+*   **`DATEADD(<dates>, <number_of_intervals>, <interval>)`**: Returns a table that contains a column of dates, shifted either forward or backward in time by the specified number of intervals.
+    *   **Example (Measure):** `Sales Previous Month = CALCULATE([Total Revenue], DATEADD('Date'[Date], -1, MONTH))`
+
+*   **`DATESBETWEEN(<dates>, <start_date>, <end_date>)`**: Returns a table that contains a column of dates that begins with the start date and continues until the end date.
+    *   **Example (Measure):** `Sales Last 7 Days = CALCULATE([Total Revenue], DATESBETWEEN('Date'[Date], MAX('Date'[Date]) - 6, MAX('Date'[Date])))`
+
+Mastering these date and time functions is essential for building powerful time-based analyses and reports in Power BI.
+
+---
+
+## Filter Functions: Controlling Data Context
+
+Filter functions in DAX are incredibly powerful as they allow you to manipulate the filter context within your calculations. This is fundamental for creating dynamic and insightful measures that respond to specific conditions or ignore existing filters.
+
+### 1. CALCULATE (Revisited)
+
+As discussed earlier, `CALCULATE` is the most important DAX function, and its primary role is to modify filter context.
+
+*   **Syntax:** `CALCULATE(<expression>, <filter1>, <filter2>, ...)`
+*   **Key Use:** Changes the filters that apply to the data for the duration of the calculation.
+*   **Example (Measure):** `Sales for Electronics = CALCULATE([Total Revenue], sales_data[Category] = "Electronics")`
+    *   This measure will always show the total revenue for the "Electronics" category, regardless of any other filters applied to the report.
+
+### 2. ALL / ALLSELECTED / ALLEXCEPT
+
+These functions are used within `CALCULATE` to remove or modify filters.
+
+*   **`ALL(<table> or <column>)`**: Removes all filters from the specified table or column(s).
+    *   **Example (Measure):** `Grand Total Revenue = CALCULATE([Total Revenue], ALL(sales_data))`
+        *   This calculates the total revenue for the entire `sales_data` table, ignoring any filters from other columns in `sales_data`.
+
+*   **`ALLSELECTED()`**: Removes context filters from all columns and rows in the current query, while retaining all other explicit filters and slicers.
+    *   **Key Use:** Useful for calculating percentages of a visible total in a table or chart.
+    *   **Example (Measure):** `Percentage of Visible Total = DIVIDE([Total Revenue], CALCULATE([Total Revenue], ALLSELECTED()))`
+        *   If you have a table showing sales by product, this will show each product's sales as a percentage of the total sales *currently visible in that table*.
+
+*   **`ALLEXCEPT(<table>, <column1>, <column2>, ...)`**: Removes all context filters in the table except for filters that have been applied to the specified columns.
+    *   **Key Use:** Useful when you want to remove most filters but keep a few specific ones.
+    *   **Example (Measure):** `Total Sales by Product Only = CALCULATE([Total Revenue], ALLEXCEPT(sales_data, sales_data[Product]))`
+        *   This would calculate total sales, but only keep the filter on the `Product` column, ignoring filters on `Category`, `Region`, etc.
+
+### 3. FILTER Function
+
+The `FILTER` function returns a table that represents a subset of another table or expression. It's often used within `CALCULATE` or other iterator functions.
+
+*   **Syntax:** `FILTER(<table>, <filter_expression>)`
+*   **Key Use:** To apply complex filter conditions that cannot be expressed directly in `CALCULATE`'s filter arguments.
+*   **Example (Measure):** `High Value Sales = CALCULATE(
+    [Total Revenue],
+    FILTER(sales_data, sales_data[Total Sale] > 1000 && sales_data[Quantity] > 5)
+)`
+    *   This calculates total revenue only for sales where `Total Sale` is greater than 1000 AND `Quantity` is greater than 5.
+
+### 4. KEEPFILTERS Function
+
+The `KEEPFILTERS` function modifies how filters are applied in a `CALCULATE` or `CALCULATETABLE` function. It preserves existing filters rather than overwriting them.
+
+*   **Syntax:** `KEEPFILTERS(<expression>)`
+*   **Key Use:** When you want to add a filter to an existing filter context without replacing it.
+*   **Example (Measure):** `Sales for Red Electronics = CALCULATE(
+    [Total Revenue],
+    sales_data[Category] = "Electronics",
+    KEEPFILTERS(sales_data[Color] = "Red")
+)`
+    *   If there was already a filter for `Category = "Electronics"`, `KEEPFILTERS` ensures that the `Color = "Red"` filter is *added* to it, rather than replacing the `Category` filter.
+
+Understanding and effectively using filter functions is paramount for advanced DAX development, enabling you to precisely control how your data is aggregated and analyzed.
+
+---
+
+## Information Functions: Checking Data and Context
+
+Information functions in DAX are used to check the type of data in a cell or column, or to examine the context in which a formula is being evaluated. They are useful for error handling, conditional logic, and understanding the state of your data model.
+
+### 1. ISBLANK / BLANK
+
+*   **`ISBLANK(<value>)`**: Checks if a value is blank (empty).
+    *   **Example (Calculated Column):** `Has Discount = NOT(ISBLANK(sales_data[Discount Amount]))`
+        *   Returns TRUE if `Discount Amount` is not blank, FALSE otherwise.
+
+*   **`BLANK()`**: Returns a blank value. Often used as the `<value_if_false>` argument in `IF` statements or to explicitly return a blank.
+    *   **Example (Calculated Column):** `Adjusted Price = IF(sales_data[Price] < 0, BLANK(), sales_data[Price])`
+
+### 2. ISERROR / IFERROR (Revisited)
+
+*   **`ISERROR(<expression>)`**: Checks if an expression evaluates to an error.
+    *   **Example (Calculated Column):** `Division Error = ISERROR(sales_data[Revenue] / sales_data[Units])`
+
+*   **`IFERROR(<value>, <value_if_error>)`**: (As seen in Logical Functions) Evaluates an expression and returns a specified value if the expression returns an error; otherwise, it returns the expression's value. This is the preferred way to handle errors gracefully.
+
+### 3. ISNONTEXT / ISTEXT
+
+*   **`ISNONTEXT(<value>)`**: Checks if a value is not text (i.e., it's a number, date, boolean, or blank).
+    *   **Example (Calculated Column):** `Is Numeric Product ID = ISNONTEXT(sales_data[ProductID])`
+
+*   **`ISTEXT(<value>)`**: Checks if a value is text.
+    *   **Example (Calculated Column):** `Is Product Name Text = ISTEXT(sales_data[Product])`
+
+### 4. ISLOGICAL / ISNUMBER
+
+*   **`ISLOGICAL(<value>)`**: Checks if a value is a boolean (TRUE or FALSE).
+    *   **Example (Calculated Column):** `Is Active Flag Logical = ISLOGICAL(sales_data[Is Active])`
+
+*   **`ISNUMBER(<value>)`**: Checks if a value is a number.
+    *   **Example (Calculated Column):** `Is Quantity Numeric = ISNUMBER(sales_data[Quantity])`
+
+### 5. HASONEVALUE / HASONEFILTER / ISFILTERED
+
+These functions are crucial for understanding the filter context in your reports and measures.
+
+*   **`HASONEVALUE(<column>)`**: Returns TRUE when the context for `<column>` has been filtered down to one distinct value only.
+    *   **Key Use:** To conditionally show a value only when a single item is selected in a slicer or visual.
+    *   **Example (Measure):** `Selected Product Sales = IF(HASONEVALUE(sales_data[Product]), [Total Revenue], BLANK())`
+        *   This measure will show `Total Revenue` only if a single product is selected; otherwise, it will be blank.
+
+*   **`HASONEFILTER(<column>)`**: Returns TRUE when the specified column is being filtered by one value.
+    *   **Key Use:** Similar to `HASONEVALUE`, but specifically checks for a filter, not just a single distinct value in the context.
+
+*   **`ISFILTERED(<column>)`**: Returns TRUE if `<column>` is being filtered directly.
+    *   **Key Use:** To check if a specific column has any direct filters applied to it.
+    *   **Example (Measure):** `Filtered by Category = IF(ISFILTERED(sales_data[Category]), "Yes", "No")`
+
+### 6. USERNAME / USERPRINCIPALNAME
+
+These functions are used for row-level security (RLS) and dynamic reporting based on the logged-in user.
+
+*   **`USERNAME()`**: Returns the domain name and username from the system where Power BI Desktop is running, or the UPN (User Principal Name) in the Power BI service.
+*   **`USERPRINCIPALNAME()`**: Returns the User Principal Name (UPN) of the current user logged into Power BI service.
+    *   **Key Use:** In RLS rules to filter data based on who is viewing the report.
+    *   **Example (RLS Rule):** `[Salesperson] = USERPRINCIPALNAME()`
+
+Information functions provide the means to make your DAX calculations more robust, dynamic, and context-aware, allowing for more sophisticated data modeling and reporting.
+
+---
+
+## Table Manipulation Functions: Creating and Modifying Tables
+
+Table manipulation functions in DAX allow you to create new tables, modify existing tables, or return tables based on various criteria. These functions are fundamental for complex data modeling, creating calculated tables, and advanced measure definitions.
+
+### 1. FILTER (Revisited)
+
+*   **`FILTER(<table>, <filter_expression>)`**: Returns a table that represents a subset of another table or expression. It's an iterator function that evaluates the filter expression for each row of the table.
+    *   **Example (Calculated Table):** `High Value Products = FILTER(sales_data, sales_data[Price] > 100)`
+        *   This creates a new table containing only the rows from `sales_data` where the `Price` is greater than 100.
+
+### 2. ADDCOLUMNS
+
+*   **`ADDCOLUMNS(<table>, <name1>, <expression1>, [<name2>, <expression2>]...)`**: Adds calculated columns to the given table or table expression. It requires a row context created by iterating over the table.
+    *   **Example (Calculated Table):** `Sales with Profit = ADDCOLUMNS(
+    sales_data,
+    "Profit", sales_data[Quantity] * (sales_data[Price] - sales_data[Cost])
+)`
+        *   This creates a new table identical to `sales_data` but with an additional column named "Profit".
+
+### 3. SUMMARIZE / SUMMARIZECOLUMNS
+
+These functions are used to group and summarize data, similar to a `GROUP BY` clause in SQL.
+
+*   **`SUMMARIZE(<table>, <groupBy_columnName1>, [<groupBy_columnName2>], ..., [<name1>, <expression1>]...)`**: Returns a summary table for the requested totals over a set of groups.
+    *   **Example (Calculated Table):** `Sales Summary by Category = SUMMARIZE(
+    sales_data,
+    sales_data[Category],
+    "Total Sales", SUM(sales_data[Total Sale])
+)`
+        *   This creates a new table with `Category` and a `Total Sales` column, summarizing sales for each category.
+
+*   **`SUMMARIZECOLUMNS(<groupBy_expression1>, [<groupBy_expression2>], ..., [<name1>, <expression1>]...)`**: A more modern and often more performant version of `SUMMARIZE`, especially when working with many columns or complex grouping.
+    *   **Example (Calculated Table):** `Monthly Sales by Region = SUMMARIZECOLUMNS(
+    Dates[Month Name],
+    sales_data[Region],
+    "Monthly Revenue", [Total Revenue]
+)`
+        *   This would summarize total revenue by month and region. Note that `[Total Revenue]` is a measure.
+
+### 4. SELECTCOLUMNS
+
+*   **`SELECTCOLUMNS(<table>, <name1>, <expression1>, [<name2>, <expression2>]...)`**: Selects a subset of columns from a table and/or adds new calculated columns. It's similar to `ADDCOLUMNS` but only keeps the selected columns.
+    *   **Example (Calculated Table):** `Product List = SELECTCOLUMNS(
+    sales_data,
+    "Product Name", sales_data[Product],
+    "Product Category", sales_data[Category]
+)`
+        *   This creates a new table with only the `Product Name` and `Product Category` columns.
+
+### 5. UNION / INTERSECT / EXCEPT
+
+These functions perform set operations on tables.
+
+*   **`UNION(<table1>, <table2>, ...)`**: Creates a table that contains all the rows from each of the tables passed as arguments.
+    *   **Key Use:** Combining data from similarly structured tables.
+    *   **Example (Calculated Table):** `All Customers = UNION(Customer_North, Customer_South)`
+
+*   **`INTERSECT(<table1>, <table2>)`**: Returns a table that contains the rows of `table1` that are also in `table2`.
+    *   **Key Use:** Finding common elements between two tables.
+    *   **Example (Calculated Table):** `Customers Who Bought Both = INTERSECT(Customers_ProductA, Customers_ProductB)`
+
+*   **`EXCEPT(<table1>, <table2>)`**: Returns a table that contains the rows of `table1` that are not in `table2`.
+    *   **Key Use:** Finding unique elements in one table not present in another.
+    *   **Example (Calculated Table):** `Customers Who Only Bought A = EXCEPT(Customers_ProductA, Customers_ProductB)`
+
+### 6. RELATED / RELATEDTABLE
+
+These functions are used to access values from related tables. They require active relationships in your data model.
+
+*   **`RELATED(<column>)`**: Returns a related value from another table. It works in a row context to retrieve a single value from the "one" side of a one-to-many relationship.
+    *   **Example (Calculated Column in `sales_data` table):** `Product Category Name = RELATED(Products[Category Name])`
+        *   If `sales_data` has a relationship to a `Products` table, this would bring the `Category Name` from the `Products` table into `sales_data`.
+
+*   **`RELATEDTABLE(<table>)`**: Returns a table that contains all rows from the specified table that are related to the current row. It works in a row context and returns a table from the "many" side of a one-to-many relationship.
+    *   **Key Use:** Often used within iterator functions (like `SUMX`, `COUNTROWS`) to aggregate data from related tables.
+    *   **Example (Calculated Column in `Customers` table):** `Total Orders by Customer = COUNTROWS(RELATEDTABLE(sales_data))`
+        *   This would count how many orders each customer has placed.
+
+Table manipulation functions are essential for advanced data transformation, shaping your data model, and performing complex aggregations that go beyond simple column sums.
+
+---
+
+## Parent and Child Functions: Working with Hierarchies
+
+Parent and Child functions in DAX are specifically designed to work with hierarchical data structures, where items are related to each other in a parent-child relationship (e.g., organizational charts, bill of materials, geographical hierarchies). These functions allow you to navigate and analyze these hierarchies effectively.
+
+To use these functions, your data model needs a table with at least two columns that define the parent-child relationship: one for the child ID and one for the parent ID.
+
+### 1. PATH
+
+*   **`PATH(<ID_column>, <Parent_ID_column>)`**: Returns a delimited text string with the identifiers of all the parents of the current row, starting from the oldest parent up to the current. This function is crucial for creating parent-child hierarchies.
+    *   **Example (Calculated Column):** `Employee Path = PATH(Employees[EmployeeID], Employees[ManagerID])`
+        *   If EmployeeID 1 reports to 2, and 2 reports to 3, the path for Employee 1 might be "3|2|1".
+
+### 2. PATHITEM / PATHITEMREVERSE
+
+*   **`PATHITEM(<path>, <position>[, <type>])`**: Returns the item at the specified position from a path string generated by the `PATH` function.
+    *   **Example (Calculated Column):** `Top Level Manager = PATHITEM(Employees[Employee Path], 1)`
+        *   This would extract the ID of the top-level manager from the `Employee Path`.
+
+*   **`PATHITEMREVERSE(<path>, <position>[, <type>])`**: Returns the item at the specified position from a path string, starting from the end of the path.
+    *   **Example (Calculated Column):** `Direct Manager = PATHITEMREVERSE(Employees[Employee Path], 2)`
+        *   This would extract the ID of the direct manager (second from the end) from the `Employee Path`.
+
+### 3. PATHLENGTH
+
+*   **`PATHLENGTH(<path>)`**: Returns the number of items in a path string generated by the `PATH` function.
+    *   **Example (Calculated Column):** `Management Level = PATHLENGTH(Employees[Employee Path])`
+        *   This could indicate how many levels deep an employee is in the hierarchy.
+
+### 4. CONTAINSSTRING / CONTAINSSTRINGEXACT
+
+While not exclusively parent-child functions, these are often used in conjunction with `PATH` to check for relationships.
+
+*   **`CONTAINSSTRING(<text>, <find_text>)`**: Returns TRUE if `find_text` is a substring of `text`.
+    *   **Example (Calculated Column):** `Is Manager of Employee = CONTAINSSTRING(Employees[Employee Path], "|" & Employees[EmployeeID] & "|")`
+        *   This could be used to check if a specific employee ID is part of another employee's path, indicating a management relationship.
+
+### 5. LOOKUPVALUE
+
+While not strictly a parent-child function, `LOOKUPVALUE` is often used in hierarchical scenarios to retrieve attributes of a parent or child.
+
+*   **`LOOKUPVALUE(<result_columnName>, <search_columnName>, <search_value>, ...)`**: Returns the value of `result_columnName` for the row that meets all criteria specified by the `search_columnName` and `search_value` pairs.
+    *   **Example (Calculated Column):** `Manager Name = LOOKUPVALUE(Employees[EmployeeName], Employees[EmployeeID], Employees[ManagerID])`
+        *   This would retrieve the name of the manager for each employee, assuming `ManagerID` is the `EmployeeID` of the manager.
+
+Parent and Child functions are essential for building dynamic hierarchies, performing roll-up calculations, and enabling advanced navigation within complex organizational or product structures in Power BI.
+
+---
+
+## Statistical Functions: Analyzing Data Distributions and Trends
+
+Statistical functions in DAX allow you to perform various statistical analyses on your data, helping you understand distributions, central tendencies, and variations. These are crucial for deeper insights beyond simple aggregations.
+
+### 1. Basic Statistical Aggregations (Revisited)
+
+While covered in Arithmetic Functions, it's worth noting their statistical nature:
+
+*   **`AVERAGE(<column>)`**: Calculates the arithmetic mean.
+*   **`MIN(<column>)`**: Finds the minimum value.
+*   **`MAX(<column>)`**: Finds the maximum value.
+*   **`COUNT(<column>)`**: Counts non-blank values.
+*   **`COUNTROWS(<table>)`**: Counts rows.
+
+### 2. Counting Functions
+
+*   **`COUNTBLANK(<column>)`**: Counts the number of blank cells in a column.
+    *   **Example (Measure):** `Blank Prices = COUNTBLANK(sales_data[Price])`
+
+*   **`COUNTD(<column>)`**: Counts the number of distinct values in a column. (Note: `COUNTD` is not a native DAX function but a common pattern using `DISTINCTCOUNT`)
+    *   **Example (Measure):** `Unique Products = DISTINCTCOUNT(sales_data[Product])`
+
+*   **`COUNTA(<column>)`**: Counts the number of non-blank values in a column that are not text.
+    *   **Example (Measure):** `Count of Numeric Sales = COUNTA(sales_data[Total Sale])`
+
+### 3. Central Tendency and Dispersion
+
+*   **`MEDIAN(<column>)`**: Returns the median (middle value) of a column.
+    *   **Example (Measure):** `Median Sale Price = MEDIAN(sales_data[Price])`
+
+*   **`MODE.SNGL(<column>)`**: Returns the most frequently occurring, or repetitive, value in an array or range of data. If there are multiple modes, it returns the smallest one.
+    *   **Example (Measure):** `Most Common Category = MODE.SNGL(sales_data[Category])`
+
+*   **`STDEV.S(<column>)`**: Estimates the standard deviation based on a sample.
+    *   **Example (Measure):** `Sales Std Dev (Sample) = STDEV.S(sales_data[Total Sale])`
+
+*   **`STDEV.P(<column>)`**: Calculates the standard deviation based on the entire population.
+    *   **Example (Measure):** `Sales Std Dev (Population) = STDEV.P(sales_data[Total Sale])`
+
+*   **`VAR.S(<column>)`**: Estimates the variance based on a sample.
+    *   **Example (Measure):** `Sales Variance (Sample) = VAR.S(sales_data[Total Sale])`
+
+*   **`VAR.P(<column>)`**: Calculates the variance based on the entire population.
+    *   **Example (Measure):** `Sales Variance (Population) = VAR.P(sales_data[Total Sale])`
+
+### 4. Ranking and Percentiles
+
+*   **`RANKX(<table>, <expression>[, <value>[, <order>[, <ties>]]])`**: Returns the ranking of an expression evaluated in the current context in the list of values for the expression evaluated for each row in the table.
+    *   **Example (Measure):** `Product Rank = RANKX(ALL(sales_data[Product]), [Total Revenue], , DESC, DENSE)`
+        *   This ranks products by their total revenue in descending order.
+
+*   **`PERCENTILE.INC(<column>, <k>)`**: Returns the k-th percentile of values in a range, where k is in the range 0..1 inclusive.
+    *   **Example (Measure):** `90th Percentile Sale = PERCENTILE.INC(sales_data[Total Sale], 0.9)`
+
+*   **`PERCENTILE.EXC(<column>, <k>)`**: Returns the k-th percentile of values in a range, where k is in the range 0..1 exclusive.
+
+### 5. Iterator Versions (X-functions) for Statistical Functions
+
+Just like `SUMX`, many statistical functions have an `X` version that allows iteration over a table and evaluation of an expression for each row.
+
+*   **`AVERAGEX(<table>, <expression>)`**: Calculates the average of an expression evaluated for each row in a table.
+    *   **Example (Measure):** `Average Order Value = AVERAGEX(sales_data, sales_data[Quantity] * sales_data[Price])`
+
+*   **`MAXX(<table>, <expression>)`**: Returns the largest value that results from evaluating an expression for each row of a table.
+    *   **Example (Measure):** `Max Profit per Item = MAXX(sales_data, sales_data[Price] - sales_data[Cost])`
+
+*   **`MINX(<table>, <expression>)`**: Returns the smallest value that results from evaluating an expression for each row of a table.
+
+*   **`STDEVX.S(<table>, <expression>)`**: Estimates the standard deviation of an expression evaluated for each row in a table, based on a sample.
+
+*   **`VARX.P(<table>, <expression>)`**: Calculates the variance of an expression evaluated for each row in a table, based on the entire population.
+
+These statistical functions provide the tools to perform in-depth analysis, identify outliers, understand data spread, and build more sophisticated analytical models in Power BI.
+
+---
+
+## Financial Functions: Analyzing Investments and Loans
+
+Financial functions in DAX are used to perform common financial calculations, such as net present value, interest rates, and payments. These functions are particularly useful for financial analysts and for building financial models within Power BI.
+
+### 1. Interest Rate Functions
+
+*   **`RATE(<nper>, <pmt>, <pv>[, <fv>[, <type>[, <guess>]]])`**: Returns the interest rate per period of an annuity.
+    *   **Example (Measure):** `Loan Interest Rate = RATE(Loan[Number of Payments], Loan[Payment Amount], Loan[Present Value])`
+
+*   **`NPER(<rate>, <pmt>, <pv>[, <fv>[, <type>]])`**: Returns the number of periods for an investment based on periodic, constant payments and a constant interest rate.
+    *   **Example (Measure):** `Loan Term in Periods = NPER(Loan[Interest Rate], Loan[Payment Amount], Loan[Present Value])`
+
+### 2. Present and Future Value Functions
+
+*   **`PV(<rate>, <nper>, <pmt>[, <fv>[, <type>]])`**: Returns the present value of an investment.
+    *   **Example (Measure):** `Investment Present Value = PV(Investment[Rate], Investment[Periods], Investment[Payment])`
+
+*   **`FV(<rate>, <nper>, <pmt>[, <pv>[, <type>]])`**: Returns the future value of an investment.
+    *   **Example (Measure):** `Investment Future Value = FV(Investment[Rate], Investment[Periods], Investment[Payment])`
+
+### 3. Payment Functions
+
+*   **`PMT(<rate>, <nper>, <pv>[, <fv>[, <type>]])`**: Calculates the payment for a loan based on constant payments and a constant interest rate.
+    *   **Example (Measure):** `Monthly Loan Payment = PMT(Loan[Monthly Rate], Loan[Total Months], Loan[Principal Amount])`
+
+### 4. Depreciation Functions
+
+*   **`SLN(<cost>, <salvage>, <life>)`**: Returns the straight-line depreciation of an asset for one period.
+    *   **Example (Calculated Column):** `Asset Depreciation = SLN(Asset[Cost], Asset[Salvage Value], Asset[Useful Life])`
+
+*   **`DB(<cost>, <salvage>, <life>, <period>[, <month>])`**: Returns the depreciation of an asset for a specified period using the fixed-declining balance method.
+
+### 5. Net Present Value (NPV) and Internal Rate of Return (IRR)
+
+*   **`XNPV(<rate>, <values>, <dates>)`**: Calculates the Net Present Value for a schedule of cash flows that is not necessarily periodic.
+    *   **Key Use:** Evaluating the profitability of an investment with irregular cash flows.
+    *   **Example (Measure):** `Project NPV = XNPV(Project[Discount Rate], ProjectCashFlows[Amount], ProjectCashFlows[Date])`
+
+*   **`XIRR(<values>, <dates>[, <guess>])`**: Calculates the Internal Rate of Return for a schedule of cash flows that is not necessarily periodic.
+    *   **Key Use:** Determining the discount rate at which the net present value of all cash flows (both positive and negative) from a particular project or investment equals zero.
+    *   **Example (Measure):** `Project IRR = XIRR(ProjectCashFlows[Amount], ProjectCashFlows[Date])`
+
+These financial functions enable robust financial modeling and analysis directly within your Power BI reports, allowing for complex investment and loan evaluations.
+
+---
+
+## Other Useful Functions: Miscellaneous but Powerful
+
+Beyond the categorized functions, DAX offers several other powerful functions that don't fit neatly into a single category but are incredibly useful for various data modeling and reporting scenarios.
+
+### 1. RELATEDTABLE (Revisited)
+
+*   **`RELATEDTABLE(<table>)`**: Returns a table that contains all rows from the specified table that are related to the current row. This is an essential function for working with one-to-many relationships from the "one" side.
+    *   **Key Use:** Often used within iterator functions to aggregate data from the "many" side of a relationship.
+    *   **Example (Calculated Column in `Customers` table):** `Total Orders = COUNTROWS(RELATEDTABLE(sales_data))`
+        *   This counts the number of orders each customer has placed.
+
+### 2. USERELATIONSHIP
+
+*   **`USERELATIONSHIP(<column1>, <column2>)`**: Specifies that a particular relationship should be used in a specific calculation as an alternative to the default active relationship.
+    *   **Key Use:** When you have multiple relationships between two tables but only one can be active at a time. This allows you to temporarily activate an inactive relationship for a measure.
+    *   **Example (Measure):** `Sales by Ship Date = CALCULATE(
+    [Total Revenue],
+    USERELATIONSHIP(sales_data[ShipDate], Dates[Date])
+)`
+        *   If `sales_data` has an active relationship to `Dates` on `OrderDate`, this measure allows you to calculate `Total Revenue` based on `ShipDate` instead.
+
+### 3. CROSSFILTER
+
+*   **`CROSSFILTER(<columnName1>, <columnName2>, <direction>)`**: Specifies the cross-filtering direction to be used in a calculation. It can change the filter direction (Both, OneWay) or disable it (None).
+    *   **Key Use:** To dynamically control how filters propagate through your model, especially in complex many-to-many scenarios or when you need to override default filter behavior.
+    *   **Example (Measure):** `Sales Ignoring Product Filter = CALCULATE(
+    [Total Revenue],
+    CROSSFILTER(sales_data[ProductID], Products[ProductID], NONE)
+)`
+        *   This measure would calculate total revenue ignoring any filters coming from the `Products` table to `sales_data` via `ProductID`.
+
+### 4. TREATAS
+
+*   **`TREATAS(<table_expression>, <column1>[, <column2>]...)`**: Applies the columns from a table expression as filters to columns from an unrelated table.
+    *   **Key Use:** To create virtual relationships or apply filters from one table to another when a direct relationship doesn't exist or isn't desired.
+    *   **Example (Measure):** `Sales for Top 10 Products = CALCULATE(
+    [Total Revenue],
+    TREATAS(TOPN(10, ALL(Products[Product Name]), [Total Revenue]), sales_data[Product])
+)`
+        *   This calculates the total revenue for the top 10 products (based on `Total Revenue`), even if `Products` and `sales_data` are not directly related on `Product`.
+
+### 5. GENERATESERIES
+
+*   **`GENERATESERIES(<start_value>, <end_value>[, <increment_value>])`**: Returns a single-column table containing a series of values, starting with `start_value` and continuing until `end_value`, incrementing by `increment_value`.
+    *   **Key Use:** Creating dynamic tables for what-if analysis, custom ranges, or helper tables.
+    *   **Example (Calculated Table):** `Rating Scale = GENERATESERIES(1, 5, 1)`
+        *   Creates a table with numbers 1, 2, 3, 4, 5, useful for a rating slicer.
+
+### 6. VAR (Variables)
+
+*   **`VAR <name> = <expression>`**: Defines a variable within a DAX expression. Variables improve readability, simplify complex calculations, and can improve performance by calculating an expression once and reusing its result.
+    *   **Key Use:** Breaking down complex measures into logical steps, making them easier to debug and understand.
+    *   **Example (Measure):**
+        ```dax
+        YoY Sales Growth = 
+        VAR CurrentYearSales = [Total Revenue]
+        VAR LastYearSales = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(Dates[Date]))
+        RETURN
+            DIVIDE(CurrentYearSales - LastYearSales, LastYearSales)
+        ```
+        *   This example calculates Year-over-Year sales growth using variables for clarity.
+
+These miscellaneous functions, along with the core functions, provide the complete toolkit for advanced DAX development, enabling you to tackle almost any data analysis challenge in Power BI.
+
+---
+
+## Conclusion
+
+This guide has provided an overview of key DAX functions and concepts, from basic operators to advanced time intelligence and table manipulation. Mastering DAX is a journey that requires practice and a deep understanding of your data model. By applying these functions, you can transform raw data into meaningful insights, create dynamic reports, and unlock the full potential of Power BI.
+
+Keep exploring, experimenting, and building with DAX to become a Power BI expert!
+
+---
+
+## Data Connection and Transformation: Power Query and M Language
+
+**What is Power Query?**
+
+Power Query is Power BI's powerful **data connection and transformation engine**. It's the tool you use to:
+*   **Connect** to a vast array of data sources (databases, files, web, cloud services, etc.).
+*   **Transform** and clean your data (e.g., remove columns, filter rows, change data types, merge tables, pivot/unpivot data).
+*   **Shape** your data into a format suitable for your data model.
+
+Think of Power Query as your data preparation workbench. It allows you to perform ETL (Extract, Transform, Load) operations visually, without writing complex code, though it generates code in the background using the **M language**.
+
+**Where does it fit in the Power BI workflow?**
+
+1.  **Get Data:** You use Power Query to connect to your raw data sources.
+2.  **Transform Data:** The Power Query Editor opens, allowing you to apply a series of steps to clean and reshape your data.
+3.  **Load Data:** Once transformed, the data is loaded into the Power BI data model, where you then build relationships, create DAX measures, and design reports.
+
+---
+
+### Basic Power Query Operations (Visual Transformations)
+
+Let's imagine we're working with your `sales_data.csv` file. Here are some common operations you'd perform in the Power Query Editor:
+
+1.  **Connecting to a Data Source:**
+    *   In Power BI Desktop, you'd click "Get Data" -> "Text/CSV" (or "Excel Workbook," "SQL Server," etc.).
+    *   You'd navigate to `sales_data.csv` and load it. This opens the Power Query Editor.
+
+2.  **Changing Data Types:**
+    *   Often, Power Query might infer incorrect data types (e.g., numbers as text).
+    *   You'd select a column (e.g., `Quantity`, `Price`), click the data type icon (often ABC or 123) in the column header, and choose the correct type (e.g., "Decimal Number," "Whole Number," "Date").
+
+3.  **Removing Columns:**
+    *   If your data source contains columns you don't need for your analysis, you can remove them.
+    *   Select the column(s), right-click, and choose "Remove Columns."
+
+4.  **Filtering Rows:**
+    *   You can filter rows based on specific criteria, similar to Excel.
+    *   Click the filter icon in the column header (e.g., `Category`), uncheck values you don't want, or use "Text Filters," "Number Filters," or "Date Filters" for more advanced conditions.
+
+5.  **Splitting Columns:**
+    *   If a column contains multiple pieces of information (e.g., "Product Code - Product Name"), you can split it.
+    *   Select the column, go to "Transform" tab -> "Split Column" -> "By Delimiter" (e.g., "-").
+
+6.  **Merging Queries (Joins):**
+    *   This is how you combine data from different tables based on a common column (like joining tables in SQL).
+    *   In Power Query Editor, with one query selected, go to "Home" tab -> "Merge Queries."
+    *   Choose the second table and the matching columns, then select the join kind (e.g., Left Outer, Inner).
+
+7.  **Appending Queries (Unions):**
+    *   This stacks rows from one table on top of another, useful for combining data from identically structured files (e.g., sales data from different months).
+    *   In Power Query Editor, with one query selected, go to "Home" tab -> "Append Queries."
+    *   Choose the table(s) to append.
+
+---
+
+### Introduction to M Language
+
+Every step you perform visually in the Power Query Editor is translated into a line of code in the **M language** (also known as Power Query Formula Language). You can see and edit this code in the "Advanced Editor" within Power Query.
+
+**Example M Code (for loading and changing type of `sales_data.csv`):**
+
+```powerquery-m
+let
+    Source = Csv.Document(File.Contents("C:\path\to\your\sales_data.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"OrderID", Int64.Type}, {"Product", type text}, {"Category", type text}, {"Quantity", Int64.Type}, {"Price", type number}})
+in
+    #"Changed Type"
+```
+
+**Explanation:**
+*   `let ... in`: Defines a block of M code.
+*   `Source`: Connects to the CSV file.
+*   `#"Promoted Headers"`: Promotes the first row to column headers.
+*   `#"Changed Type"`: Changes the data types of specified columns.
+
+While you can write M code directly, most common transformations can be done visually. Understanding that M is behind the scenes helps in debugging and advanced scenarios.
+
+---
+
+### Step 4: Filtering Data
+
+Filtering allows you to narrow down your dataset to focus on specific subsets of data relevant to your analysis.
+
+**Example: Filtering for a specific Industry (e.g., "Retail")**
+
+1.  **Select the `Industry` column.**
+2.  Click the **filter icon** (down arrow) in the column header.
+3.  Uncheck "Select All" and then check **"Retail"**.
+4.  Click "OK".
+
+Power Query will add a "Filtered Rows" step to your "APPLIED STEPS," and your table will now only show transactions belonging to the "Retail" industry. You could also use "Text Filters" for more complex conditions (e.g., "Begins With," "Contains").
+
+### Step 5: Grouping Data
+
+Grouping data allows you to aggregate your data based on one or more columns, summarizing it at a higher level. This is very useful for creating summary tables for reporting.
+
+**Example: Grouping by Industry and Year to get Total Revenue and Profit**
+
+1.  Go to the **"Transform"** tab in the Power Query Editor ribbon.
+2.  Click on **"Group By"**.
+3.  In the "Group By" dialog box:
+    *   **Group by:** Select `Industry`.
+    *   Click "Add grouping" and select `Year` (the new column you created).
+    *   **New column name:** `Total Revenue`
+    *   **Operation:** `Sum`
+    *   **Column:** `Revenue`
+    *   Click "Add aggregation"
+    *   **New column name:** `Total Profit`
+    *   **Operation:** `Sum`
+    *   **Column:** `Profit`
+4.  Click "OK".
+
+Power Query will add a "Grouped Rows" step. Your table will now show one row per unique combination of `Industry` and `Year`, with the summed `Total Revenue` and `Total Profit` for each.
+
+---
+
+---
+
+## Data Visualization and Report Design
+
+### The Purpose of Data Visualization
+
+Data visualization is the graphical representation of information and data. In Power BI, its primary purposes are to:
+*   **Communicate Insights:** Make complex data understandable at a glance.
+*   **Identify Trends and Patterns:** Easily spot relationships, outliers, and developments over time.
+*   **Support Decision-Making:** Provide actionable intelligence to guide business strategies.
+*   **Engage Users:** Create interactive and intuitive experiences that encourage exploration.
+
+### Key Principles of Good Report Design
+
+Creating effective Power BI reports isn't just about dragging and dropping visuals; it's about thoughtful design.
+
+1.  **Clarity and Simplicity:**
+    *   **Less is More:** Avoid clutter. Each visual and element should serve a clear purpose.
+    *   **Easy to Understand:** Use straightforward titles, labels, and legends.
+    *   **Focus:** Highlight the most important information.
+
+2.  **Consistency:**
+    *   **Branding:** Use consistent colors, fonts, and styling across all pages and visuals.
+    *   **Layout:** Maintain a consistent layout structure for easier navigation.
+    *   **Visual Types:** Use the same type of visual for similar data comparisons (e.g., always use a bar chart for comparing sales across categories).
+
+3.  **Interactivity:**
+    *   **Slicers:** Allow users to filter data dynamically.
+    *   **Cross-Filtering/Highlighting:** Ensure visuals interact intuitively when a user selects data points.
+    *   **Drill-Through/Drill-Down:** Provide options for users to explore data at different levels of detail.
+
+4.  **Audience-Centric:**
+    *   **Know Your Audience:** Design reports with the end-users' needs, questions, and technical proficiency in mind.
+    *   **Answer Key Questions:** Ensure the report directly addresses the business questions it's meant to solve.
+
+5.  **Visual Hierarchy:**
+    *   **Prioritize:** Place the most important visuals and KPIs prominently (e.g., top-left).
+    *   **Size and Position:** Use size and position to draw attention to key elements.
+    *   **Grouping:** Group related visuals together.
+
+---
+
+### Common Visualizations in Power BI
+
+Power BI offers a rich library of built-in visuals. Here are some of the most frequently used:
+
+*   **Bar/Column Charts:** Excellent for comparing values across different categories.
+    *   *Example:* Sales by Product Category, Quantity Sold by Region.
+*   **Line Charts:** Ideal for showing trends over time.
+    *   *Example:* Monthly Revenue, Daily Customer Sign-ups.
+*   **Pie/Donut Charts:** Used to show proportions of a whole, but often less effective than bar charts for precise comparisons. Use sparingly for a few categories.
+    *   *Example:* Market Share by Product Line (if few lines).
+*   **Table/Matrix:** Displays detailed, tabular data. Tables are flat, while matrices allow for hierarchical rows and columns (like PivotTables).
+    *   *Example:* Detailed Sales Transactions, Profit by Region and Product.
+*   **Cards:** Used to display single, important key performance indicators (KPIs).
+    *   *Example:* Total Revenue, Number of Orders, Average Order Value.
+*   **Slicers:** Interactive filters that allow users to quickly segment data.
+    *   *Example:* Filter by Year, Product Category, Region.
+*   **Maps (e.g., Filled Map, Shape Map):** Visualize geographical data.
+    *   *Example:* Sales by State/Country, Customer Density.
+*   **Scatter Charts:** Show relationships between two numerical variables.
+    *   *Example:* Price vs. Quantity, Customer Age vs. Purchase Amount.
+
+---
+
+### Building a Simple Report (Conceptual Walkthrough)
+
+Let's imagine building a simple sales dashboard using your `sales_data` and the DAX measures we've created:
+
+1.  **Start with a Blank Page:** In Power BI Desktop, go to the "Report" view.
+2.  **Add Key Performance Indicators (KPIs) with Cards:**
+    *   Drag the `[Total Revenue]` measure to the canvas. Power BI will automatically create a Card visual.
+    *   Repeat for `[Number of Orders]` (if you create this measure) and `[Average Order Value]`.
+    *   Arrange them prominently at the top.
+3.  **Visualize Trends with a Line Chart:**
+    *   Select a Line Chart visual.
+    *   Drag `Dates[Date]` (from your Date Table) to the X-axis and `[Total Revenue]` to the Y-axis. This shows revenue over time.
+4.  **Compare Categories with a Bar Chart:**
+    *   Select a Column Chart visual.
+    *   Drag `sales_data[Category]` to the X-axis and `[Total Revenue]` to the Y-axis.
+5.  **Add Interactivity with Slicers:**
+    *   Select a Slicer visual.
+    *   Drag `Dates[Year]` to the Slicer field.
+    *   Add another Slicer for `sales_data[Region]`.
+6.  **Refine and Format:**
+    *   Adjust colors, fonts, and sizes for readability and consistency.
+    *   Ensure titles are clear.
+    *   Check how visuals interact when you click on a bar in the category chart or select a year in the slicer.
+
+### Interactivity: Slicers and Cross-Filtering
+
+*   **Slicers:** When you select an item in a slicer (e.g., "2023" in the Year slicer), all other visuals on the page that are connected to the data model will update to show data only for 2023.
+*   **Cross-Filtering/Highlighting:** When you click on a data point in one visual (e.g., the "Electronics" bar in your category chart), other visuals will either:
+    *   **Cross-filter:** Show only the data related to "Electronics" (e.g., the line chart will show only Electronics revenue over time).
+    *   **Cross-highlight:** Highlight the portion of their data that corresponds to "Electronics" while still showing the overall context.
+    You can control this interaction behavior in Power BI Desktop under "Format" -> "Edit Interactions."
+
+---
+
+## Data Modeling with `large_scale_data.csv`
+
+A robust data model is crucial for efficient and accurate analysis in Power BI. It defines how your tables are connected and how data flows between them.
+
+### Step 1: Creating a Dedicated Date Table
+
+As discussed earlier, a dedicated Date Table is essential for time intelligence functions and for consistent date-based filtering.
+
+1.  **Create the Table:** In Power BI Desktop, go to the **"Data"** view. Click **"New Table"** from the "Table tools" ribbon.
+2.  **Enter the DAX Formula:** Use a formula similar to the one we discussed in the "Calculated Table" section of this guide to create a dynamic date table that covers the range of dates in your `large_scale_data.csv`.
+
+    ```dax
+    Dates =
+    ADDCOLUMNS (
+        CALENDAR ( MIN ( large_scale_data[Date] ), MAX ( large_scale_data[Date] ) ),
+        "Year", YEAR ( [Date] ),
+        "Quarter", "Q" & FORMAT ( [Date], "q" ),
+        "Month Number", MONTH ( [Date] ),
+        "Month Name", FORMAT ( [Date], "mmmm" )
+    )
+    ```
+    *(Note: We're using `large_scale_data[Date]` instead of `sales_data[OrderDate]` for this example.)*
+
+3.  **Mark as Date Table:** Right-click on the new `Dates` table in the "Fields" pane, select **"Mark as date table"**, and choose the `[Date]` column.
+
+### Step 2: Establishing Relationships
+
+Now, you need to connect your `large_scale_data` (which is your fact table) to your new `Dates` table (your dimension table).
+
+1.  Go to the **"Model"** view in Power BI Desktop.
+2.  **Drag and Drop:** Drag the `Date` column from your `large_scale_data` table onto the `Date` column in your new `Dates` table.
+3.  **Verify Relationship:** Power BI will automatically create a relationship. Ensure it's a **one-to-many relationship** (from `Dates[Date]` to `large_scale_data[Date]`) with single-direction filtering (from `Dates` to `large_scale_data`).
+
+### Step 3: Understanding the Star Schema
+
+With the `large_scale_data` and `Dates` tables connected, you've started building a simple **Star Schema**:
+
+*   **Fact Table (`large_scale_data`):** Contains your quantitative measures (Revenue, Profit, Quantity) and foreign keys (Date, Industry, Region, CustomerSegment) that link to your dimension tables.
+*   **Dimension Table (`Dates`):** Contains descriptive attributes about dates (Year, Month, Quarter) that allow you to slice and dice your fact data by time.
+
+You could extend this model by creating additional dimension tables for `Industry`, `Region`, or `CustomerSegment` if you had more detailed attributes for each (e.g., `Industry` table with `IndustryName`, `IndustrySector`, `IndustryHeadquarters`). This would further enhance your model's flexibility and performance.
+
+---
+
+## DAX Measures on `large_scale_data.csv`
+
+Measures are dynamic calculations that aggregate data based on the current filter context in your report. They are essential for deriving insights from your raw data.
+
+### 1. Basic Aggregation Measures
+
+These measures provide fundamental summaries of your data.
+
+*   **Total Revenue:**
+    ```dax
+    Total Revenue = SUM(large_scale_data[Revenue])
+    ```
+    *   **Explanation:** This simply sums up all the values in the `Revenue` column of your `large_scale_data` table.
+
+*   **Total Profit:**
+    ```dax
+    Total Profit = SUM(large_scale_data[Profit])
+    ```
+    *   **Explanation:** Similar to Total Revenue, this sums all values in the `Profit` column.
+
+*   **Total Quantity Sold:**
+    ```dax
+    Total Quantity Sold = SUM(large_scale_data[Quantity])
+    ```
+    *   **Explanation:** Sums the `Quantity` of all transactions.
+
+### 2. Ratio Measure
+
+Ratio measures are great for understanding performance relative to another metric.
+
+*   **Profit Margin:**
+    ```dax
+    Profit Margin = DIVIDE([Total Profit], [Total Revenue], BLANK())
+    ```
+    *   **Explanation:** Calculates the percentage of profit relative to revenue. `DIVIDE` is used for safe division, returning `BLANK()` if `Total Revenue` is zero to prevent errors.
+
+### 3. Time Intelligence Measure
+
+Leveraging your `Dates` table, you can create powerful time-based comparisons.
+
+*   **Year-over-Year Revenue Growth:**
+    ```dax
+    YoY Revenue Growth = 
+    VAR CurrentYearRevenue = [Total Revenue]
+    VAR LastYearRevenue = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(Dates[Date]))
+    RETURN
+        DIVIDE(CurrentYearRevenue - LastYearRevenue, LastYearRevenue, BLANK())
+    ```
+    *   **Explanation:** This measure calculates the growth in revenue compared to the same period in the previous year. It uses variables for readability and `SAMEPERIODLASTYEAR` with your `Dates` table.
+
+### 4. Filtered Measure
+
+You can create measures that are pre-filtered for specific segments of your data, regardless of other filters on the report.
+
+*   **Retail Industry Revenue:**
+    ```dax
+    Retail Industry Revenue = CALCULATE(
+        [Total Revenue],
+        large_scale_data[Industry] = "Retail"
+    )
+    ```
+    *   **Explanation:** This measure will always show the total revenue specifically for the "Retail" industry, even if your report is filtered by a different industry.
+
+---
+
+## Data Visualization Ideas for `large_scale_data.csv`
+
+Effective data visualization turns your raw data and calculations into compelling stories and actionable insights. Remember the principles of good report design: clarity, consistency, interactivity, audience-centricity, and visual hierarchy.
+
+Let's outline a conceptual dashboard for your `large_scale_data.csv`:
+
+### Suggested Dashboard Layout
+
+Imagine a single report page with a clear flow of information:
+
+*   **Top Section (KPIs):** Prominent cards displaying key overall metrics.
+*   **Middle Section (Trends & Comparisons):** Charts showing performance over time and across categories.
+*   **Bottom Section (Details & Filters):** A detailed table and interactive slicers.
+
+### Specific Visuals for `large_scale_data.csv`
+
+Here are some visual suggestions and what they would convey:
+
+1.  **Cards (KPIs - Top Section):**
+    *   **`Total Revenue`**: Display the overall revenue generated.
+    *   **`Total Profit`**: Show the total profitability.
+    *   **`Profit Margin`**: Highlight the overall efficiency.
+    *   **`Total Quantity Sold`**: Indicate the volume of goods/services sold.
+    *   **`YoY Revenue Growth`**: Show the year-over-year performance change.
+
+2.  **Line Chart (Trends - Middle Section):**
+    *   **Visual:** Line Chart
+    *   **X-axis:** `Dates[Date]` (or `Dates[Year]`, `Dates[Month Name]`)
+    *   **Y-axis:** `Total Revenue`
+    *   **Purpose:** To visualize revenue trends over time, identifying seasonality, growth, or decline.
+
+3.  **Bar Chart (Comparisons - Middle Section):**
+    *   **Visual:** Clustered Column Chart or Bar Chart
+    *   **Axis:** `Industry`
+    *   **Values:** `Total Revenue`
+    *   **Purpose:** To compare revenue performance across different industries, quickly identifying top-performing or underperforming sectors.
+
+4.  **Stacked Bar Chart (Breakdown - Middle Section):**
+    *   **Visual:** Stacked Column Chart
+    *   **Axis:** `Region`
+    *   **Legend:** `Industry`
+    *   **Values:** `Total Revenue`
+    *   **Purpose:** To show the revenue contribution of each industry within different regions, revealing regional strengths or weaknesses.
+
+5.  **Table or Matrix (Details - Bottom Section):**
+    *   **Visual:** Matrix
+    *   **Rows:** `ProductCategory`, `ProductName`
+    *   **Values:** `Total Revenue`, `Total Profit`, `Profit Margin`
+    *   **Purpose:** To provide detailed breakdowns of performance by product, allowing users to drill down into specific items.
+
+6.  **Slicers (Interactivity - Bottom Section/Side Panel):**
+    *   **Slicer 1:** `Industry`
+    *   **Slicer 2:** `Region`
+    *   **Slicer 3:** `CustomerSegment`
+    *   **Slicer 4:** `Dates[Year]` (or a Date Range Slicer)
+    *   **Purpose:** To allow users to dynamically filter the entire report based on their interests, making the dashboard interactive and personalized.
+
+### Enhancing Interactivity
+
+*   **Cross-Filtering:** Ensure all visuals interact with each other. Clicking on an `Industry` in the bar chart should filter the line chart, cards, and table to show data only for that industry.
+*   **Tooltips:** Customize tooltips to show additional relevant information when a user hovers over a data point (e.g., for a bar in the industry chart, show `Total Quantity Sold` in the tooltip).
+*   **Drill-Through:** You could create a separate "Product Detail" page and enable drill-through from the `ProductCategory` or `ProductName` in your table/matrix to see more granular details about selected products.
+
+By combining these visuals and leveraging interactivity, you can create a powerful and insightful Power BI report from your `large_scale_data.csv`.
+
+---
+
+---

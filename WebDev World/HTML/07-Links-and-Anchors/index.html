@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Links and Anchors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>HTML Links and Anchors Demonstration</h1>
+
+    <section>
+        <h2>External Links</h2>
+        <p>This is a link to an <a href="https://www.google.com" target="_blank">external website (Google)</a> that opens in a new tab.</p>
+        <p>This is another link to <a href="https://www.wikipedia.org">Wikipedia</a> that opens in the same tab.</p>
+    </section>
+
+    <section>
+        <h2>Internal Links (within the same page)</h2>
+        <p>Go to <a href="#section1">Section 1</a></p>
+        <p>Go to <a href="#section2">Section 2</a></p>
+        <p>Go to <a href="#top">Back to Top</a></p>
+    </section>
+
+    <section id="section1">
+        <h3>Section 1</h3>
+        <p>This is the content for Section 1. You can link directly to this part of the page.</p>
+        <p><a href="#top">Back to Top</a></p>
+    </section>
+
+    <section id="section2">
+        <h3>Section 2</h3>
+        <p>This is the content for Section 2. Internal links are useful for long pages.</p>
+        <p><a href="#top">Back to Top</a></p>
+    </section>
+
+    <section>
+        <h2>Mailto and Tel Links</h2>
+        <p>Send an <a href="mailto:test@example.com?subject=Hello&body=This is a test email.">email to us</a>.</p>
+        <p>Call us at <a href="tel:+1234567890">+1 (234) 567-890</a>.</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

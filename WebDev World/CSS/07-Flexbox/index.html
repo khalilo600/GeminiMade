@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Flexbox Demonstration</h1>
+
+    <section>
+        <h2>Flex Container Properties</h2>
+        <h3>`flex-direction: row` (default)</h3>
+        <div class="flex-container flex-row">
+            <div class="flex-item">1</div>
+            <div class="flex-item">2</div>
+            <div class="flex-item">3</div>
+        </div>
+
+        <h3>`flex-direction: column`</h3>
+        <div class="flex-container flex-column">
+            <div class="flex-item">1</div>
+            <div class="flex-item">2</div>
+            <div class="flex-item">3</div>
+        </div>
+
+        <h3>`justify-content: center`</h3>
+        <div class="flex-container justify-center">
+            <div class="flex-item">1</div>
+            <div class="flex-item">2</div>
+            <div class="flex-item">3</div>
+        </div>
+
+        <h3>`align-items: flex-end`</h3>
+        <div class="flex-container align-end">
+            <div class="flex-item">1</div>
+            <div class="flex-item short">2</div>
+            <div class="flex-item">3</div>
+        </div>
+
+        <h3>`flex-wrap: wrap`</h3>
+        <div class="flex-container flex-wrap">
+            <div class="flex-item">1</div>
+            <div class="flex-item">2</div>
+            <div class="flex-item">3</div>
+            <div class="flex-item">4</div>
+            <div class="flex-item">5</div>
+            <div class="flex-item">6</div>
+        </div>
+
+        <h3>`align-content: space-between` (with `flex-wrap`)</h3>
+        <div class="flex-container align-content-between flex-wrap-large">
+            <div class="flex-item">1</div>
+            <div class="flex-item">2</div>
+            <div class="flex-item">3</div>
+            <div class="flex-item">4</div>
+            <div class="flex-item">5</div>
+            <div class="flex-item">6</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Flex Item Properties</h2>
+        <h3>`flex-grow`</h3>
+        <div class="flex-container">
+            <div class="flex-item">1</div>
+            <div class="flex-item grow-2">2 (grow: 2)</div>
+            <div class="flex-item">3</div>
+        </div>
+
+        <h3>`order`</h3>
+        <div class="flex-container">
+            <div class="flex-item order-3">1 (order: 3)</div>
+            <div class="flex-item order-1">2 (order: 1)</div>
+            <div class="flex-item order-2">3 (order: 2)</div>
+        </div>
+
+        <h3>`align-self: center`</h3>
+        <div class="flex-container align-items-stretch">
+            <div class="flex-item">1</div>
+            <div class="flex-item align-self-center">2 (align-self: center)</div>
+            <div class="flex-item">3</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

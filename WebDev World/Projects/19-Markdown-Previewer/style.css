@@ -1,0 +1,109 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+.editor-area {
+    display: flex;
+    gap: 20px;
+    min-height: 500px;
+}
+
+#markdownInput,
+.preview-area {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1.1em;
+    line-height: 1.6;
+    outline: none;
+    resize: none;
+    overflow-y: auto;
+}
+
+#markdownInput {
+    background-color: #f8f9fa;
+}
+
+.preview-area {
+    background-color: #ffffff;
+    text-align: left;
+}
+
+.preview-area h1, .preview-area h2, .preview-area h3, .preview-area h4, .preview-area h5, .preview-area h6 {
+    color: #34495e;
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+}
+
+.preview-area p {
+    margin-bottom: 1em;
+}
+
+.preview-area pre {
+    background-color: #ecf0f1;
+    padding: 10px;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+.preview-area code {
+    font-family: 'Courier New', monospace;
+    background-color: #ecf0f1;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+.preview-area blockquote {
+    border-left: 4px solid #bdc3c7;
+    padding-left: 10px;
+    color: #7f8c8d;
+    margin: 1em 0;
+}
+
+.preview-area ul,
+.preview-area ol {
+    margin-left: 20px;
+    margin-bottom: 1em;
+}
+
+.preview-area table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1em;
+}
+
+.preview-area th,
+.preview-area td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.preview-area th {
+    background-color: #f2f2f2;
+}

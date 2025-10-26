@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>02 Variables and Data Types</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>02 Variables and Data Types</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Declaring Variables:</h2>
+            <p>Variables are containers for storing data values. In JavaScript, you can declare variables using <code>var</code>, <code>let</code>, and <code>const</code>.</p>
+
+            <h3><code>var</code> (Legacy)</h3>
+            <pre><code>var greeting = "Hello";</code></pre>
+            <p><code>var</code> declarations are globally scoped or function/locally scoped. They are hoisted to the top of their scope.</p>
+
+            <h3><code>let</code> (ES6+)</h3>
+            <pre><code>let count = 0;</code></pre>
+            <p><code>let</code> declares a block-scoped local variable. <code>let</code> is not hoisted.</p>
+
+            <h3><code>const</code> (ES6+)</h3>
+            <pre><code>const PI = 3.14159;
+const user = { name: "Alice" };
+user.name = "Bob"; // This is allowed
+// PI = 3.0; // This would cause an error</code></pre>
+            <p><code>const</code> declares a block-scoped, read-only named constant. <code>const</code> variables must be initialized at declaration and cannot be reassigned. For objects and arrays, their <em>contents</em> can still be modified.</p>
+        </section>
+
+        <section>
+            <h2>JavaScript Data Types:</h2>
+            <p>JavaScript has several data types, categorized into primitive and non-primitive (object) types.</p>
+
+            <h3>Primitive Data Types:</h3>
+            <ol>
+                <li><strong><code>String</code>:</strong> Represents textual data. <pre><code>let name = "John Doe";</code></pre></li>
+                <li><strong><code>Number</code>:</strong> Represents both integer and floating-point numbers. <pre><code>let age = 30;
+let price = 19.99;</code></pre></li>
+                <li><strong><code>Boolean</code>:</strong> Represents a logical entity: <code>true</code> or <code>false</code>. <pre><code>let isActive = true;</code></pre></li>
+                <li><strong><code>Undefined</code>:</strong> A variable that has been declared but not assigned a value. <pre><code>let city; // city is undefined</code></pre></li>
+                <li><strong><code>Null</code>:</strong> Represents the intentional absence of any object value. <pre><code>let car = null;</code></pre></li>
+                <li><strong><code>Symbol</code>:</strong> (ES6+) A unique and immutable primitive value. <pre><code>const id = Symbol('id');</code></pre></li>
+                <li><strong><code>BigInt</code>:</strong> (ES2020+) Represents whole numbers larger than 2^53 - 1. <pre><code>const largeNumber = 1234567890123456789012345678901234567890n;</code></pre></li>
+            </ol>
+
+            <h3>Non-Primitive Data Type:</h3>
+            <ul>
+                <li><strong><code>Object</code>:</strong> A collection of properties. Arrays and functions are also types of objects.
+                    <pre><code>let person = {
+  firstName: "Jane",
+  lastName: "Doe",
+  age: 25
+};
+
+let colors = ["red", "green", "blue"]; // Array is an object
+
+function greet() { // Function is an object
+  console.log("Hello!");
+}</code></pre>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Type Coercion:</h2>
+            <p>JavaScript is a dynamically typed language and performs type coercion automatically.</p>
+            <pre><code>let x = 5 + "5"; // x is "55" (number to string coercion)
+let y = 5 * "5"; // y is 25 (string to number coercion)</code></pre>
+        </section>
+
+        <section>
+            <h2>Interactive Example:</h2>
+            <button id="demonstrateButton">Demonstrate Variables & Data Types</button>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Variables and Data Types</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

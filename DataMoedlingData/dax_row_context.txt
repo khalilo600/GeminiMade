@@ -1,0 +1,45 @@
+-- DAX Row Context Examples
+
+-- Row context is the "current row" being evaluated. It's implicitly created when iterating functions (like SUMX, AVERAGEX) or calculated columns are used.
+-- Understanding row context is crucial for writing correct DAX expressions that operate on a row-by-row basis.
+
+-- 1. Basic Row Context in a Calculated Column
+-- Purpose: Calculate the Net Price for each sales line item.
+-- Calculated Column in 'Sales' table:
+-- Net Price = Sales[Quantity] * RELATED(Products[Price]) * (1 - Sales[Discount])
+-- Explanation: For each row in the Sales table, DAX looks at the values in that specific row (Sales[Quantity], Sales[Discount]) and uses RELATED to fetch the corresponding Price from the Products table based on the relationship. This calculation happens for each row independently.
+
+-- 2. Row Context with SUMX()
+-- Purpose: Calculate the total profit by iterating through each sales row.
+-- Measure:
+-- Total Profit (SUMX) = SUMX(Sales, Sales[Profit])
+-- Explanation: SUMX iterates row by row over the Sales table. In each row, it evaluates the expression Sales[Profit] (which is already a calculated column based on row context) and then sums up these individual profit values.
+
+-- 3. Row Context with AVERAGEX()
+-- Purpose: Calculate the average profit per sales transaction.
+-- Measure:
+-- Average Profit per Sale = AVERAGEX(Sales, Sales[Profit])
+-- Explanation: AVERAGEX iterates row by row over the Sales table, evaluates Sales[Profit] for each row, and then calculates the average of these profit values.
+
+-- 4. Row Context and RELATED()
+-- Purpose: Access values from a related table in a row context.
+-- Example: Calculate the sales amount including the product category.
+-- Calculated Column in 'Sales' table:
+-- Sales with Category = Sales[TotalSale] & " (" & RELATED(Products[Category]) & ")"
+-- Explanation: RELATED allows you to retrieve a value from the "one" side of a one-to-many relationship (or from the "many" side if the relationship is many-to-one and unique values are guaranteed) when you are in a row context on the "many" side. Here, for each sales row, it fetches the Category from the related Product.
+
+-- 5. Row Context and RELATEDTABLE()
+-- Purpose: Access values from the "many" side of a relationship when in a row context on the "one" side.
+-- Example: Calculate the number of sales for each product.
+-- Calculated Column in 'Products' table:
+-- Number of Sales for Product = COUNTROWS(RELATEDTABLE(Sales))
+-- Explanation: When in a row context on the Products table, RELATEDTABLE(Sales) returns a table of all sales rows related to the current product. COUNTROWS then counts these rows.
+
+-- 6. Row Context Transition (Implicit CALCULATE)
+-- Purpose: Calculate the total sales for each customer within a calculated column in the Customers table.
+-- Calculated Column in 'Customers' table:
+-- Total Sales for This Customer =
+-- CALCULATE(
+--     SUM(Sales[TotalSale])
+-- )
+-- Explanation: When a measure (like SUM(Sales[TotalSale])) is used in a row context (e.g., in a calculated column), an implicit CALCULATE is added around it. This causes the row context to transition into a filter context. So, for each customer row, it filters the Sales table for that specific CustomerID and then sums the TotalSale.

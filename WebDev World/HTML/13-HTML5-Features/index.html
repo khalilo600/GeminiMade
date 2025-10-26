@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Features</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>HTML5 Features Demonstration</h1>
+        <nav>
+            <ul>
+                <li><a href="#semantic">Semantic Elements</a></li>
+                <li><a href="#forms">New Form Inputs</a></li>
+                <li><a href="#multimedia">Multimedia</a></li>
+                <li><a href="#canvas">Canvas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="semantic">
+            <h2>Semantic Elements</h2>
+            <article>
+                <h3>Article Example</h3>
+                <p>Using <code>&lt;article&gt;</code> and <code>&lt;section&gt;</code> for better document structure.</p>
+            </article>
+            <aside>
+                <h3>Aside Content</h3>
+                <p>Related information, like a sidebar.</p>
+            </aside>
+        </section>
+
+        <section id="forms">
+            <h2>New Form Input Types</h2>
+            <form>
+                <div class="form-group">
+                    <label for="date">Date:</label>
+                    <input type="date" id="date" name="date">
+                </div>
+                <div class="form-group">
+                    <label for="time">Time:</label>
+                    <input type="time" id="time" name="time">
+                </div>
+                <div class="form-group">
+                    <label for="color">Color Picker:</label>
+                    <input type="color" id="color" name="color" value="#ff0000">
+                </div>
+                <div class="form-group">
+                    <label for="range">Range (0-100):</label>
+                    <input type="range" id="range" name="range" min="0" max="100" value="50">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="test@example.com">
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section id="multimedia">
+            <h2>Multimedia Elements</h2>
+            <h3>Video</h3>
+            <video controls width="320" height="240">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <section id="canvas">
+            <h2>Canvas Element</h2>
+            <canvas id="myCanvas" width="400" height="200" style="border:1px solid #000;"></canvas>
+            <p>A simple rectangle drawn on the canvas using JavaScript.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 HTML5 Features</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

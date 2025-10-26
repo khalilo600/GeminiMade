@@ -1,0 +1,81 @@
+### 5. Human Resources (HR) Database
+
+**Main Forms:**
+
+*   **Employees Form:**
+    *   **Purpose:** Primary interface for adding, editing, and viewing employee details.
+    *   **Fields:** `EmployeeID`, `FirstName`, `LastName`, `Email`, `PhoneNumber`, `HireDate`, `DepartmentID`, `PositionID`.
+    *   **Controls:** Combo boxes for `DepartmentID` and `PositionID`.
+*   **Departments Form:**
+    *   **Purpose:** Manage department information.
+    *   **Fields:** `DepartmentID`, `DepartmentName`.
+*   **Positions Form:**
+    *   **Purpose:** Manage job position details.
+    *   **Fields:** `PositionID`, `PositionTitle`, `DepartmentID`.
+    *   **Controls:** Combo box for `DepartmentID`.
+*   **Salaries Form:**
+    *   **Purpose:** Manage employee salary history.
+    *   **Fields:** `SalaryID`, `EmployeeID`, `Amount`, `EffectiveDate`, `EndDate`.
+    *   **Controls:** Combo box for `EmployeeID`.
+*   **Benefits Form:**
+    *   **Purpose:** Manage employee benefits enrollment.
+    *   **Fields:** `BenefitID`, `EmployeeID`, `BenefitType`, `EnrollmentDate`, `Status`.
+    *   **Controls:** Combo box for `EmployeeID`.
+*   **Performance Reviews Form:**
+    *   **Purpose:** Manage employee performance reviews.
+    *   **Fields:** `ReviewID`, `EmployeeID`, `ReviewDate`, `ReviewerID`, `Rating`, `Comments`.
+    *   **Controls:** Combo boxes for `EmployeeID` and `ReviewerID`.
+*   **User Accounts Form:**
+    *   **Purpose:** Manage HR system user accounts.
+    *   **Fields:** `AccountID`, `Username`, `Email`, `PasswordHash`, `CreatedAt`.
+*   **Access Roles Form:**
+    *   **Purpose:** Define access roles for HR system users.
+    *   **Fields:** `RoleID`, `RoleName`.
+
+**Nested Forms (Subforms):**
+
+*   **Employee Details Form (Main Form: Employees):**
+    *   **Subform 1: Salary History Subform:**
+        *   **Purpose:** Display all past and current salary records for the employee.
+        *   **Fields:** `Amount`, `EffectiveDate`, `EndDate`.
+        *   **Link:** `EmployeeID` (Main) to `EmployeeID` (Subform).
+    *   **Subform 2: Performance Reviews Subform:**
+        *   **Purpose:** Show all performance reviews for the employee.
+        *   **Fields:** `ReviewDate`, `ReviewerName` (from Employees), `Rating`, `Comments`.
+        *   **Link:** `EmployeeID` (Main) to `EmployeeID` (Subform).
+    *   **Subform 3: Benefits Enrollment Subform:**
+        *   **Purpose:** Display all benefits enrolled by the employee.
+        *   **Fields:** `BenefitType`, `EnrollmentDate`, `Status`.
+        *   **Link:** `EmployeeID` (Main) to `EmployeeID` (Subform).
+*   **Department Details Form (Main Form: Departments):**
+    *   **Subform 1: Employees in Department Subform:**
+        *   **Purpose:** List all employees belonging to this department.
+        *   **Fields:** `FirstName`, `LastName`, `PositionTitle` (from Positions), `Email`.
+        *   **Link:** `DepartmentID` (Main) to `DepartmentID` (Subform).
+    *   **Subform 2: Positions in Department Subform:**
+        *   **Purpose:** List all job positions defined for this department.
+        *   **Fields:** `PositionTitle`.
+        *   **Link:** `DepartmentID` (Main) to `DepartmentID` (Subform).
+*   **User Account Details Form (Main Form: UserAccounts):**
+    *   **Subform: User Access Roles Subform:**
+        *   **Purpose:** Show all access roles assigned to the HR system user.
+        *   **Fields:** `RoleName` (from AccessRoles).
+        *   **Link:** `AccountID` (Main) to `AccountID` (Subform).
+
+**Other Access Features:**
+
+*   **Navigation Form:**
+    *   A central "Dashboard" with buttons to open main forms (Employees, Departments, UserAccounts, etc.) and key reports.
+*   **Reports:**
+    *   **Employee Directory:** A comprehensive report of all employees, their contact info, department, and position.
+    *   **Department Roster:** A detailed report of employees within a specific department.
+    *   **Upcoming Performance Reviews:** A report listing employees whose reviews are due soon.
+*   **Queries:**
+    *   **Employees_ByDepartment:** Filter employees by department.
+    *   **Salaries_ByPosition:** Compare average salaries across different positions.
+    *   **PerformanceReview_Search:** Find performance reviews based on employee name or rating.
+    *   **Users_withAdminAccess:** List user accounts with administrator access role.
+*   **Macros/VBA:**
+    *   **New Employee Onboarding Wizard:** A guided macro/form to add a new employee, including initial salary and benefit enrollment.
+    *   **Calculate Tenure:** A VBA function to calculate an employee's tenure since their `HireDate`.
+    *   **Automated Reminders:** Macros to send automated email reminders for upcoming performance reviews or benefit enrollment deadlines (requires integration or specific email setup).

@@ -1,0 +1,101 @@
+ProductID,ProductName,Category,Supplier
+1,Laptop,Electronics,Russell-Stafford
+2,Smartphone,Electronics,Meyer Ltd
+3,Tablet,Electronics,Jackson LLC
+4,Headphones,Electronics,Reynolds-Brennan
+5,Monitor,Electronics,Reynolds-Brennan
+6,Camera,Electronics,"Cole, Franklin and Henry"
+7,Smartwatch,Electronics,Meyer Ltd
+8,Drone,Electronics,Hinton Ltd
+9,Science Fiction Novel,Books,"Cole, Franklin and Henry"
+10,History Book,Books,Russell-Stafford
+11,Cookbook,Books,Durham-Hartman
+12,Biography,Books,Durham-Hartman
+13,Fantasy Novel,Books,"Spencer, Jones and Barnes"
+14,Thriller,Books,"Cole, Franklin and Henry"
+15,Self-Help Book,Books,Russell-Stafford
+16,Coffee Maker,Home Goods,Butler-Callahan
+17,Blender,Home Goods,"Spencer, Jones and Barnes"
+18,Toaster,Home Goods,Jackson LLC
+19,Vacuum Cleaner,Home Goods,"Rangel, Gonzales and Kennedy"
+20,Dinnerware Set,Home Goods,Jackson LLC
+21,Air Fryer,Home Goods,Butler-Callahan
+22,Robot Vacuum,Home Goods,Russell-Stafford
+23,T-Shirt,Apparel,Jackson LLC
+24,Jeans,Apparel,Mcconnell Ltd
+25,Jacket,Apparel,Jenkins-Chapman
+26,Sneakers,Apparel,Garcia Ltd
+27,Dress Shirt,Apparel,Butler-Callahan
+28,Hoodie,Apparel,"Gutierrez, Williams and Bradley"
+29,Socks,Apparel,Jackson LLC
+30,Basketball,Sports,"Cole, Franklin and Henry"
+31,Yoga Mat,Sports,"Spencer, Jones and Barnes"
+32,Dumbbells,Sports,Jackson LLC
+33,Running Shoes,Sports,Vang-Price
+34,Tent,Sports,Russell-Stafford
+35,Bicycle,Sports,Jenkins-Chapman
+36,Football,Sports,Hinton Ltd
+37,Milk,Groceries,Berry and Sons
+38,Bread,Groceries,"Thomas, Decker and Miller"
+39,Eggs,Groceries,Garcia Ltd
+40,Cheese,Groceries,Parsons and Sons
+41,Apples,Groceries,"Spencer, Jones and Barnes"
+42,Bananas,Groceries,Reynolds-Brennan
+43,Coffee,Groceries,"Cole, Franklin and Henry"
+44,Tea,Groceries,Russell-Stafford
+45,Half Thank,Home Goods,Ford LLC
+46,Customer Color,Electronics,"Spencer, Jones and Barnes"
+47,Chance Indeed,Sports,Meyer Ltd
+48,Group Marriage,Groceries,"Gutierrez, Williams and Bradley"
+49,View Cup,Electronics,Durham-Hartman
+50,Fight Coach,Sports,Meyer Ltd
+51,Administration Point,Groceries,"Cole, Franklin and Henry"
+52,At Live,Sports,Butler-Callahan
+53,Job Feel,Groceries,"Thomas, Decker and Miller"
+54,Trip Doctor,Groceries,Jenkins-Chapman
+55,Onto Put,Sports,Jackson LLC
+56,Bit Of,Sports,"Thomas, Decker and Miller"
+57,Into Energy,Books,Reynolds-Brennan
+58,Prove Analysis,Groceries,Butler-Callahan
+59,Certainly Political,Books,"Cole, Franklin and Henry"
+60,Power Sure,Home Goods,"Cole, Franklin and Henry"
+61,Significant Street,Apparel,Russell-Stafford
+62,Not Meet,Sports,Ford LLC
+63,Need Mother,Books,Reynolds-Brennan
+64,Gas People,Electronics,"Jimenez, Adams and Doyle"
+65,Foreign Available,Books,Hinton Ltd
+66,Campaign Trip,Sports,Parsons and Sons
+67,Happy Floor,Home Goods,Vang-Price
+68,Type Until,Sports,"Thomas, Decker and Miller"
+69,Character End,Apparel,Berry and Sons
+70,Task Red,Electronics,Jackson LLC
+71,Party Know,Apparel,"Rangel, Gonzales and Kennedy"
+72,Decide Rule,Sports,"Cole, Franklin and Henry"
+73,Whether Might,Books,Hinton Ltd
+74,Same List,Groceries,Mcconnell Ltd
+75,Whose Many,Books,Jenkins-Chapman
+76,Through Make,Sports,Hinton Ltd
+77,Rather Culture,Sports,Hinton Ltd
+78,City Arm,Books,"Gutierrez, Williams and Bradley"
+79,Product Prevent,Electronics,Durham-Hartman
+80,List Explain,Groceries,"Thomas, Decker and Miller"
+81,Yet Candidate,Books,"Gutierrez, Williams and Bradley"
+82,Recognize Society,Home Goods,"Cole, Franklin and Henry"
+83,Perhaps Explain,Sports,Durham-Hartman
+84,Attack Black,Sports,"Thomas, Decker and Miller"
+85,Hand Source,Groceries,Meyer Ltd
+86,See Push,Electronics,Durham-Hartman
+87,Candidate Program,Apparel,"Jimenez, Adams and Doyle"
+88,Bit Firm,Sports,Garcia Ltd
+89,Include Somebody,Sports,Ford LLC
+90,Kind Walk,Groceries,"Jimenez, Adams and Doyle"
+91,Those Bar,Apparel,Hinton Ltd
+92,May Management,Groceries,"Gutierrez, Williams and Bradley"
+93,Always Itself,Home Goods,Garcia Ltd
+94,Town Manager,Home Goods,Garcia Ltd
+95,Across Bank,Apparel,Russell-Stafford
+96,Also Drug,Electronics,"Thomas, Decker and Miller"
+97,Song Recently,Electronics,Berry and Sons
+98,Care Defense,Groceries,Berry and Sons
+99,Safe Word,Sports,Meyer Ltd
+100,Station Street,Apparel,Durham-Hartman

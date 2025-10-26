@@ -1,0 +1,1001 @@
+department_id,department_name
+1,Ergonomist
+2,Music tutor
+3,Health service manager
+4,Health physicist
+5,Secondary school teacher
+6,Nature conservation officer
+7,"Engineer, site"
+8,"Designer, television/film set"
+9,"Engineer, electronics"
+10,Financial risk analyst
+11,Public librarian
+12,Speech and language therapist
+13,"Embryologist, clinical"
+14,Diplomatic Services operational officer
+15,Lawyer
+16,"Psychologist, educational"
+17,Secretary/administrator
+18,Colour technologist
+19,"Programmer, multimedia"
+20,Financial planner
+21,Radio producer
+22,Risk manager
+23,Building surveyor
+24,Youth worker
+25,"Restaurant manager, fast food"
+26,Archivist
+27,Landscape architect
+28,Visual merchandiser
+29,Ship broker
+30,Printmaker
+31,"Therapist, speech and language"
+32,Energy manager
+33,"Therapist, music"
+34,Chiropodist
+35,Pensions consultant
+36,Land/geomatics surveyor
+37,Applications developer
+38,Mechanical engineer
+39,"Nurse, learning disability"
+40,"Scientist, forensic"
+41,"Therapist, occupational"
+42,Toxicologist
+43,Advertising copywriter
+44,"Pharmacist, community"
+45,"Therapist, art"
+46,"Designer, graphic"
+47,"Programmer, systems"
+48,English as a second language teacher
+49,Music therapist
+50,Dance movement psychotherapist
+51,"Development worker, international aid"
+52,Mental health nurse
+53,Banker
+54,"Surveyor, quantity"
+55,"Engineer, building services"
+56,Network engineer
+57,"Teacher, secondary school"
+58,Logistics and distribution manager
+59,Broadcast engineer
+60,Best boy
+61,Immunologist
+62,"Designer, graphic"
+63,Tax adviser
+64,Barrister
+65,Information officer
+66,Plant breeder/geneticist
+67,"Programme researcher, broadcasting/film/video"
+68,Claims inspector/assessor
+69,Occupational hygienist
+70,Primary school teacher
+71,"Sound technician, broadcasting/film/video"
+72,"Copywriter, advertising"
+73,Advertising art director
+74,Aid worker
+75,"Scientist, physiological"
+76,"Radiographer, diagnostic"
+77,Nature conservation officer
+78,Public house manager
+79,"Surveyor, insurance"
+80,Geophysicist/field seismologist
+81,Legal executive
+82,Water engineer
+83,Chiropodist
+84,"Psychologist, counselling"
+85,"Engineer, agricultural"
+86,Agricultural consultant
+87,Chief Strategy Officer
+88,Electronics engineer
+89,Psychotherapist
+90,Health visitor
+91,"Engineer, broadcasting (operations)"
+92,"Scientist, research (medical)"
+93,"Production assistant, television"
+94,"Administrator, local government"
+95,Arts administrator
+96,Travel agency manager
+97,Operations geologist
+98,Field trials officer
+99,Emergency planning/management officer
+100,Interior and spatial designer
+101,Immunologist
+102,"Teacher, adult education"
+103,Actor
+104,Armed forces training and education officer
+105,"Surveyor, land/geomatics"
+106,Broadcast presenter
+107,Travel agency manager
+108,Forest/woodland manager
+109,Quarry manager
+110,English as a second language teacher
+111,Textile designer
+112,Energy engineer
+113,Claims inspector/assessor
+114,"Therapist, nutritional"
+115,Chief Strategy Officer
+116,"Presenter, broadcasting"
+117,"Engineer, materials"
+118,"Merchandiser, retail"
+119,"Producer, radio"
+120,Midwife
+121,Tourist information centre manager
+122,"Engineer, petroleum"
+123,Environmental education officer
+124,"Psychologist, forensic"
+125,Mining engineer
+126,"Physicist, medical"
+127,Education administrator
+128,Research scientist (medical)
+129,Astronomer
+130,Adult guidance worker
+131,Information officer
+132,"Designer, exhibition/display"
+133,Ambulance person
+134,Financial adviser
+135,Company secretary
+136,Solicitor
+137,Public relations account executive
+138,"Librarian, academic"
+139,Medical secretary
+140,Fine artist
+141,Television production assistant
+142,Chartered loss adjuster
+143,Media buyer
+144,"Surveyor, hydrographic"
+145,"Surveyor, mining"
+146,Archaeologist
+147,Nature conservation officer
+148,Dealer
+149,Fitness centre manager
+150,Chief Marketing Officer
+151,"Sound technician, broadcasting/film/video"
+152,Information systems manager
+153,"Physicist, medical"
+154,Insurance risk surveyor
+155,Maintenance engineer
+156,Product/process development scientist
+157,Lexicographer
+158,"Journalist, broadcasting"
+159,"Engineer, mining"
+160,Mudlogger
+161,Midwife
+162,Graphic designer
+163,"Surveyor, hydrographic"
+164,Special educational needs teacher
+165,"Lecturer, higher education"
+166,Manufacturing engineer
+167,Human resources officer
+168,Tourism officer
+169,"Presenter, broadcasting"
+170,Geoscientist
+171,Charity fundraiser
+172,"Conservator, museum/gallery"
+173,Dietitian
+174,Chartered accountant
+175,Homeopath
+176,Architectural technologist
+177,"Designer, furniture"
+178,Passenger transport manager
+179,Television camera operator
+180,"Conservation officer, historic buildings"
+181,Speech and language therapist
+182,Acupuncturist
+183,Veterinary surgeon
+184,Freight forwarder
+185,Building surveyor
+186,Insurance account manager
+187,Learning disability nurse
+188,Tax adviser
+189,Clinical embryologist
+190,"Engineer, agricultural"
+191,"Teacher, secondary school"
+192,Astronomer
+193,Futures trader
+194,"Psychologist, clinical"
+195,Chief Marketing Officer
+196,"Programme researcher, broadcasting/film/video"
+197,Commercial horticulturist
+198,Mining engineer
+199,Hydrogeologist
+200,Biomedical scientist
+201,Quarry manager
+202,Copy
+203,Diagnostic radiographer
+204,Neurosurgeon
+205,Logistics and distribution manager
+206,Early years teacher
+207,Marine scientist
+208,Mudlogger
+209,"Buyer, retail"
+210,"Psychologist, occupational"
+211,Volunteer coordinator
+212,Marketing executive
+213,Phytotherapist
+214,Archaeologist
+215,"Nurse, adult"
+216,"Accountant, chartered"
+217,Soil scientist
+218,Museum/gallery exhibitions officer
+219,"Conservation officer, historic buildings"
+220,Immigration officer
+221,"Engineer, communications"
+222,Homeopath
+223,Risk manager
+224,Industrial buyer
+225,Race relations officer
+226,Commercial horticulturist
+227,Intelligence analyst
+228,Food technologist
+229,Geophysicist/field seismologist
+230,Tour manager
+231,Tree surgeon
+232,Science writer
+233,Architect
+234,"Horticulturist, amenity"
+235,Furniture designer
+236,Hotel manager
+237,"Solicitor, Scotland"
+238,"Nurse, learning disability"
+239,Educational psychologist
+240,Senior tax professional/tax inspector
+241,"Engineer, electronics"
+242,Systems analyst
+243,Secondary school teacher
+244,Comptroller
+245,Applications developer
+246,Industrial/product designer
+247,"Scientist, marine"
+248,Barrister's clerk
+249,Landscape architect
+250,Interpreter
+251,Physiological scientist
+252,"Programme researcher, broadcasting/film/video"
+253,Art therapist
+254,Emergency planning/management officer
+255,Waste management officer
+256,Building surveyor
+257,"Therapist, drama"
+258,"Designer, textile"
+259,Tour manager
+260,"Engineer, energy"
+261,Pathologist
+262,Information systems manager
+263,Materials engineer
+264,Food technologist
+265,Arts administrator
+266,Chartered management accountant
+267,"Teacher, music"
+268,Barista
+269,"Psychologist, counselling"
+270,Public relations officer
+271,"Pharmacist, hospital"
+272,Quality manager
+273,Dentist
+274,Advertising copywriter
+275,Travel agency manager
+276,Maintenance engineer
+277,Interior and spatial designer
+278,Risk analyst
+279,Radiation protection practitioner
+280,Music therapist
+281,"Loss adjuster, chartered"
+282,"Buyer, industrial"
+283,Clinical biochemist
+284,"Scientist, audiological"
+285,"Engineer, production"
+286,Mining engineer
+287,Trading standards officer
+288,Ranger/warden
+289,Tourism officer
+290,Actuary
+291,Housing manager/officer
+292,Clinical biochemist
+293,Trading standards officer
+294,Food technologist
+295,Fast food restaurant manager
+296,"Teacher, secondary school"
+297,"Nurse, mental health"
+298,Legal secretary
+299,Multimedia programmer
+300,"Journalist, newspaper"
+301,Holiday representative
+302,Optometrist
+303,Best boy
+304,Patent examiner
+305,Ecologist
+306,Commissioning editor
+307,Public affairs consultant
+308,Food technologist
+309,Geophysical data processor
+310,"Lighting technician, broadcasting/film/video"
+311,Public relations account executive
+312,Dramatherapist
+313,"Engineer, structural"
+314,Charity officer
+315,"Presenter, broadcasting"
+316,Actuary
+317,Water quality scientist
+318,"Merchandiser, retail"
+319,Teaching laboratory technician
+320,"Programmer, multimedia"
+321,Artist
+322,Contractor
+323,"Engineer, land"
+324,"Engineer, civil (consulting)"
+325,Technical author
+326,Web designer
+327,Careers adviser
+328,Wellsite geologist
+329,Probation officer
+330,"Scientist, biomedical"
+331,Financial trader
+332,Purchasing manager
+333,Public affairs consultant
+334,Pharmacologist
+335,Clothing/textile technologist
+336,Magazine features editor
+337,Solicitor
+338,Podiatrist
+339,Herpetologist
+340,Company secretary
+341,Tax inspector
+342,Neurosurgeon
+343,Homeopath
+344,Barista
+345,Music tutor
+346,Data scientist
+347,Agricultural consultant
+348,Phytotherapist
+349,Clinical psychologist
+350,Drilling engineer
+351,Bonds trader
+352,Bookseller
+353,Legal secretary
+354,"Accountant, chartered"
+355,"Conservator, museum/gallery"
+356,Maintenance engineer
+357,Archaeologist
+358,Energy engineer
+359,"Civil engineer, contracting"
+360,Call centre manager
+361,Archivist
+362,Art therapist
+363,Editorial assistant
+364,Tourism officer
+365,Armed forces operational officer
+366,Glass blower/designer
+367,Midwife
+368,Advertising art director
+369,Community arts worker
+370,"Accountant, chartered management"
+371,"Administrator, education"
+372,Clinical biochemist
+373,"Embryologist, clinical"
+374,Senior tax professional/tax inspector
+375,Warden/ranger
+376,Facilities manager
+377,"Biochemist, clinical"
+378,Dance movement psychotherapist
+379,Agricultural consultant
+380,Animal technologist
+381,Information officer
+382,"Scientist, water quality"
+383,"Engineer, civil (contracting)"
+384,"Buyer, industrial"
+385,Prison officer
+386,"Surveyor, building"
+387,Research scientist (physical sciences)
+388,"Geologist, engineering"
+389,Furniture conservator/restorer
+390,"Teacher, music"
+391,"Psychologist, counselling"
+392,Contractor
+393,Product designer
+394,Chartered certified accountant
+395,Architectural technologist
+396,Newspaper journalist
+397,Trade mark attorney
+398,Media planner
+399,Ceramics designer
+400,"Physicist, medical"
+401,Database administrator
+402,"Designer, interior/spatial"
+403,Ship broker
+404,Licensed conveyancer
+405,Archivist
+406,Herpetologist
+407,Ship broker
+408,English as a second language teacher
+409,Insurance broker
+410,Volunteer coordinator
+411,Data processing manager
+412,Medical physicist
+413,Human resources officer
+414,"Education officer, museum"
+415,Broadcast journalist
+416,Clinical research associate
+417,Hotel manager
+418,"Psychologist, sport and exercise"
+419,Government social research officer
+420,Film/video editor
+421,Community education officer
+422,IT consultant
+423,Purchasing manager
+424,"Nurse, children's"
+425,Actuary
+426,"Scientist, product/process development"
+427,Exhibition designer
+428,Chartered legal executive (England and Wales)
+429,Broadcast journalist
+430,Applications developer
+431,Recycling officer
+432,"Conservator, museum/gallery"
+433,Professor Emeritus
+434,Audiological scientist
+435,Technical author
+436,Intelligence analyst
+437,"Psychologist, forensic"
+438,Press photographer
+439,"Pharmacist, hospital"
+440,Air traffic controller
+441,"Clinical scientist, histocompatibility and immunogenetics"
+442,Social researcher
+443,Sport and exercise psychologist
+444,Claims inspector/assessor
+445,"Scientist, research (maths)"
+446,"Surveyor, rural practice"
+447,"Administrator, Civil Service"
+448,Farm manager
+449,Actuary
+450,Health promotion specialist
+451,Clinical psychologist
+452,"Research officer, government"
+453,"Horticulturist, amenity"
+454,Writer
+455,"Conservation officer, nature"
+456,Careers adviser
+457,"Journalist, newspaper"
+458,Financial trader
+459,TEFL teacher
+460,Mechanical engineer
+461,Medical laboratory scientific officer
+462,Personnel officer
+463,Water quality scientist
+464,Financial planner
+465,"Engineer, maintenance"
+466,Holiday representative
+467,"Engineer, production"
+468,Systems analyst
+469,"Social research officer, government"
+470,"Journalist, broadcasting"
+471,Lobbyist
+472,Chief Marketing Officer
+473,Medical secretary
+474,Chartered certified accountant
+475,"Scientist, product/process development"
+476,Maintenance engineer
+477,"Surveyor, hydrographic"
+478,Dance movement psychotherapist
+479,"Therapist, sports"
+480,Licensed conveyancer
+481,Site engineer
+482,Medical illustrator
+483,Careers information officer
+484,"Librarian, public"
+485,"Engineer, electrical"
+486,"Teacher, special educational needs"
+487,Magazine journalist
+488,Contracting civil engineer
+489,Occupational therapist
+490,Forensic psychologist
+491,"Surveyor, land/geomatics"
+492,Chief of Staff
+493,Production manager
+494,Armed forces training and education officer
+495,Medical laboratory scientific officer
+496,Health visitor
+497,"Administrator, sports"
+498,Dance movement psychotherapist
+499,Contractor
+500,Financial risk analyst
+501,"Education officer, community"
+502,Civil Service administrator
+503,"Teacher, early years/pre"
+504,Call centre manager
+505,Child psychotherapist
+506,Careers information officer
+507,Chartered accountant
+508,"Engineer, water"
+509,Textile designer
+510,Sub
+511,Analytical chemist
+512,"Librarian, public"
+513,Actor
+514,Pharmacologist
+515,Location manager
+516,"Copywriter, advertising"
+517,Politician's assistant
+518,Press sub
+519,Corporate treasurer
+520,Primary school teacher
+521,"Surveyor, mining"
+522,Environmental manager
+523,Music tutor
+524,"Civil engineer, consulting"
+525,Architectural technologist
+526,"Geologist, engineering"
+527,Tree surgeon
+528,"Surveyor, building"
+529,Catering manager
+530,Media planner
+531,Media planner
+532,Garment/textile technologist
+533,Research scientist (physical sciences)
+534,"Scientist, audiological"
+535,"Accountant, chartered management"
+536,Administrator
+537,Garment/textile technologist
+538,"Librarian, public"
+539,Early years teacher
+540,Mudlogger
+541,Probation officer
+542,Civil Service fast streamer
+543,Oceanographer
+544,"Engineer, manufacturing"
+545,Oncologist
+546,Public librarian
+547,Broadcast presenter
+548,Local government officer
+549,Legal executive
+550,Operational researcher
+551,"Scientist, water quality"
+552,Herpetologist
+553,Health visitor
+554,Sports administrator
+555,Contracting civil engineer
+556,Intelligence analyst
+557,Health promotion specialist
+558,Accommodation manager
+559,"Accountant, chartered public finance"
+560,Textile designer
+561,"Scientist, research (life sciences)"
+562,"Conservation officer, nature"
+563,Operations geologist
+564,"Buyer, industrial"
+565,Clinical embryologist
+566,Location manager
+567,Retail manager
+568,"Engineer, materials"
+569,Trade mark attorney
+570,"Engineer, control and instrumentation"
+571,Osteopath
+572,"Research officer, political party"
+573,Dramatherapist
+574,Commercial horticulturist
+575,Research scientist (physical sciences)
+576,"Investment banker, corporate"
+577,Health promotion specialist
+578,Public relations account executive
+579,Dancer
+580,"Engineer, drilling"
+581,Seismic interpreter
+582,Science writer
+583,"Scientist, clinical (histocompatibility and immunogenetics)"
+584,Media planner
+585,Herbalist
+586,Surgeon
+587,Legal executive
+588,"Surveyor, insurance"
+589,Nature conservation officer
+590,Medical sales representative
+591,"Restaurant manager, fast food"
+592,Health visitor
+593,"Psychotherapist, dance movement"
+594,Youth worker
+595,Immunologist
+596,Field seismologist
+597,Commercial horticulturist
+598,Sports administrator
+599,Jewellery designer
+600,Conference centre manager
+601,Dietitian
+602,Geographical information systems officer
+603,Animal technologist
+604,Ophthalmologist
+605,Furniture conservator/restorer
+606,"Programmer, systems"
+607,"Administrator, charities/voluntary organisations"
+608,Careers information officer
+609,"Nurse, adult"
+610,"Psychologist, clinical"
+611,Personnel officer
+612,Chief Financial Officer
+613,Dietitian
+614,"Nurse, mental health"
+615,Diplomatic Services operational officer
+616,Occupational hygienist
+617,Wellsite geologist
+618,Technical brewer
+619,Landscape architect
+620,Recruitment consultant
+621,Chief Executive Officer
+622,Higher education lecturer
+623,Data processing manager
+624,Environmental manager
+625,Press sub
+626,"Engineer, biomedical"
+627,Patent examiner
+628,Exhibition designer
+629,Estate agent
+630,"Designer, exhibition/display"
+631,Visual merchandiser
+632,Barrister
+633,Health physicist
+634,Arts administrator
+635,"Runner, broadcasting/film/video"
+636,Leisure centre manager
+637,Database administrator
+638,Magazine features editor
+639,Education administrator
+640,Senior tax professional/tax inspector
+641,"Horticulturist, commercial"
+642,Accommodation manager
+643,Petroleum engineer
+644,Illustrator
+645,Actor
+646,Museum/gallery conservator
+647,"Runner, broadcasting/film/video"
+648,Logistics and distribution manager
+649,Primary school teacher
+650,"Therapist, occupational"
+651,Air cabin crew
+652,Medical secretary
+653,Clinical research associate
+654,Music therapist
+655,"Surveyor, mining"
+656,"Teacher, early years/pre"
+657,Community education officer
+658,Art therapist
+659,"Research officer, trade union"
+660,Corporate investment banker
+661,Animator
+662,"Doctor, general practice"
+663,Bonds trader
+664,"Radiographer, therapeutic"
+665,Theatre manager
+666,Tourist information centre manager
+667,"Geologist, engineering"
+668,Electrical engineer
+669,"Buyer, industrial"
+670,"Surveyor, land/geomatics"
+671,"Scientist, marine"
+672,IT sales professional
+673,Chief Operating Officer
+674,Chartered certified accountant
+675,Conference centre manager
+676,Proofreader
+677,"Embryologist, clinical"
+678,"Lecturer, further education"
+679,Product designer
+680,"Nurse, children's"
+681,Translator
+682,Research scientist (medical)
+683,Financial adviser
+684,Counselling psychologist
+685,Diplomatic Services operational officer
+686,Ophthalmologist
+687,Educational psychologist
+688,"Programmer, multimedia"
+689,Media buyer
+690,Diplomatic Services operational officer
+691,"Doctor, general practice"
+692,Television production assistant
+693,IT sales professional
+694,"Horticulturist, commercial"
+695,"Teacher, special educational needs"
+696,Quality manager
+697,Database administrator
+698,Recycling officer
+699,"Scientist, research (medical)"
+700,Intelligence analyst
+701,Outdoor activities/education manager
+702,"Production assistant, radio"
+703,Geochemist
+704,"Surveyor, planning and development"
+705,Adult guidance worker
+706,Archaeologist
+707,Architectural technologist
+708,Cartographer
+709,Information officer
+710,Media planner
+711,Lexicographer
+712,Fisheries officer
+713,Waste management officer
+714,Risk analyst
+715,"Horticulturist, commercial"
+716,Conference centre manager
+717,Investment analyst
+718,"Civil engineer, consulting"
+719,Health and safety inspector
+720,Trade union research officer
+721,Electronics engineer
+722,Immunologist
+723,Civil Service fast streamer
+724,"Administrator, arts"
+725,Data processing manager
+726,Landscape architect
+727,Games developer
+728,"Administrator, local government"
+729,Cabin crew
+730,Hydrogeologist
+731,Public affairs consultant
+732,Claims inspector/assessor
+733,Press photographer
+734,Commercial art gallery manager
+735,Fine artist
+736,Diagnostic radiographer
+737,"Embryologist, clinical"
+738,"Solicitor, Scotland"
+739,Orthoptist
+740,Gaffer
+741,Oceanographer
+742,"Investment banker, corporate"
+743,Armed forces technical officer
+744,Water engineer
+745,English as a foreign language teacher
+746,Education administrator
+747,Chief Operating Officer
+748,"Librarian, academic"
+749,Artist
+750,"Journalist, newspaper"
+751,"Scientist, research (maths)"
+752,Marine scientist
+753,"Engineer, mining"
+754,Health and safety inspector
+755,Dietitian
+756,"Scientist, physiological"
+757,"Accountant, chartered certified"
+758,Sports coach
+759,Freight forwarder
+760,Pharmacologist
+761,Financial trader
+762,Therapeutic radiographer
+763,Clinical cytogeneticist
+764,Museum/gallery curator
+765,"Engineer, control and instrumentation"
+766,Cabin crew
+767,Engineering geologist
+768,Fast food restaurant manager
+769,Patent attorney
+770,Multimedia programmer
+771,"Doctor, general practice"
+772,"Engineer, agricultural"
+773,Operational researcher
+774,Web designer
+775,"Psychotherapist, dance movement"
+776,Textile designer
+777,Insurance risk surveyor
+778,Comptroller
+779,Company secretary
+780,Writer
+781,Product/process development scientist
+782,General practice doctor
+783,Politician's assistant
+784,Social researcher
+785,Ceramics designer
+786,Associate Professor
+787,"Scientist, research (medical)"
+788,"Nurse, mental health"
+789,Surgeon
+790,Charity fundraiser
+791,"Education officer, community"
+792,Chartered loss adjuster
+793,Health and safety adviser
+794,Secretary/administrator
+795,Environmental health practitioner
+796,"Surveyor, commercial/residential"
+797,Lobbyist
+798,"Geneticist, molecular"
+799,"Surveyor, commercial/residential"
+800,Industrial/product designer
+801,Newspaper journalist
+802,Chiropractor
+803,"Research officer, political party"
+804,Dancer
+805,"Merchandiser, retail"
+806,Airline pilot
+807,Human resources officer
+808,Television/film/video producer
+809,"Journalist, newspaper"
+810,Human resources officer
+811,Research scientist (life sciences)
+812,Barrister's clerk
+813,Sports therapist
+814,Mudlogger
+815,Ecologist
+816,Quantity surveyor
+817,"Sales professional, IT"
+818,Textile designer
+819,"Accountant, chartered certified"
+820,Technical author
+821,"Presenter, broadcasting"
+822,Magazine journalist
+823,Music therapist
+824,Public house manager
+825,"Surveyor, commercial/residential"
+826,Purchasing manager
+827,Airline pilot
+828,Translator
+829,"Teacher, adult education"
+830,Financial controller
+831,Secondary school teacher
+832,Marketing executive
+833,Chief Executive Officer
+834,Horticultural therapist
+835,Corporate investment banker
+836,Research scientist (physical sciences)
+837,"Accountant, chartered public finance"
+838,"Presenter, broadcasting"
+839,Camera operator
+840,"Producer, radio"
+841,Aeronautical engineer
+842,Personal assistant
+843,"Accountant, chartered management"
+844,Patent attorney
+845,Production engineer
+846,Psychiatric nurse
+847,"Geneticist, molecular"
+848,"Engineer, electronics"
+849,Patent attorney
+850,Risk analyst
+851,Equities trader
+852,Legal secretary
+853,Social worker
+854,Art therapist
+855,Chief Technology Officer
+856,Quantity surveyor
+857,Commercial horticulturist
+858,Chief Executive Officer
+859,Arts development officer
+860,"Scientist, research (medical)"
+861,Curator
+862,Audiological scientist
+863,Public librarian
+864,Diagnostic radiographer
+865,Museum/gallery curator
+866,Oceanographer
+867,Teaching laboratory technician
+868,Air traffic controller
+869,Customer service manager
+870,IT technical support officer
+871,Actuary
+872,"Social research officer, government"
+873,"Merchandiser, retail"
+874,Planning and development surveyor
+875,Orthoptist
+876,Location manager
+877,Leisure centre manager
+878,Homeopath
+879,"Teacher, secondary school"
+880,"Teacher, primary school"
+881,Land
+882,Chief Financial Officer
+883,Fast food restaurant manager
+884,Hospital doctor
+885,Neurosurgeon
+886,Water engineer
+887,Information systems manager
+888,Licensed conveyancer
+889,"Geneticist, molecular"
+890,Acupuncturist
+891,Toxicologist
+892,"Engineer, communications"
+893,"Scientist, marine"
+894,Stage manager
+895,"Engineer, aeronautical"
+896,Speech and language therapist
+897,Art therapist
+898,Chief Technology Officer
+899,"Production assistant, radio"
+900,"Loss adjuster, chartered"
+901,"Investment banker, corporate"
+902,"Research officer, government"
+903,"Engineer, biomedical"
+904,Purchasing manager
+905,"Lighting technician, broadcasting/film/video"
+906,"Surveyor, building"
+907,Claims inspector/assessor
+908,Systems developer
+909,Pathologist
+910,Licensed conveyancer
+911,Archivist
+912,Conference centre manager
+913,Retail banker
+914,"Runner, broadcasting/film/video"
+915,Soil scientist
+916,Operations geologist
+917,"Surveyor, planning and development"
+918,"Administrator, local government"
+919,"Therapist, music"
+920,Special effects artist
+921,"Teacher, secondary school"
+922,Proofreader
+923,Art therapist
+924,Passenger transport manager
+925,Actor
+926,Diagnostic radiographer
+927,"Designer, graphic"
+928,"Nurse, adult"
+929,Archivist
+930,Optometrist
+931,Osteopath
+932,"Sound technician, broadcasting/film/video"
+933,Public affairs consultant
+934,Conference centre manager
+935,Animal technologist
+936,Stage manager
+937,Insurance underwriter
+938,Hydrogeologist
+939,Theatre director
+940,Animator
+941,Media planner
+942,"Research officer, trade union"
+943,Photographer
+944,Associate Professor
+945,Land/geomatics surveyor
+946,Clinical molecular geneticist
+947,Warden/ranger
+948,Sports therapist
+949,"Psychologist, sport and exercise"
+950,Agricultural engineer
+951,Retail merchandiser
+952,Licensed conveyancer
+953,Building services engineer
+954,"Engineer, electrical"
+955,Psychiatric nurse
+956,Medical physicist
+957,"Engineer, materials"
+958,Location manager
+959,Dentist
+960,Warden/ranger
+961,Mechanical engineer
+962,"Doctor, hospital"
+963,Warden/ranger
+964,Facilities manager
+965,Police officer
+966,Quality manager
+967,Leisure centre manager
+968,"Surveyor, insurance"
+969,"Engineer, manufacturing"
+970,"Investment banker, corporate"
+971,"Secretary, company"
+972,"Surveyor, planning and development"
+973,Midwife
+974,Primary school teacher
+975,"Engineer, site"
+976,"Runner, broadcasting/film/video"
+977,Glass blower/designer
+978,"Engineer, aeronautical"
+979,"Pharmacist, community"
+980,"Psychologist, occupational"
+981,Dealer
+982,Clothing/textile technologist
+983,Agricultural consultant
+984,Chartered legal executive (England and Wales)
+985,Art therapist
+986,Information systems manager
+987,"Psychologist, clinical"
+988,Pharmacologist
+989,Illustrator
+990,Manufacturing engineer
+991,Sports therapist
+992,Prison officer
+993,Risk analyst
+994,Speech and language therapist
+995,Secretary/administrator
+996,"Nurse, mental health"
+997,Charity fundraiser
+998,Media buyer
+999,IT consultant
+1000,"Geologist, wellsite"

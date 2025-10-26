@@ -1,0 +1,21 @@
+DiseaseID,name,type
+1,Influenza,Infectious
+2,Common Cold,Infectious
+3,COVID-19,Infectious
+4,Tuberculosis,Infectious
+5,Malaria,Infectious
+6,Diabetes Type 2,Chronic
+7,Hypertension,Chronic
+8,Asthma,Chronic
+9,Arthritis,Chronic
+10,Depression,Mental Health
+11,Anxiety Disorder,Mental Health
+12,Schizophrenia,Mental Health
+13,Migraine,Neurological
+14,Epilepsy,Neurological
+15,Alzheimer's Disease,Neurological
+16,Cancer (General),Oncological
+17,Heart Disease,Cardiovascular
+18,Stroke,Cardiovascular
+19,Obesity,Metabolic
+20,Allergies,Immune

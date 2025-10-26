@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Asynchronous JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>10 Asynchronous JavaScript</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to Asynchronous JavaScript</h2>
+            <p>JavaScript is single-threaded, meaning it can only execute one task at a time. However, many operations (like fetching data from a server, reading files, or timers) are time-consuming. Asynchronous JavaScript allows these long-running tasks to run in the background without blocking the main thread, ensuring the user interface remains responsive.</p>
+        </section>
+
+        <section>
+            <h2>The Problem with Synchronous Code:</h2>
+            <p>If JavaScript executed everything synchronously, a long-running operation would freeze the browser, making the page unresponsive until the operation completes.</p>
+            <pre><code>// Synchronous (blocking) example - conceptual
+console.log("Start");
+// Imagine this takes 5 seconds
+// const data = fetchSync("https://api.example.com/data");
+// console.log(data);
+console.log("End");
+// Output: Start -> (5 second pause) -> data -> End</code></pre>
+            <button id="syncDemoBtn">Simulate Sync (Check Console)</button>
+        </section>
+
+        <section>
+            <h2>1. Callbacks:</h2>
+            <p>Callbacks are functions passed as arguments to other functions, to be executed later when an asynchronous operation completes. This was the traditional way to handle async operations.</p>
+            <pre><code>console.log("Start");
+
+function fetchData(callback) {
+  setTimeout(() => {
+    const data = "Data from server";
+    callback(data);
+  }, 2000); // Simulate 2-second network request
+}
+
+fetchData(function(data) {
+  console.log("Received: " + data);
+});
+
+console.log("End");
+// Output: Start -> End -> (2 seconds later) -> Received: Data from server</code></pre>
+            <button id="callbackDemoBtn">Demonstrate Callbacks</button>
+            <div id="callbackOutput" class="output-box"></div>
+        </section>
+
+        <section>
+            <h2>2. Promises (ES6+):</h2>
+            <p>Promises provide a cleaner and more manageable way to handle asynchronous operations, helping to avoid callback hell. A Promise represents the eventual completion (or failure) of an asynchronous operation and its resulting value.</p>
+            <pre><code>function fetchDataPromise() {
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      const success = Math.random() > 0.5; // Simulate success/failure
+      if (success) {
+        resolve("Data from server (Promise)");
+      } else {
+        reject("Error fetching data");
+      }
+    }, 1500);
+  });
+}
+
+fetchDataPromise()
+  .then(data => {
+    console.log("Received: " + data);
+  })
+  .catch(error => {
+    console.error("Error: " + error);
+  })
+  .finally(() => {
+    console.log("Promise finished.");
+  });</code></pre>
+            <button id="promiseDemoBtn">Demonstrate Promises</button>
+            <div id="promiseOutput" class="output-box"></div>
+        </section>
+
+        <section>
+            <h2>3. Async/Await (ES2017+):</h2>
+            <p><code>async</code> and <code>await</code> are built on Promises and make asynchronous code look and behave more like synchronous code, making it even easier to read and write.</p>
+            <pre><code>async function getAndProcessData() {
+  try {
+    const data = await fetchDataPromise(); // Pauses here until Promise resolves
+    console.log("Processed: " + data.toUpperCase());
+    // const moreData = await anotherAsyncOperation(data);
+    // console.log("More processed data: " + moreData);
+  } catch (error) {
+    console.error("Caught error: " + error);
+  } finally {
+    console.log("Async function finished.");
+  }
+}
+
+getAndProcessData();</code></pre>
+            <button id="asyncAwaitDemoBtn">Demonstrate Async/Await</button>
+            <div id="asyncAwaitOutput" class="output-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Asynchronous JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

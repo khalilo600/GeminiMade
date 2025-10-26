@@ -1,0 +1,142 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+h1 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section h2 {
+    color: #0056b3;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+section h3 {
+    color: #28a745;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 1.4em;
+}
+
+.grid-container {
+    display: grid;
+    border: 2px solid #007bff;
+    background-color: #e9f5ff;
+    padding: 10px;
+    margin-bottom: 20px;
+    min-height: 150px; /* For align-items demonstration */
+}
+
+.grid-item {
+    background-color: #66b3ff;
+    color: white;
+    padding: 15px;
+    border: 1px solid #007bff;
+    text-align: center;
+    font-weight: bold;
+}
+
+.grid-item.tall {
+    height: 100px;
+}
+
+/* Grid Container Properties */
+.basic-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+}
+
+.justify-items-center {
+    grid-template-columns: repeat(3, 100px);
+    grid-gap: 10px;
+    justify-items: center;
+}
+
+.align-items-end {
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+    align-items: end;
+}
+
+.grid-areas {
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "header header header"
+        "nav main aside"
+        "footer footer footer";
+    grid-gap: 10px;
+    height: 300px;
+}
+
+.grid-areas .header { grid-area: header; background-color: #4a90e2; }
+.grid-areas .nav { grid-area: nav; background-color: #7cb342; }
+.grid-areas .main { grid-area: main; background-color: #ffb74d; }
+.grid-areas .aside { grid-area: aside; background-color: #ba68c8; }
+.grid-areas .footer { grid-area: footer; background-color: #607d8b; }
+
+/* Grid Item Properties */
+.span-items {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 100px);
+    grid-gap: 10px;
+}
+
+.item-a { grid-column: 1 / span 2; background-color: #e91e63; }
+.item-b { grid-row: 1 / span 2; background-color: #00bcd4; }
+.item-c { grid-column: 3 / span 2; background-color: #ffeb3b; color: #333; }
+.item-d { background-color: #8bc34a; }
+.item-e { background-color: #ff9800; }
+
+.self-items {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 150px;
+    grid-gap: 10px;
+    align-items: stretch; /* Default */
+    justify-items: stretch; /* Default */
+}
+
+.justify-self-start {
+    justify-self: start;
+}
+
+.align-self-center {
+    align-self: center;
+}
+
+.justify-self-end {
+    justify-self: end;
+}
+
+.align-self-end {
+    align-self: end;
+}

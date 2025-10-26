@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSS Box Model Demonstration</h1>
+
+    <section>
+        <h2>Understanding the Box Model</h2>
+        <p>Every HTML element is a box. The CSS Box Model describes how these boxes are rendered on a web page. It consists of margins, borders, padding, and the actual content.</p>
+
+        <div class="box content-box">
+            <h3>Content Box (default `box-sizing`)</h3>
+            <p>This box has a defined width and height. Padding and border are added *outside* of these dimensions.</p>
+        </div>
+
+        <div class="box border-box">
+            <h3>Border Box (`box-sizing: border-box;`)</h3>
+            <p>This box has a defined width and height. Padding and border are included *inside* of these dimensions.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Individual Box Model Properties</h2>
+        <div class="individual-properties">
+            <div class="margin-example">
+                Margin
+                <div class="border-example">
+                    Border
+                    <div class="padding-example">
+                        Padding
+                        <div class="content-example">
+                            Content
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

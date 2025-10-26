@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>03 Operators</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>03 Operators</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to Operators</h2>
+            <p>Operators in JavaScript are symbols that perform operations on one or more values (operands) and return a result. They are fundamental for performing calculations, making comparisons, and controlling program flow.</p>
+        </section>
+
+        <section>
+            <h2>Types of Operators:</h2>
+
+            <h3>1. Assignment Operators</h3>
+            <p>Assign values to variables.</p>
+            <pre><code>let x = 10;
+x += 5; // x is now 15 (x = x + 5)</code></pre>
+
+            <h3>2. Arithmetic Operators</h3>
+            <p>Perform mathematical calculations.</p>
+            <pre><code>let a = 10;
+let b = 3;
+let sum = a + b; // 13
+let remainder = a % b; // 1
+a++; // a is now 11</code></pre>
+
+            <h3>3. Comparison Operators</h3>
+            <p>Compare two values and return a boolean (<code>true</code> or <code>false</code>).</p>
+            <pre><code>console.log(5 == "5");   // true (loose equality, type coercion)
+console.log(5 === "5");  // false (strict equality, no type coercion)
+console.log(10 > 5);    // true</code></pre>
+
+            <h3>4. Logical Operators</h3>
+            <p>Combine boolean values and return a boolean.</p>
+            <pre><code>let isAdult = true;
+let hasLicense = false;
+console.log(isAdult && hasLicense); // false
+console.log(isAdult || hasLicense); // true
+console.log(!isAdult);             // false</code></pre>
+
+            <h3>5. String Operators</h3>
+            <p>Primarily the <code>+</code> operator for concatenation.</p>
+            <pre><code>let firstName = "John";
+let lastName = "Doe";
+let fullName = firstName + " " + lastName; // "John Doe"</code></pre>
+
+            <h3>6. Ternary (Conditional) Operator</h3>
+            <p>A shorthand for an <code>if-else</code> statement.</p>
+            <pre><code>let age = 20;
+let status = (age >= 18) ? "Adult" : "Minor"; // "Adult"</code></pre>
+
+            <h3>7. Type Operators</h3>
+            <p><code>typeof</code> returns the type of a variable; <code>instanceof</code> checks if an object is an instance of a particular class.</p>
+            <pre><code>console.log(typeof 10);        // "number"
+console.log(typeof "hello");   // "string"
+console.log([] instanceof Array); // true</code></pre>
+        </section>
+
+        <section>
+            <h2>Operator Precedence:</h2>
+            <p>Operators have a defined order of precedence, similar to mathematics. Parentheses <code>()</code> can be used to override precedence.</p>
+            <pre><code>let result = 5 + 3 * 2; // 11 (3 * 2 is evaluated first)
+let resultWithParentheses = (5 + 3) * 2; // 16 (5 + 3 is evaluated first)</code></pre>
+        </section>
+
+        <section>
+            <h2>Interactive Example:</h2>
+            <button id="demonstrateButton">Demonstrate Operators</button>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Operators</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

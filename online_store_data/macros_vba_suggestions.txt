@@ -1,0 +1,136 @@
+### Online Store Database - Macros/VBA Suggestions
+
+1.  **Automate Order Status Update (Example: Orders Form)**
+    *   **Location:** `Orders` Form.
+    *   **Method:** On `AfterUpdate` event of the `Shipping` subform (specifically, when `Shipping.Status` changes to "Delivered").
+    *   **VBA Code (in the code module of the Orders form):**
+        ```vba
+        Private Sub Shipping_AfterUpdate() ' Assuming Shipping is the name of your subform control
+            If Me.Shipping.Form.Status = "Delivered" Then
+                Me.Status = "Delivered"
+                Me.Dirty = False ' Save changes to the main order form
+                MsgBox "Order status updated to Delivered based on shipping status.", vbInformation
+            End If
+        End Sub
+        ```
+    *   **Note:** This assumes the `Shipping` subform is linked to the `Orders` form and its `Status` field is accessible. You might need to adjust `Me.Shipping.Form.Status` based on your subform control name and field name.
+
+2.  **Calculate Order Total (Example: Orders Form)**
+    *   **Location:** `Orders` Form.
+    *   **Method:** Add a Command Button named `cmdCalculateTotal` or use `AfterUpdate` events of the `OrderItems` subform.
+    *   **VBA Code (Function in a standard module):**
+        ```vba
+        Public Function CalculateOrderTotal(OrderID As Long) As Currency
+            Dim db As DAO.Database
+            Dim rs As DAO.Recordset
+            Dim curTotal As Currency
+
+            Set db = CurrentDb
+            Set rs = db.OpenRecordset("SELECT Quantity, UnitPrice FROM OrderItems WHERE OrderID = " & OrderID, dbOpenSnapshot)
+
+            curTotal = 0
+            If Not rs.EOF Then
+                rs.MoveFirst
+                Do While Not rs.EOF
+                    curTotal = curTotal + (rs!Quantity * rs!UnitPrice)
+                    rs.MoveNext
+                Loop
+            End If
+
+            rs.Close
+            Set rs = Nothing
+            Set db = Nothing
+
+            CalculateOrderTotal = curTotal
+        End Function
+        ```
+    *   **On Click Event of `cmdCalculateTotal` on `Orders` Form:**
+        ```vba
+        Private Sub cmdCalculateTotal_Click()
+            Me.TotalAmount = CalculateOrderTotal(Me.OrderID)
+            Me.Dirty = False ' Save changes
+        End Sub
+        ```
+    *   **On AfterUpdate Event of `OrderItems` Subform (to update total dynamically):**
+        ```vba
+        ' In the code module of the Orders form
+        Private Sub OrderItems_AfterUpdate() ' Assuming OrderItems is the name of your subform control
+            Me.TotalAmount = CalculateOrderTotal(Me.OrderID)
+            Me.Dirty = False
+        End Sub
+        ```
+
+3.  **Apply Discount/Coupon (Example: Orders Form)**
+    *   **Location:** `Orders` Form.
+    *   **Method:** Add a Text Box named `txtCouponCode` and a Command Button named `cmdApplyCoupon`.
+    *   **VBA Code (On Click Event of `cmdApplyCoupon`):**
+        ```vba
+        Private Sub cmdApplyCoupon_Click()
+            Dim strCouponCode As String
+            Dim rsCoupon As DAO.Recordset
+            Dim curDiscountValue As Currency
+            Dim strDiscountType As String
+            Dim lngDiscountID As Long
+
+            strCouponCode = Me.txtCouponCode.Value
+
+            If IsNull(strCouponCode) Or strCouponCode = "" Then
+                MsgBox "Please enter a coupon code.", vbInformation
+                Exit Sub
+            End If
+
+            Set rsCoupon = CurrentDb.OpenRecordset("SELECT c.DiscountID, c.UsageLimit, c.TimesUsed, c.ExpiryDate, d.DiscountType, d.Value " & _
+                                                  "FROM Coupons AS c INNER JOIN Discounts AS d ON c.DiscountID = d.DiscountID " & _
+                                                  "WHERE c.CouponCode = '" & strCouponCode & "'", dbOpenSnapshot)
+
+            If Not rsCoupon.EOF Then
+                ' Check expiry date
+                If rsCoupon!ExpiryDate < Date Then
+                    MsgBox "This coupon has expired.", vbExclamation
+                    rsCoupon.Close
+                    Exit Sub
+                End If
+
+                ' Check usage limit
+                If rsCoupon!TimesUsed >= rsCoupon!UsageLimit Then
+                    MsgBox "This coupon has reached its usage limit.", vbExclamation
+                    rsCoupon.Close
+                    Exit Sub
+                End If
+
+                lngDiscountID = rsCoupon!DiscountID
+                strDiscountType = rsCoupon!DiscountType
+                curDiscountValue = rsCoupon!Value
+
+                ' Apply discount to TotalAmount
+                If Not IsNull(Me.TotalAmount) Then
+                    If strDiscountType = "Percentage" Then
+                        Me.TotalAmount = Me.TotalAmount * (1 - (curDiscountValue / 100))
+                    ElseIf strDiscountType = "Fixed Amount" Then
+                        Me.TotalAmount = Me.TotalAmount - curDiscountValue
+                    End If
+                    Me.Dirty = False ' Save changes
+
+                    ' Increment TimesUsed for the coupon
+                    Dim rsUpdateCoupon As DAO.Recordset
+                    Set rsUpdateCoupon = CurrentDb.OpenRecordset("SELECT TimesUsed FROM Coupons WHERE CouponID = " & rsCoupon!CouponID, dbOpenDynaset)
+                    If Not rsUpdateCoupon.EOF Then
+                        rsUpdateCoupon.Edit
+                        rsUpdateCoupon!TimesUsed = rsUpdateCoupon!TimesUsed + 1
+                        rsUpdateCoupon.Update
+                    End If
+                    rsUpdateCoupon.Close
+
+                    MsgBox "Coupon applied successfully! New total: " & Format(Me.TotalAmount, "Currency"), vbInformation
+                Else
+                    MsgBox "Cannot apply coupon. Order total is not available.", vbExclamation
+                End If
+            Else
+                MsgBox "Invalid coupon code.", vbExclamation
+            End If
+
+            rsCoupon.Close
+            Set rsCoupon = Nothing
+        End Sub
+        ```
+    *   **Note:** This example assumes `TotalAmount` is a field on the `Orders` form. You might want to add a separate `DiscountApplied` field to track the discount amount.

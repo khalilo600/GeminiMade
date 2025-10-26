@@ -1,0 +1,501 @@
+GeographyID,City,State,Country
+1,Michaelside,Hawaii,Brazil
+2,Chaseville,California,Syrian Arab Republic
+3,East Jenniferport,Nevada,Israel
+4,West Heather,Nebraska,Saint Martin
+5,North Jamesview,Minnesota,Angola
+6,Patrickborough,Idaho,Ecuador
+7,Port Catherine,Michigan,Venezuela
+8,Karinaland,Mississippi,China
+9,Gomeztown,Maine,Samoa
+10,Medinabury,Delaware,Myanmar
+11,Turnerborough,Michigan,Bosnia and Herzegovina
+12,Gallegosberg,Utah,Gabon
+13,East Rebeccabury,New Jersey,Senegal
+14,West Caitlin,Rhode Island,Malta
+15,Fisherfort,Florida,Canada
+16,Lefort,Idaho,United Kingdom
+17,Catherinebury,West Virginia,Djibouti
+18,North Kim,Tennessee,Iraq
+19,South Shawnchester,California,Denmark
+20,Murphymouth,Georgia,Turks and Caicos Islands
+21,Lake Aaron,Wyoming,New Zealand
+22,Hernandezmouth,Florida,Martinique
+23,Lake Christineland,Kansas,United Kingdom
+24,Myersport,Vermont,Central African Republic
+25,Lake Sonya,Maine,Mali
+26,Harrisonside,California,Tokelau
+27,Ronaldland,Georgia,Guatemala
+28,Nelsonville,Iowa,Malta
+29,Perryshire,Tennessee,Jamaica
+30,South Timothy,Rhode Island,Philippines
+31,New James,North Dakota,Russian Federation
+32,Port Josephborough,Arizona,Guinea-Bissau
+33,West Christine,Georgia,Oman
+34,West Janice,Indiana,Portugal
+35,Lake Ashleystad,Texas,Kazakhstan
+36,Zacharyside,West Virginia,Iraq
+37,South Josephton,Wyoming,Angola
+38,East Stephaniehaven,Georgia,Honduras
+39,Port Kimberlytown,California,Mozambique
+40,East Haley,Delaware,Yemen
+41,Heidifort,New York,Russian Federation
+42,Christopherport,Minnesota,Sudan
+43,Lake Jasonfort,Iowa,New Zealand
+44,Andrewburgh,Wyoming,Micronesia
+45,Howardville,Mississippi,Guam
+46,East Rebecca,Montana,Germany
+47,Kaylaland,Arkansas,Morocco
+48,New Cory,West Virginia,Vietnam
+49,Andreahaven,Colorado,Italy
+50,West Krista,Montana,Svalbard & Jan Mayen Islands
+51,Morrisland,Georgia,Jordan
+52,Garciaburgh,Indiana,Chile
+53,South Matthew,Alabama,Estonia
+54,Lake Jasmine,Kansas,Angola
+55,Kingview,Wyoming,Albania
+56,Pamelaville,New Mexico,Angola
+57,Bellmouth,Michigan,El Salvador
+58,Lake Michael,Alabama,Benin
+59,Colemanfurt,Wyoming,Western Sahara
+60,North Michaelburgh,New Hampshire,Korea
+61,Port Audreyfurt,New Hampshire,Cocos (Keeling) Islands
+62,Glassshire,South Carolina,United States Minor Outlying Islands
+63,Shellybury,West Virginia,Tanzania
+64,Lake Maria,West Virginia,Maldives
+65,Brianmouth,Washington,Cambodia
+66,Port Emily,Arizona,Cameroon
+67,Andreashire,West Virginia,Latvia
+68,East Elizabeth,Massachusetts,France
+69,New Wendy,Indiana,French Guiana
+70,Lake Kaylafort,New York,Barbados
+71,Blackburnbury,Michigan,Mauritius
+72,Lake Richardstad,South Dakota,Cape Verde
+73,Port Austinton,Georgia,Angola
+74,South Cherylmouth,Alaska,Indonesia
+75,West Ryanfurt,Tennessee,Somalia
+76,South Susanchester,Georgia,Korea
+77,Bradleyshire,Washington,Bahrain
+78,Heatherview,Arkansas,Belgium
+79,West Antonioburgh,Maine,Eritrea
+80,Mariachester,Ohio,Montenegro
+81,Port Michaelside,Pennsylvania,Liberia
+82,Brooksport,New Jersey,United States Virgin Islands
+83,East Jerry,Hawaii,Switzerland
+84,Heidifurt,Nevada,Maldives
+85,Davismouth,Nebraska,Austria
+86,West Peterborough,Kansas,Anguilla
+87,Phillipsbury,Ohio,Taiwan
+88,Douglashaven,Maine,Congo
+89,North Adammouth,Minnesota,Maldives
+90,Port Patricia,Alaska,Turks and Caicos Islands
+91,New Cynthia,Alaska,Palestinian Territory
+92,Josephside,New Mexico,Swaziland
+93,Wilsonview,Colorado,Gibraltar
+94,Estradaberg,Ohio,Montserrat
+95,Thompsonville,Nevada,Anguilla
+96,Michaelshire,Oklahoma,Saint Helena
+97,Lucasmouth,North Carolina,Croatia
+98,West Amanda,Hawaii,Armenia
+99,Taylorville,West Virginia,Korea
+100,West David,Pennsylvania,Somalia
+101,Josephchester,Idaho,Niue
+102,West Joseph,Tennessee,Benin
+103,Lake Danamouth,Nevada,Swaziland
+104,Garciaside,Alabama,Svalbard & Jan Mayen Islands
+105,Thomastown,New Hampshire,Gambia
+106,North Hayden,Delaware,Panama
+107,South Amberview,Ohio,Paraguay
+108,Lucaston,Michigan,Hungary
+109,West Brittany,Tennessee,Cayman Islands
+110,Brownmouth,Pennsylvania,Bolivia
+111,Blackburnfort,Indiana,Iraq
+112,Danielsberg,Washington,Norfolk Island
+113,Seanburgh,Oregon,Lesotho
+114,Brownland,Wisconsin,Brunei Darussalam
+115,Griffithbury,Nebraska,Slovakia (Slovak Republic)
+116,Kathrynburgh,Utah,Poland
+117,Lisaside,Rhode Island,Holy See (Vatican City State)
+118,West Jean,Michigan,Bulgaria
+119,Port Traciside,Wisconsin,Korea
+120,New Jason,North Carolina,United Arab Emirates
+121,Collinshire,Indiana,United Arab Emirates
+122,Jennifershire,Colorado,Luxembourg
+123,North Glenn,Oklahoma,Sudan
+124,Jameston,South Dakota,Croatia
+125,South Stephanieview,Washington,North Macedonia
+126,Brownchester,New Jersey,Antarctica (the territory South of 60 deg S)
+127,Erikland,Pennsylvania,Paraguay
+128,West Victoriafort,California,Cayman Islands
+129,Sonyaburgh,Washington,Equatorial Guinea
+130,South Becky,Ohio,Ireland
+131,Lake Sean,Rhode Island,Turks and Caicos Islands
+132,Donaldchester,West Virginia,Japan
+133,New Johnfort,Tennessee,Turkmenistan
+134,West Maureen,New Hampshire,Costa Rica
+135,Michellefort,Arkansas,Cambodia
+136,Francischester,Louisiana,Central African Republic
+137,Martinland,Missouri,Wallis and Futuna
+138,North Rebeccabury,Washington,Latvia
+139,Lake Jessicafurt,Kentucky,Jersey
+140,Cortezburgh,Michigan,Morocco
+141,New Rickymouth,New Mexico,Mayotte
+142,Rodriguezland,Alabama,Antigua and Barbuda
+143,Joshuachester,Alabama,Kiribati
+144,New Barbaraton,Arkansas,Nigeria
+145,South Kennethview,Virginia,Wallis and Futuna
+146,East Phillip,South Carolina,Trinidad and Tobago
+147,South Williammouth,Indiana,Uganda
+148,East Sarahbury,Texas,Italy
+149,New Autumn,North Carolina,Afghanistan
+150,North Jamesshire,Minnesota,New Zealand
+151,South Christopher,South Carolina,Djibouti
+152,West Grace,Arizona,Zimbabwe
+153,North Dakotabury,Nevada,Poland
+154,East Sharonview,California,Honduras
+155,Tylermouth,New Mexico,Liechtenstein
+156,North Erin,Louisiana,Uzbekistan
+157,North Vanessafurt,Massachusetts,Saint Kitts and Nevis
+158,Bellstad,Illinois,Liechtenstein
+159,East Melanieville,Kansas,Ghana
+160,Port Oscarfort,Rhode Island,Bahamas
+161,Moralesborough,New Mexico,Mali
+162,Jonesfurt,Arkansas,Slovakia (Slovak Republic)
+163,East Stevenview,Hawaii,Swaziland
+164,East Angelaton,Vermont,Fiji
+165,East Shawn,Indiana,South Georgia and the South Sandwich Islands
+166,Cardenasside,Vermont,Rwanda
+167,New Matthew,New York,Iceland
+168,Taylorview,Rhode Island,Korea
+169,West Victoriamouth,Arkansas,Saint Vincent and the Grenadines
+170,West Jeffrey,Indiana,Guyana
+171,Watkinston,Washington,Slovakia (Slovak Republic)
+172,Simsborough,Maine,Sri Lanka
+173,Randallton,Vermont,Saint Kitts and Nevis
+174,Port Georgeton,Massachusetts,Georgia
+175,North Jennifer,Michigan,Mexico
+176,Carolfurt,Oregon,Kazakhstan
+177,Raymondton,Alaska,Zimbabwe
+178,Sandramouth,South Dakota,Germany
+179,South Melvinport,Arizona,Austria
+180,North Donna,Vermont,Ecuador
+181,Alyssashire,South Dakota,Ethiopia
+182,Jamesside,Pennsylvania,Yemen
+183,Port Alyssa,Alaska,Singapore
+184,West Danielshire,Kentucky,Jordan
+185,Melendezchester,South Dakota,United Arab Emirates
+186,Matthewfort,Hawaii,Armenia
+187,Evansville,Nebraska,Mozambique
+188,Johnsonshire,North Dakota,Seychelles
+189,Raymouth,Michigan,Marshall Islands
+190,West Amy,Indiana,Nicaragua
+191,Jenniferberg,North Carolina,Mauritania
+192,Port Angela,Delaware,Jamaica
+193,Liutown,Mississippi,Northern Mariana Islands
+194,Lopezside,Ohio,Niger
+195,Waltertown,Kentucky,Mayotte
+196,Wufurt,Michigan,Papua New Guinea
+197,East Michaelbury,South Carolina,Maldives
+198,Ricardochester,South Carolina,French Guiana
+199,Millerland,Nevada,Senegal
+200,Maryborough,Maryland,New Caledonia
+201,Lake Samuel,Pennsylvania,Saint Kitts and Nevis
+202,Haydenview,California,Tajikistan
+203,East Amber,Kansas,Paraguay
+204,Lindaport,Texas,Guinea
+205,Port Kevinville,West Virginia,Equatorial Guinea
+206,Robertoport,South Carolina,Zimbabwe
+207,Cummingsstad,Wisconsin,Mayotte
+208,Lisatown,Alabama,Georgia
+209,Port Mirandaland,Vermont,United States of America
+210,Rodriguezland,Tennessee,Morocco
+211,Johnton,Wisconsin,Greenland
+212,Curtishaven,Alaska,Bahrain
+213,East Thomas,Utah,Suriname
+214,Chadtown,Vermont,Uruguay
+215,Mariahaven,Utah,Zimbabwe
+216,South Erica,Tennessee,Guam
+217,Solomonborough,Illinois,Slovakia (Slovak Republic)
+218,West Kimberly,Maryland,Poland
+219,Deanhaven,Idaho,Guam
+220,Margaretchester,South Dakota,Panama
+221,Lake Geoffreyside,South Carolina,Nauru
+222,North Codyland,Vermont,Falkland Islands (Malvinas)
+223,Gallowayland,Minnesota,Thailand
+224,Allenmouth,New Mexico,Cambodia
+225,Jamesfurt,New Jersey,Lao People's Democratic Republic
+226,North Robert,West Virginia,Christmas Island
+227,Johnsonport,New Mexico,Palestinian Territory
+228,Aliceburgh,Maine,Bulgaria
+229,North Daniel,Wisconsin,Swaziland
+230,New Lisabury,Maryland,Uganda
+231,Mcdonaldland,Arizona,Andorra
+232,North Olivialand,Oregon,Cuba
+233,North Richard,Nebraska,Syrian Arab Republic
+234,North Paulshire,Washington,Saint Vincent and the Grenadines
+235,West Kevin,Pennsylvania,Bosnia and Herzegovina
+236,Monicabury,Utah,Cayman Islands
+237,Loriville,North Dakota,Argentina
+238,West Carol,Arizona,Cote d'Ivoire
+239,Lake Leah,Minnesota,Thailand
+240,Gonzaleschester,Hawaii,San Marino
+241,Jamesstad,Delaware,Mozambique
+242,Rickystad,Arizona,Uganda
+243,Nunezport,Connecticut,Bulgaria
+244,North Marcusfort,Iowa,Czech Republic
+245,Abbottborough,California,Denmark
+246,East Jocelynmouth,Texas,Malta
+247,Kyleside,Pennsylvania,Thailand
+248,North Donmouth,Ohio,Christmas Island
+249,South James,Mississippi,Congo
+250,Blackborough,New Hampshire,Uganda
+251,Tracieberg,Virginia,Comoros
+252,Russellport,Vermont,Equatorial Guinea
+253,New Ericport,New Mexico,Namibia
+254,Ronaldstad,Louisiana,Comoros
+255,North Brittanyview,South Dakota,French Southern Territories
+256,East Randallhaven,Arkansas,Jamaica
+257,North Robertaburgh,Massachusetts,Greenland
+258,Mitchellmouth,Arkansas,Korea
+259,New Samanthabury,Wisconsin,Belgium
+260,West Christinaville,Washington,Saint Martin
+261,Andrewland,Delaware,Antarctica (the territory South of 60 deg S)
+262,Wardton,Kentucky,Gabon
+263,Oliviaside,Florida,Senegal
+264,Wayneview,Oregon,Turkmenistan
+265,Lake Brianhaven,New Hampshire,Bolivia
+266,Johnfort,Massachusetts,Turkmenistan
+267,North Rogerville,Arizona,United States Virgin Islands
+268,Whitemouth,Massachusetts,Burkina Faso
+269,Kristinland,New Jersey,British Virgin Islands
+270,Sweeneyland,Kentucky,El Salvador
+271,Thompsonbury,Virginia,China
+272,East Emilyview,North Carolina,Barbados
+273,Jasonton,Virginia,Slovakia (Slovak Republic)
+274,Michaelstad,Iowa,Montserrat
+275,South Kylebury,New Hampshire,Palau
+276,Russellland,Nebraska,Antarctica (the territory South of 60 deg S)
+277,East Davidton,Maine,Vanuatu
+278,Malonebury,Hawaii,Tonga
+279,South Michael,Michigan,Reunion
+280,Port Sarah,Nevada,Rwanda
+281,North Zoe,New Jersey,Nauru
+282,New Andresberg,Louisiana,Montenegro
+283,Lake Daniel,Montana,Somalia
+284,Port Ryan,Iowa,Cook Islands
+285,Jacobtown,Massachusetts,Ghana
+286,New Edwardborough,Delaware,Sudan
+287,Pattersonbury,Minnesota,Malawi
+288,Lake Alexanderchester,Ohio,Guyana
+289,West Kathleenmouth,Wisconsin,Serbia
+290,Grahamside,Oregon,Namibia
+291,West Donna,Iowa,Wallis and Futuna
+292,Jessicafort,Iowa,Micronesia
+293,South Carol,North Carolina,Czech Republic
+294,New Edward,Missouri,Nauru
+295,West Timothy,Louisiana,Chile
+296,Lake Julia,Oklahoma,Tunisia
+297,Tracyhaven,Alaska,Guam
+298,Nguyenfort,Maryland,Micronesia
+299,New Tracyside,Texas,Papua New Guinea
+300,New Frank,Pennsylvania,South Africa
+301,South David,New Mexico,Saint Kitts and Nevis
+302,Travisfort,Kentucky,Algeria
+303,Jenniferstad,California,Saint Helena
+304,Pottertown,Iowa,Saudi Arabia
+305,North Tinaborough,Illinois,Bouvet Island (Bouvetoya)
+306,Williamsville,Wisconsin,Swaziland
+307,Zacharyhaven,Ohio,Azerbaijan
+308,Cardenasbury,New Jersey,Tajikistan
+309,Lake Lisa,Kentucky,Portugal
+310,North Glennside,South Carolina,Brunei Darussalam
+311,South Davidburgh,Arizona,Micronesia
+312,West Alexton,New Mexico,Guatemala
+313,Michellefort,Louisiana,Honduras
+314,Derekville,Tennessee,Maldives
+315,Charlesside,New York,Saudi Arabia
+316,Tammyland,Rhode Island,Czech Republic
+317,Lisastad,South Carolina,Puerto Rico
+318,Port David,Alaska,Saint Lucia
+319,South Melissashire,Iowa,United Arab Emirates
+320,Robinsonshire,New Jersey,New Zealand
+321,Garzahaven,Michigan,Saint Barthelemy
+322,Nielsenside,New Hampshire,United Arab Emirates
+323,Nguyenborough,Nebraska,Antigua and Barbuda
+324,East Lori,Missouri,India
+325,Port Thomasshire,Oregon,Bulgaria
+326,North Julie,New Jersey,Canada
+327,Christinamouth,Oregon,Argentina
+328,Josephchester,North Carolina,Montserrat
+329,Port Andreaburgh,New Jersey,Congo
+330,Lake Brianshire,Wisconsin,Honduras
+331,Amyton,North Dakota,Marshall Islands
+332,North Michelle,South Carolina,Senegal
+333,East Marybury,Arizona,Mali
+334,Bentonbury,Indiana,Barbados
+335,Lake Bonnieport,Alaska,French Guiana
+336,East Kathyborough,Rhode Island,Norfolk Island
+337,South Elizabethmouth,Connecticut,Canada
+338,Evelynland,Kansas,Argentina
+339,East Brian,Massachusetts,Malawi
+340,West Yolanda,New Hampshire,Turkey
+341,Kimberlyville,New Jersey,Mauritania
+342,Gonzalesmouth,Kansas,Andorra
+343,Leeburgh,Connecticut,Ghana
+344,Williammouth,Rhode Island,France
+345,Christianview,Georgia,Pitcairn Islands
+346,Ryanview,Illinois,Nauru
+347,Lake Davidside,Mississippi,Bhutan
+348,Marshallchester,Hawaii,Seychelles
+349,Colemanshire,South Dakota,Guadeloupe
+350,West Garyland,Alabama,Rwanda
+351,Elaineport,Illinois,Iran
+352,Michaeltown,Indiana,Finland
+353,Melaniechester,New York,Saint Kitts and Nevis
+354,Wilkinsonside,Alaska,Tonga
+355,Michelleville,South Dakota,British Virgin Islands
+356,North Alisonton,Kentucky,Kyrgyz Republic
+357,Lake Jamesburgh,Idaho,Guernsey
+358,Lake Jenniferfort,New Mexico,Jamaica
+359,South Briantown,Louisiana,Comoros
+360,Tylerfort,Indiana,Sierra Leone
+361,Port Tiffany,Montana,Nicaragua
+362,Carlaport,Kentucky,Spain
+363,South Gregoryhaven,Alaska,Spain
+364,New Saraville,Vermont,Mozambique
+365,Lake Kylefurt,Nevada,Algeria
+366,Pacehaven,Arkansas,Holy See (Vatican City State)
+367,Jimenezstad,South Dakota,Vietnam
+368,Taylorland,South Carolina,Turkey
+369,Joannmouth,Oklahoma,United Kingdom
+370,Castilloville,South Carolina,Brunei Darussalam
+371,South Crystal,New Mexico,Maldives
+372,West Gabrielland,South Carolina,Liberia
+373,East Bryan,Arkansas,Guatemala
+374,Hoodfort,Washington,Mongolia
+375,South Courtneytown,Oregon,Congo
+376,East Thomas,Florida,Kenya
+377,Bondmouth,Vermont,Ethiopia
+378,North Christy,Oklahoma,Djibouti
+379,Johnville,Wisconsin,Cuba
+380,Walkerfort,California,Kenya
+381,South Daniel,Massachusetts,Uruguay
+382,Peterton,South Dakota,El Salvador
+383,North James,Rhode Island,Jamaica
+384,North Michaelport,Hawaii,Slovakia (Slovak Republic)
+385,West David,New Jersey,Antigua and Barbuda
+386,East Douglasbury,Kentucky,Saint Lucia
+387,West Randall,Wyoming,Turkmenistan
+388,Mortonborough,Colorado,Singapore
+389,Julieside,Maryland,South Georgia and the South Sandwich Islands
+390,South Christopherburgh,Minnesota,North Macedonia
+391,East Jonathan,Alabama,Falkland Islands (Malvinas)
+392,Wubury,Pennsylvania,Iceland
+393,Lake Aaron,New Jersey,Puerto Rico
+394,New Isaac,North Carolina,Nicaragua
+395,Melissamouth,South Carolina,Christmas Island
+396,New Ashley,New York,France
+397,Nicholestad,North Dakota,South Africa
+398,North Kylehaven,Oregon,Cameroon
+399,East Lynn,Michigan,United States Virgin Islands
+400,West Marcusfurt,New Hampshire,Jordan
+401,Port Amy,Utah,Fiji
+402,Barreraview,New Hampshire,France
+403,South Joshuachester,Tennessee,Poland
+404,Summerview,Iowa,United States Minor Outlying Islands
+405,Lake Troy,Virginia,Venezuela
+406,East Sharonton,California,Mauritania
+407,West Julieview,Nevada,Monaco
+408,East Rayside,Indiana,New Caledonia
+409,Lake Colleen,Montana,Guinea
+410,New Robertshire,Massachusetts,Reunion
+411,East Michaelstad,Arizona,Oman
+412,Jacquelineville,West Virginia,Ukraine
+413,Riversshire,New Hampshire,Armenia
+414,Nicholschester,Idaho,Sri Lanka
+415,Austinview,Alaska,Brunei Darussalam
+416,Lake Tanya,Tennessee,Saint Pierre and Miquelon
+417,Bellmouth,Montana,Oman
+418,South Timothy,Texas,Poland
+419,Walkermouth,Montana,Norway
+420,Weberhaven,Washington,Northern Mariana Islands
+421,New Timothy,Washington,Taiwan
+422,Aliciaport,New Jersey,Western Sahara
+423,Port Karen,Michigan,Italy
+424,Port Amanda,Vermont,Iraq
+425,Carpenterfort,New Jersey,Nigeria
+426,South Yolanda,North Dakota,Greenland
+427,Lake Zoe,California,Bouvet Island (Bouvetoya)
+428,New Patricia,Idaho,Brazil
+429,Jaredbury,Montana,Solomon Islands
+430,East Brandy,Indiana,Myanmar
+431,East Ryan,South Carolina,Palau
+432,Lake Josephstad,North Dakota,Libyan Arab Jamahiriya
+433,Johnnyshire,Montana,Korea
+434,New Michael,Tennessee,Switzerland
+435,West Kristin,North Dakota,Switzerland
+436,Jordanmouth,Ohio,Austria
+437,Smithfurt,Oklahoma,Burkina Faso
+438,Port Robertside,Colorado,Ethiopia
+439,Lake Carlosland,Utah,Solomon Islands
+440,South Tarafurt,Oregon,Cameroon
+441,Paulstad,South Dakota,Korea
+442,Douglasville,Missouri,Vietnam
+443,East John,New Jersey,Qatar
+444,East Crystal,Louisiana,Bouvet Island (Bouvetoya)
+445,New Vanessachester,Virginia,Hungary
+446,North Thomasview,Alabama,El Salvador
+447,West Rachelport,Wisconsin,Netherlands Antilles
+448,Mortonshire,Indiana,Indonesia
+449,Amberhaven,Rhode Island,Czech Republic
+450,Brendaview,Florida,Chile
+451,Lake Sharon,Michigan,Heard Island and McDonald Islands
+452,Crystalfurt,North Dakota,Reunion
+453,Amberhaven,Kansas,Greenland
+454,Port Deniseview,Massachusetts,Lithuania
+455,Simmonsfurt,New York,Cocos (Keeling) Islands
+456,South Matthew,Ohio,Georgia
+457,East Audreymouth,Georgia,Bhutan
+458,New Loriton,South Carolina,Svalbard & Jan Mayen Islands
+459,Joneston,Montana,Ethiopia
+460,Austinfort,North Dakota,Palau
+461,East Dianeberg,Oklahoma,Namibia
+462,Josemouth,Delaware,Equatorial Guinea
+463,Sheppardchester,New Mexico,Finland
+464,Morganberg,New Mexico,Guinea
+465,Stephaniefort,Wyoming,Djibouti
+466,Port Thomas,Mississippi,Moldova
+467,Jessicafurt,Illinois,Palestinian Territory
+468,East Carolynburgh,Pennsylvania,Italy
+469,North Angela,Louisiana,Bouvet Island (Bouvetoya)
+470,Martinshire,Hawaii,Tuvalu
+471,North Glenn,Nebraska,Saint Kitts and Nevis
+472,Delgadofort,New Hampshire,Macao
+473,Olsonberg,Washington,Fiji
+474,Bartonhaven,Oklahoma,Zambia
+475,Jenniferland,Pennsylvania,Korea
+476,Andrewfurt,Florida,Kazakhstan
+477,South Courtneyshire,Connecticut,Dominican Republic
+478,Zunigamouth,Connecticut,Cocos (Keeling) Islands
+479,Christophermouth,Pennsylvania,Paraguay
+480,South Angelamouth,Montana,Spain
+481,North Brian,Rhode Island,Burkina Faso
+482,Benderton,South Carolina,Liechtenstein
+483,Curtisville,Texas,Madagascar
+484,Hayesmouth,Delaware,Greece
+485,Estradaburgh,New Jersey,Portugal
+486,East Danielle,Alaska,Luxembourg
+487,South Robert,West Virginia,Cameroon
+488,Goodwinside,Ohio,Gabon
+489,Laurafurt,Tennessee,Tanzania
+490,New Stacey,Maryland,Heard Island and McDonald Islands
+491,South Tammy,Alaska,South Africa
+492,East Angela,Minnesota,Afghanistan
+493,Timothymouth,Idaho,Panama
+494,Lake Edward,Colorado,Cayman Islands
+495,West Jennifer,Illinois,Sudan
+496,Matthewside,Indiana,Jordan
+497,Ramosborough,Washington,Serbia
+498,New Brian,West Virginia,Antarctica (the territory South of 60 deg S)
+499,Alvaradoview,Nebraska,Nauru
+500,Popebury,Alaska,New Caledonia

@@ -1,0 +1,101 @@
+LeadID,FirstName,LastName,Email,PhoneNumber,Company,Status
+1,Faith,Wilkinson,bobby25@example.org,214.241.7653x15227,Stein PLC,Qualified
+2,Maria,Jenkins,beckycruz@example.net,(704)858-8885,Ramos-Anderson,Qualified
+3,Mark,Hunter,cynthia32@example.com,+1-353-258-1730x5087,Porter-Munoz,Contacted
+4,Ashley,Gilbert,bturner@example.com,001-718-232-0403x19489,Kelley-Meadows,New
+5,Ashley,Thompson,joshuamendez@example.com,763-533-9961x32210,"Daniels, Strickland and Mann",Contacted
+6,Paul,Smith,riosjody@example.net,593-668-7887x376,"Carter, Curtis and Bush",Contacted
+7,Casey,Berry,mauricecampbell@example.net,+1-607-793-1835x9656,Morgan-Hicks,Unqualified
+8,Patricia,Montoya,sarcher@example.org,8746337326,"Cortez, Valdez and Rodriguez",New
+9,Tiffany,Guerrero,daryl60@example.net,(918)891-8996x8175,Cooper-Kim,Contacted
+10,Sheri,Mueller,robert68@example.net,+1-759-957-3862,Powers-King,Qualified
+11,Rebecca,Berg,stevengray@example.com,595.657.9124x2475,Cantrell Ltd,New
+12,Melissa,Yang,heather05@example.net,638-504-3531,"Anderson, Taylor and Bennett",Unqualified
+13,Joseph,Thomas,kurtsmith@example.com,001-884-639-3035x86412,"Bentley, Oneill and Sanchez",Contacted
+14,Mary,Jones,jamescole@example.org,(554)467-6294x065,Martinez and Sons,Contacted
+15,Jacqueline,Rodriguez,nfrancis@example.org,768-655-2703x62501,Zamora and Sons,Qualified
+16,Bob,Cuevas,yhernandez@example.com,+1-814-855-2369x319,Ross-Moore,Qualified
+17,Jonathan,Hughes,nmartinez@example.com,(284)350-2791,Norman PLC,Unqualified
+18,Jackie,Pruitt,audreymorales@example.org,891.761.2119,Caldwell-Deleon,Unqualified
+19,Christopher,Thompson,wlewis@example.com,+1-953-457-3320x9875,Roth PLC,Qualified
+20,Ashley,Green,hcordova@example.com,001-773-980-7459,"Smith, Curtis and White",Qualified
+21,Justin,Bauer,joe03@example.net,001-977-385-0679,"Willis, Banks and Bryant",Qualified
+22,Crystal,Underwood,pjennings@example.org,826.796.4243,Peck-Jones,Unqualified
+23,Eddie,Hernandez,xholt@example.com,001-665-207-1511x79259,Green LLC,Contacted
+24,Catherine,Cooper,xstewart@example.com,764-556-6204,Edwards-Cantrell,Unqualified
+25,Felicia,Carpenter,benjaminkyle@example.net,+1-336-534-5793x050,"Holt, Gonzales and Smith",Qualified
+26,John,Graves,perezbrandon@example.org,(976)383-7352,Thomas-Phillips,Qualified
+27,Robert,Anderson,johnlopez@example.net,720-920-8405x2788,Carr Group,Unqualified
+28,Hannah,Gillespie,theresablanchard@example.net,(818)324-6555x499,Clarke-Nicholson,New
+29,Jasmine,Hughes,sgross@example.net,429-422-6031x31327,"Booker, Torres and Hood",Qualified
+30,Kevin,Cannon,hubbardnicole@example.org,6782785450,Chang-Cochran,Qualified
+31,Jillian,Davis,msmith@example.org,(654)750-3691x22861,"Lamb, Ibarra and Cooper",Unqualified
+32,Jessica,Cooper,hernandezsarah@example.net,8245289869,"Morales, Black and Petersen",Qualified
+33,Isaac,Day,claudia89@example.org,(805)444-1557,Robbins-Mccormick,New
+34,Timothy,Hoover,vasquezmelissa@example.org,866.564.6244,Johns Inc,Contacted
+35,Christopher,King,kelly68@example.org,611.668.9703x997,Hernandez-Bennett,New
+36,Jacob,Obrien,vbryan@example.net,(231)934-6660x2205,Taylor-Mann,Qualified
+37,Shawn,Reid,hernandezmichael@example.com,786.700.8835x717,"Sims, Kirk and Barrett",Qualified
+38,Karen,Rios,qhenderson@example.com,+1-932-817-8609x64284,"Evans, Pacheco and Hahn",Qualified
+39,Jeremiah,Dennis,cheryl07@example.com,376.418.2026x790,Holloway-Bowman,Unqualified
+40,Cheryl,Stanton,kimmitchell@example.org,+1-886-393-4394x33881,Torres-Jackson,Qualified
+41,Trevor,Hernandez,cevans@example.org,(622)214-0487x58025,Huffman Group,Contacted
+42,Christie,Clark,sarahstevens@example.com,222-391-9695,"Carrillo, Drake and Hartman",Unqualified
+43,Christine,Jones,ncarrillo@example.com,848-596-0454x99695,"Baker, Jones and Nelson",New
+44,Kenneth,Jones,april81@example.com,4779848127,Ortega-Jensen,Qualified
+45,Ricky,Coleman,gallegoskeith@example.net,(923)455-3713x510,Ponce-Baker,Qualified
+46,Charles,Walker,wfitzgerald@example.org,+1-646-553-0782x56658,Hawkins-Taylor,Contacted
+47,Julie,Brown,nicole22@example.org,001-224-790-9127x3419,"Lopez, Morgan and Lopez",Unqualified
+48,James,Morris,sgreen@example.com,+1-779-213-4921x6286,Anderson-Lewis,New
+49,Scott,Henson,moorejacqueline@example.net,(226)890-2138,"Moore, Moore and Patterson",Unqualified
+50,Rhonda,Mccullough,dgibson@example.com,945-799-7600,Berry and Sons,New
+51,Gabrielle,Kennedy,dixontara@example.com,001-294-216-0244x045,Gutierrez-Henderson,Contacted
+52,Brian,Rodriguez,owensmary@example.com,(909)608-2273x516,"Jones, Cox and Norris",Contacted
+53,Victor,May,enewman@example.org,(211)421-8473x44510,Thompson-Frazier,Qualified
+54,Adam,Reyes,ecampbell@example.org,001-309-248-9906x280,"Erickson, Roberts and Randall",New
+55,Daniel,Bennett,taylorsandra@example.com,571.762.9318x4559,Brown LLC,Contacted
+56,Derek,Brown,thomasdustin@example.org,+1-210-673-9651x33398,Duncan PLC,New
+57,Tina,Nelson,megandaniels@example.com,926-983-0525x738,"Barker, Velasquez and Shea",Unqualified
+58,Stephanie,Raymond,qalexander@example.com,(849)681-7120x049,Schaefer-Gutierrez,Qualified
+59,Lisa,Sanford,tinafreeman@example.com,703.372.0422,"Burton, Lee and Esparza",New
+60,Michael,Stevenson,tsantos@example.net,001-201-312-6913x0389,"Hernandez, Carlson and Gonzalez",Unqualified
+61,Audrey,Knight,angela45@example.org,+1-946-456-7757x8073,"Larson, Stone and Miller",Contacted
+62,Megan,Wilson,thomassusan@example.net,(360)859-2637x9802,Watts-Marquez,Qualified
+63,Hannah,Rodriguez,qwright@example.net,(329)548-6443x5511,"Howe, Edwards and Carr",Qualified
+64,Robert,Silva,michael84@example.org,+1-552-486-6970x032,"Luna, Diaz and Beck",Qualified
+65,Brittany,Moore,hendersonalexa@example.net,8707935748,Brown LLC,Unqualified
+66,Austin,Sims,garciamichael@example.org,001-500-713-9389,"Buchanan, Turner and Odonnell",Unqualified
+67,Tony,Smith,melinda15@example.com,844-379-9147x34619,"Mcdaniel, Kelly and Harvey",New
+68,Morgan,Montoya,wilsonkathryn@example.com,2583008137,"Wong, Edwards and Nguyen",New
+69,Christina,Valdez,brittney32@example.net,001-330-360-7399,Page PLC,Unqualified
+70,Derrick,Craig,jwilliams@example.org,607.805.1586x7926,Dorsey LLC,New
+71,Jay,Taylor,jonathanmcdonald@example.com,675.621.7733x8621,Raymond-Martin,Qualified
+72,Andrew,Roberts,robertjones@example.com,2638786136,Mack-Gonzalez,Contacted
+73,Adam,Vang,karenkelly@example.com,001-502-719-2692x7779,"Patel, Small and Romero",Contacted
+74,Chad,Snyder,edward81@example.net,3563595201,"Cooper, Harrington and Wilkinson",Unqualified
+75,Maria,Martinez,anna58@example.com,(668)503-7020,Cooper-Parks,Qualified
+76,Erika,Stark,gravesshawn@example.com,(391)266-5062x95385,"Mata, Weaver and Guzman",Contacted
+77,James,Brown,jorge68@example.com,633.392.0585,"Herrera, Mcclure and Berry",Qualified
+78,Terry,Allen,michelle66@example.net,4686566168,Dodson-Adams,Contacted
+79,Christopher,Mitchell,justinarnold@example.com,311.483.7195x2144,"Cantu, Kaufman and Cooper",Unqualified
+80,Taylor,Armstrong,hannah10@example.net,776.313.7359x73286,Gates-Simmons,New
+81,Wanda,Burton,banksamanda@example.net,425-995-0312x55045,Hill-Ray,Qualified
+82,Morgan,Hall,gilbertmartha@example.com,460.226.0526x1109,Gallegos-Page,New
+83,Joe,Nelson,imurphy@example.org,001-371-460-2851x9955,Walker LLC,Unqualified
+84,Crystal,Sutton,andrewramirez@example.org,+1-875-482-5543,"Chung, Ross and Mitchell",Unqualified
+85,Miguel,Gordon,chernandez@example.com,+1-905-381-0003x70658,"Gomez, Nelson and Rogers",Qualified
+86,Brian,Hicks,rodgersrodney@example.com,001-816-667-2313,"Jackson, Parker and Warren",Unqualified
+87,Morgan,Schultz,ftyler@example.net,(439)561-2462,"Collins, Rodriguez and Avila",Contacted
+88,Alexander,Reyes,robert02@example.com,8016297382,Smith LLC,New
+89,Stacey,Collins,jennifer19@example.org,001-372-899-4033x15058,Espinoza Group,Qualified
+90,Kelly,Davis,wmiller@example.com,(735)924-5889,"Santiago, Woods and Harris",New
+91,Matthew,Boyle,annasmith@example.org,+1-857-765-9911x992,Morrison LLC,Unqualified
+92,Randall,Swanson,micheal03@example.org,504.644.6722,Garcia and Sons,Unqualified
+93,Aaron,Sutton,derek10@example.net,941.816.6965,"Marshall, Morrison and Santos",Qualified
+94,Tamara,Young,ubrewer@example.org,400-891-2292x605,Jones LLC,Unqualified
+95,Christopher,Kelly,bharding@example.com,(398)909-0467,"Spencer, Clark and Thomas",Qualified
+96,Samantha,Padilla,peternunez@example.net,368-497-9809,Petersen-Casey,Qualified
+97,Marcus,Lamb,brianfloyd@example.org,+1-409-331-9173,"Ramos, Smith and Wells",Unqualified
+98,Lisa,Andrade,vrussell@example.org,302-854-6181x592,"Keller, Brooks and Turner",Qualified
+99,Ashley,Phillips,brianlewis@example.org,(568)238-8609x458,Lee-Bennett,New
+100,Belinda,Grant,charles29@example.net,(430)245-8022,Perez PLC,Contacted

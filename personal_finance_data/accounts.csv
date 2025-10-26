@@ -1,0 +1,11 @@
+AccountID,AccountName,AccountType,Balance,Currency
+1,GB Recent Account,Checking,72795.14,GBP
+2,GB Institution Account,Checking,50703.11,USD
+3,GB Exist Account,Savings,79273.02,EUR
+4,GB Stock Account,Checking,46759.95,EUR
+5,GB Series Account,Investment,40993.47,EUR
+6,GB White Account,Investment,2913.93,GBP
+7,GB Ask Account,Investment,13413.55,GBP
+8,GB Pattern Account,Savings,7338.96,USD
+9,GB Campaign Account,Savings,81391.05,EUR
+10,GB Sign Account,Checking,82684.21,EUR

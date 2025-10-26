@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Images and Multimedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>HTML Images and Multimedia Demonstration</h1>
+
+    <section>
+        <h2>Images (`<img>` tag)</h2>
+        <p>A simple image from an external source:</p>
+        <img src="https://via.placeholder.com/300x200/FF5733/FFFFFF?text=Placeholder+Image" alt="A colorful placeholder image">
+
+        <p>Image with `width` and `height` attributes:</p>
+        <img src="https://via.placeholder.com/200x150/33FF57/FFFFFF?text=Small+Image" alt="A smaller placeholder image" width="200" height="150">
+
+        <p>Image as a link:</p>
+        <a href="https://www.google.com" target="_blank">
+            <img src="https://via.placeholder.com/100x100/3357FF/FFFFFF?text=Click+Me" alt="Clickable placeholder image">
+        </a>
+    </section>
+
+    <section>
+        <h2>Audio (`<audio>` tag)</h2>
+        <p>An audio player with controls:</p>
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <p>This audio is from SoundHelix.com for demonstration purposes.</p>
+    </section>
+
+    <section>
+        <h2>Video (`<video>` tag)</h2>
+        <p>A video player with controls:</p>
+        <video controls width="400" height="225">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg">
+            Your browser does not support the video tag.
+        </video>
+        <p>This video is from W3Schools.com for demonstration purposes.</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

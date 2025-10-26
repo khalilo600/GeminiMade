@@ -1,0 +1,36 @@
+### Power BI Integration Guidance
+
+To import these CSV files into Power BI and set up relationships:
+
+1.  **Open Power BI Desktop.**
+2.  **Get Data:**
+    *   Go to the "Home" tab.
+    *   Click "Get data" -> "Text/CSV".
+    *   Navigate to your `csv_data` folder and select one of the CSV files (e.g., `sales.csv`).
+    *   In the preview window, ensure the data looks correct and click "Load".
+    *   Repeat this process for all five CSV files (`sales.csv`, `customers.csv`, `products.csv`, `geography.csv`, `calendar.csv`).
+3.  **Manage Relationships:**
+    *   Once all tables are loaded, go to the "Model" view (the icon with three tables connected by lines on the left sidebar).
+    *   Power BI might automatically detect some relationships. Review them.
+    *   If relationships are missing or incorrect, click "Manage relationships" or drag and drop fields between tables to create them.
+    *   **Key Relationships:**
+        *   `sales.CustomerID` (Many) to `customers.CustomerID` (One)
+        *   `sales.ProductID` (Many) to `products.ProductID` (One)
+        *   `customers.GeographyID` (Many) to `geography.GeographyID` (One)
+        *   `sales.OrderDate` (Many) to `calendar.Date` (One) - *You might need to create a new column in `sales` that is just the date part of `OrderDate` for this link.*
+4.  **Start Building Reports:** Once relationships are set, you can go to the "Report" view and start dragging fields onto the canvas to create visualizations.
+
+### Further Data Enhancement
+
+Here are some ideas for making your data even more robust for BI:
+
+*   **Add More Attributes to Dimensions:**
+    *   **Customers:** `CustomerTier` (e.g., Bronze, Silver, Gold based on total spend), `RegistrationDate`, `LastActivityDate`.
+    *   **Products:** `ProductWeight`, `Color`, `Material`, `DiscontinuedDate`.
+    *   **Geography:** `Region`, `Continent`, `Population`.
+    *   **Calendar:** `WeekOfYear`, `DayOfYear`, `FinancialYear`, `IsHoliday`.
+*   **Create Another Fact Table:**
+    *   **Returns Fact Table:** `ReturnID`, `SaleID` (foreign key to sales), `ReturnDate`, `ReturnQuantity`, `ReturnReason`.
+    *   **Inventory Fact Table:** `InventoryID`, `ProductID`, `Date`, `QuantityOnHand`, `CostOfGoods`.
+*   **Introduce Hierarchies:** For example, in the `Products` dimension, you could have `Category` -> `SubCategory` -> `Product`.
+*   **Slowly Changing Dimensions (SCD Type 2):** For dimensions where attributes change over time (e.g., a customer's address or a product's price), you could implement SCD Type 2 to track historical changes. This is more advanced but crucial for accurate historical reporting.

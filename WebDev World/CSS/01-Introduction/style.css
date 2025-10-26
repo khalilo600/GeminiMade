@@ -1,0 +1,22 @@
+/* External CSS for demonstration */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+h1 {
+    color: #0056b3;
+    text-align: center;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+p strong {
+    color: #d9534f;
+}

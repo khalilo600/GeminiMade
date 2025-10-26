@@ -1,0 +1,51 @@
+PropertyID,Address,City,State,ZipCode,PropertyType,Bedrooms,Bathrooms,SquareFootage,OwnerID
+1,8062 James Point,Jonesburgh,RI,60806,Condo,1,4,2067,16
+2,3849 Steven Prairie,North Cherylburgh,MH,66133,Townhouse,2,1,902,8
+3,516 Dennis Stream,Christopherville,AR,58420,House,1,2,4749,7
+4,1307 Cassidy Pass,East Katherine,AR,11172,Condo,4,4,1869,16
+5,8813 Katie Motorway Suite 094,Kimberlymouth,MD,72657,Condo,2,2,4785,8
+6,79183 Darrell Forks Apt. 487,Marcusmouth,PR,16159,Townhouse,2,4,3511,18
+7,2487 Eric Squares Suite 841,Schultzview,UT,44354,Apartment,4,1,3523,2
+8,6829 Lisa Village,Stephaniemouth,NY,36627,Townhouse,2,1,1619,18
+9,1902 Hall Curve Apt. 272,New Anthonystad,DE,90213,Apartment,4,1,579,11
+10,202 Powers Crescent Apt. 344,Clarkeburgh,AS,34941,Apartment,4,2,1118,17
+11,5041 Timothy Falls Apt. 152,Scotthaven,TN,68313,Townhouse,5,3,2954,15
+12,4312 Anne Summit,Michelleville,PR,38889,Apartment,2,1,2965,17
+13,5151 Jessica Walk Suite 221,Hernandezton,ME,77217,Apartment,5,3,3854,7
+14,734 Brent Club Apt. 734,Snydershire,FM,12851,Townhouse,2,3,3504,12
+15,693 Nash Crossing Suite 962,West Melanie,MA,58370,House,1,1,2598,16
+16,151 Johnathan Junctions,Karenbury,KY,85283,Townhouse,4,1,2842,14
+17,81384 Rebecca Shore,New Jasontown,MP,51348,Apartment,1,1,1371,13
+18,575 Walker Mount,North Kevinmouth,WV,85273,Apartment,2,2,1370,8
+19,1980 Kathleen Inlet,Edwardport,MD,48843,Apartment,3,3,3256,8
+20,45715 Bird Freeway,Garciaport,NE,45785,Apartment,4,2,3658,4
+21,66498 Mccormick Ranch Apt. 901,Rodneyland,RI,42100,Townhouse,4,1,3599,5
+22,313 Davenport Land,West Evanborough,AZ,47091,Townhouse,1,1,1129,20
+23,361 Rodriguez Springs Suite 416,Torresport,MT,73688,House,2,3,4102,16
+24,70569 Romero Shoal,Rachaelburgh,LA,02729,Townhouse,4,2,4341,12
+25,889 Harris Ridge,New Todd,MH,21624,House,3,1,865,16
+26,2209 Brandon Squares,Juliaborough,TX,53307,Condo,5,1,4113,19
+27,1849 Donald Skyway,South Lori,NC,08757,Apartment,5,2,1950,2
+28,90301 Elizabeth Tunnel Suite 973,New Sherriside,FM,04284,Apartment,1,2,608,6
+29,088 Banks Key,Lake Jamesberg,KY,27482,Apartment,3,1,3923,8
+30,6042 Deanna Mountain,Jenniferburgh,VA,34629,House,5,4,2277,20
+31,527 Jones Spurs Apt. 035,South Kevin,OK,87719,House,2,3,2380,3
+32,9946 Benson Meadow Apt. 671,Pattersonfort,OK,41783,House,2,3,2958,18
+33,67636 David Lights Suite 358,East Lauraview,TX,48345,Condo,1,1,4733,17
+34,143 Romero Locks,Ortizport,IN,24476,Townhouse,4,2,1845,1
+35,910 Whitney Shore,West James,AZ,29130,Apartment,1,4,1258,11
+36,3088 Medina Valley Apt. 643,Gonzalezview,AL,18996,Apartment,1,3,2729,5
+37,4537 Olson Parks,Brianville,MA,40439,Townhouse,5,4,2774,18
+38,248 Simmons Crescent,Mcbridefort,MH,71619,House,5,4,2115,7
+39,288 May Highway Apt. 951,Rodriguezmouth,VI,47347,Condo,5,4,2512,8
+40,6701 Hector Mills Suite 213,Patriciatown,MP,10388,Apartment,2,4,4922,11
+41,70779 Franklin Passage,Coryton,NE,58169,Townhouse,4,2,919,5
+42,7674 Connor Pike,Masonview,VI,02193,Apartment,3,4,1258,2
+43,0258 Charles Plain Apt. 240,North Annettetown,UT,62586,Condo,2,2,3278,16
+44,17642 Lee Spurs Suite 858,Sharonside,GA,23784,Townhouse,4,3,2879,9
+45,8306 Pitts Walk,Brandonside,OR,66551,Townhouse,3,1,765,1
+46,61423 Campbell Lake Suite 642,Port Alexview,SD,31233,Condo,3,1,2537,18
+47,108 Jessica Prairie Apt. 618,East Carol,CT,27162,Condo,4,2,3420,11
+48,03346 Davis Parks Suite 830,Beckport,ND,03791,Apartment,2,2,2186,19
+49,35067 Macias Villages,New Paul,OK,58579,Townhouse,4,1,3497,20
+50,3460 Jon Path,Taylorville,GA,33764,Apartment,5,1,3483,18

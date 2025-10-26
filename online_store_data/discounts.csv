@@ -1,0 +1,11 @@
+DiscountID,DiscountName,DiscountType,Value,StartDate,EndDate
+1,Often Discount,Percentage,46.25,2025-01-29,2026-04-13
+2,Station Discount,Fixed Amount,28.2,2025-06-21,2025-12-25
+3,Letter Discount,Percentage,43.2,2025-10-18,2025-12-12
+4,Against Discount,Percentage,47.39,2025-06-21,2025-10-11
+5,Unit Discount,Percentage,15.47,2025-05-04,2025-10-31
+6,Less Discount,Percentage,39.56,2025-02-08,2025-06-07
+7,Ever Discount,Percentage,30.0,2025-07-31,2026-01-03
+8,Investment Discount,Fixed Amount,49.86,2025-07-20,2026-03-13
+9,Into Discount,Percentage,11.26,2025-04-21,2025-07-13
+10,About Discount,Percentage,12.21,2025-05-23,2025-07-02

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>09 Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>09 Events</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction to Events</h2>
+            <p>Events are actions or occurrences that happen in the system you are programming, which the system tells you about so you can respond to them in some way. In web development, events are typically user interactions (like clicks, key presses, mouse movements) or browser actions (like page loading, resizing).</p>
+        </section>
+
+        <section>
+            <h2>Event Handling:</h2>
+            <p>JavaScript allows you to execute code when events occur. This is called event handling.</p>
+
+            <h3><code>addEventListener()</code> (Recommended)</h3>
+            <p>The most flexible and powerful way to handle events. It allows multiple event handlers for a single event on a single element.</p>
+            <button id="myButton">Click Me</button>
+            <div id="clickOutput" class="output-box"></div>
+
+            <h3>Mouse Events</h3>
+            <div id="hoverBox" class="event-box">Hover over me!</div>
+            <div id="mouseOutput" class="output-box"></div>
+
+            <h3>Keyboard Events</h3>
+            <input type="text" id="myInput" placeholder="Type something here...">
+            <div id="keyboardOutput" class="output-box"></div>
+
+            <h3>Form Events</h3>
+            <form id="myForm">
+                <label for="nameInput">Name:</label>
+                <input type="text" id="nameInput" value="" placeholder="Enter your name">
+                <button type="submit">Submit Form</button>
+            </form>
+            <div id="formOutput" class="output-box"></div>
+        </section>
+
+        <section>
+            <h2>The Event Object:</h2>
+            <p>When an event occurs, an <code>Event</code> object is automatically passed to the event handler function. This object contains useful information about the event.</p>
+            <button id="eventObjectButton">Click to see Event Object properties</button>
+            <div id="eventObjectOutput" class="output-box"></div>
+        </section>
+
+        <section>
+            <h2>Event Propagation (Bubbling and Capturing):</h2>
+            <p>When an event occurs on an element, it can propagate through the DOM tree. This process has two phases: Capturing (from window down to target) and Bubbling (from target up to window).</p>
+            <div id="grandparent" class="event-propagation-box">
+                Grandparent
+                <div id="parent" class="event-propagation-box">
+                    Parent
+                    <div id="child" class="event-propagation-box">
+                        Child (Click Me!)
+                    </div>
+                </div>
+            </div>
+            <button id="stopPropButton">Toggle Stop Propagation</button>
+            <p>Stop Propagation is currently: <span id="stopPropStatus">OFF</span></p>
+            <div id="propagationOutput" class="output-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Events</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
