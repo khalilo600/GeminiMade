@@ -1,0 +1,5 @@
+CREATE TABLE nasr (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    age INTEGER
+);
